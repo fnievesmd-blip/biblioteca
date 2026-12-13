@@ -39,7 +39,7 @@ jobs:
             libpango-1.0-0 libpangoft2-1.0-0 \
             tesseract-ocr tesseract-ocr-spa tesseract-ocr-por tesseract-ocr-eng \
             tesseract-ocr-lat tesseract-ocr-ita tesseract-ocr-fra tesseract-ocr-deu
-          pip install -q pyyaml weasyprint
+          pip install -q pyyaml weasyprint pillow
 
       - name: OCR dos livros novos
         env:

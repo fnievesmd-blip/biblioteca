@@ -27,7 +27,10 @@ FIM_FRASE = '.!?:;»"”)]…'
 
 
 def normalizar_cabecalho(linha):
-    return re.sub(r"[\d\W_]+", "", linha.lower())
+    import unicodedata
+    sem_acento = "".join(c for c in unicodedata.normalize("NFD", linha.lower())
+                         if unicodedata.category(c) != "Mn")
+    return re.sub(r"[\d\W_]+", "", sem_acento)
 
 
 def paginas(bruto):
@@ -60,8 +63,22 @@ def remover_cabecalhos(pags, minimo=3):
         return (not s or NUM_PAGINA.match(s)
                 or (len(s) < 90 and normalizar_cabecalho(s) in repetidos))
 
+    # cabeçalho corrente com número de página, em qualquer lugar da página
+    # (ex.: "A VONTADE E A FÉ — 35", "38 — ANÁLISE DO ATO DE FÉ")
+    def cabecalho_com_numero(linha):
+        s = linha.strip(" |\\'\"“”)+")
+        if len(s) > 80 or re.match(TITULO_MAIOR + "|" + TITULO_CAPITULO, s):
+            return False
+        # número de página + travessão numa ponta, texto em maiúsculas
+        if (re.match(r"^\S{0,3}\d\S{0,3}\s*[—–-]+\s*\D{4,}$", s) or re.match(r"^\D{4,}?\s*[—–.-]+\s*\d[\d,\]]{0,3}$", s)) \
+                and maiusculo(s):
+            return True
+        return False
+
     resultado = []
     for blocos in blocos_pag:
+        blocos = ["\n".join(l for l in b.split("\n") if not cabecalho_com_numero(l)) for b in blocos]
+        blocos = [b for b in blocos if b.strip()]
         # achata em (bloco, linha) para tirar até 3 linhas do topo e 2 do rodapé,
         # mesmo que o Tesseract tenha posto cabeçalho e número em blocos separados
         plano = [(bi, l) for bi, b in enumerate(blocos) for l in b.split("\n")]
@@ -157,6 +174,10 @@ def limpar(bruto, meta=None):
     i = 0
     while i < len(paragrafos):
         p = corrigir(paragrafos[i])
+        # "CaríTULO I", "CapríTULO II"…: o OCR erra as letras miúdas de CAPÍTULO
+        m = re.match(r"^C[^\W\d_]{4,8}(?=\s+[IVXLC1l]{1,4}\.?(\s+[A-ZÁÉÍÓÚÂÊÔÃÕÇ—-]|\s*$))", p)
+        if m:
+            p = "CAPÍTULO" + p[m.end():]
         nivel = eh_titulo(p)
         if nivel:
             # o título do capítulo costuma vir no parágrafo seguinte, em maiúsculas

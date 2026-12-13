@@ -74,6 +74,26 @@ def paginas_ignoradas(spec):
     return res
 
 
+def dividir_duplas(imagens, meta):
+    """Escaneamentos com duas páginas por imagem (livro aberto) são cortados ao meio,
+    para que cabeçalhos, números de página e parágrafos fiquem na ordem certa."""
+    if meta.get("paginas_duplas") is False:
+        return imagens
+    from PIL import Image
+    res = []
+    for im in imagens:
+        with Image.open(im) as img:
+            w, h = img.size
+            if w > h * 1.15 or meta.get("paginas_duplas") is True:
+                for lado, caixa in (("a", (0, 0, w // 2, h)), ("b", (w // 2, 0, w, h))):
+                    destino = im.with_name(f"{im.stem}{lado}.png")
+                    img.crop(caixa).save(destino)
+                    res.append(destino)
+            else:
+                res.append(im)
+    return res
+
+
 def ocr_pagina(args):
     """Roda o Tesseract numa imagem e devolve (texto, confiança média)."""
     imagem, lang = args
@@ -131,7 +151,7 @@ def processar(pasta, meta, refazer=False):
             print(f"  convertendo páginas em imagem…")
             subprocess.run(["pdftoppm", "-r", str(meta.get("dpi", 300)), "-gray", "-png",
                             str(pdf), f"{tmp}/p"], check=True)
-            imagens = sorted(Path(tmp).glob("p-*.png"))
+            imagens = dividir_duplas(sorted(Path(tmp).glob("p-*.png")), meta)
             print(f"  OCR ({lang}) em {os.cpu_count()} núcleos…")
             with cf.ProcessPoolExecutor() as ex:
                 resultados = list(ex.map(ocr_pagina, [(im, lang) for im in imagens], chunksize=2))
