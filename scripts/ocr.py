@@ -79,7 +79,7 @@ def ocr_pagina(args):
     imagem, lang = args
     tsv = subprocess.run(
         ["tesseract", str(imagem), "stdout", "-l", lang, "--psm", "3", "tsv"],
-        capture_output=True, text=True).stdout
+        capture_output=True, text=True, env={**os.environ, "OMP_THREAD_LIMIT": "1"}).stdout
     paragrafos = {}  # (bloco, par) -> {linha: [palavras]}
     confs = []
     for linha in tsv.splitlines()[1:]:

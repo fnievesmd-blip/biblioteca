@@ -29,6 +29,8 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # sempre a versão mais nova, inclusive o texto que o OCR acabou de gravar
 
       - name: Instalar Tesseract, Poppler, Pandoc e WeasyPrint
         run: |
@@ -52,6 +54,7 @@ jobs:
           git add livros
           if ! git diff --cached --quiet; then
             git commit -m "OCR automático"
+            git pull --rebase origin main
             git push
           fi
 
