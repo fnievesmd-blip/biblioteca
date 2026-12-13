@@ -42,3 +42,8 @@ main>h2{font-weight:normal;font-size:1.25rem;color:var(--acento);margin:2rem 0 .
 .destaque{display:block;border:1px solid var(--linha);border-left:4px solid var(--ouro);background:#fff;padding:.85rem 1rem;border-radius:4px;text-decoration:none;color:inherit;margin:1rem 0}
 .destaque b{display:block;color:var(--acento);font-weight:normal;font-size:1.15rem}
 .destaque span{color:var(--suave);font-size:.95rem}
+.idiomas{display:inline-flex;gap:.45rem;color:var(--suave)}
+.idiomas b{color:var(--tinta)}
+.filtros{display:flex;flex-wrap:wrap;gap:.4rem;margin:-.75rem 0 1rem}
+.filtros button{font:500 .85rem system-ui,sans-serif;border:1px solid var(--linha);background:#fff;color:var(--tinta);padding:.35rem .75rem;border-radius:999px;cursor:pointer}
+.filtros button.ativo{background:var(--acento);border-color:var(--acento);color:#fff}

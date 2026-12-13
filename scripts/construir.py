@@ -21,19 +21,46 @@ from paginas import ler, obter_pdf, renderizar, tem_paginas  # noqa: E402
 
 DIST = RAIZ / "dist"
 MODELOS = RAIZ / "modelos"
-STATUS = {"automatico": "Texto automático — pode conter erros de OCR",
-          "corrigido": "Texto corrigido — revisão final em andamento",
-          "revisado": "Edição revisada"}
-ROTULO = {"automatico": "automático", "corrigido": "corrigido", "revisado": "revisado"}
+TEXTOS = yaml.safe_load((RAIZ / "textos-site.yml").read_text(encoding="utf-8"))
 
 
-def topo(cfg, raiz="./"):
-    """Cabeçalho comum: nome da biblioteca + menu com os outros sites do projeto."""
+def idiomas(cfg):
+    """Idiomas publicados (biblioteca.yml); o primeiro fica na raiz do site."""
+    return [i for i in (cfg.get("idiomas") or ["es"]) if i in TEXTOS] or ["es"]
+
+
+def ui(cfg, lang):
+    """Idioma da interface de um livro ('pt-BR' -> 'pt'): o do livro, se publicado; senão o principal."""
+    base = lang.split("-")[0]
+    return base if base in idiomas(cfg) else idiomas(cfg)[0]
+
+
+def prefixo(cfg, i):
+    """Pasta do idioma a partir da raiz do site: '' para o principal, 'pt/' para os outros."""
+    return "" if i == idiomas(cfg)[0] else f"{i}/"
+
+
+def topo(cfg, i, raiz, trocar=None):
+    """Cabeçalho comum: nome da biblioteca, menu com os outros sites do projeto e, nas páginas
+    fixas, o seletor de idioma. raiz = caminho até a raiz do site; trocar = página a abrir em cada idioma."""
     e = html.escape
     links = "".join(f'<a href="{e(r["url"])}">{e(r["nome"])}</a>'
-                    for r in cfg.get("rede") or [] if "biblioteca" not in r["url"].rstrip("/").rsplit("/", 1)[-1])
+                    for r in cfg.get("rede") or [] if not r["url"].rstrip("/").endswith("/biblioteca"))
+    if trocar is not None and len(idiomas(cfg)) > 1:
+        links += '<span class="idiomas">' + " ".join(
+            f'<b>{j.upper()}</b>' if j == i else
+            f'<a href="{raiz}{prefixo(cfg, j)}{trocar}" hreflang="{j}" lang="{j}" '
+            f'title="{e(TEXTOS[j]["nome_idioma"])}">{j.upper()}</a>'
+            for j in idiomas(cfg)) + '</span>'
     menu = f'<nav class="rede">{links}</nav>' if links else ""
-    return f'<header class="topo"><a class="marca" href="{raiz}">{e(cfg.get("nome", "Biblioteca"))}</a>{menu}</header>'
+    return (f'<header class="topo"><a class="marca" href="{raiz}{prefixo(cfg, i)}">{e(TEXTOS[i]["nome"])}</a>'
+            f'{menu}</header>')
+
+
+def alternativas(cfg, raiz, pagina=""):
+    """<link rel=alternate hreflang> para o Google saber das versões em outros idiomas."""
+    return "".join(f'<link rel="alternate" hreflang="{j}" href="{raiz}{prefixo(cfg, j)}{pagina}">'
+                   for j in idiomas(cfg))
 
 
 def ficha(meta):
@@ -59,10 +86,12 @@ def construir_livro(pasta, meta, cfg, repo):
     else:
         texto = pasta / "texto.md"
     titulo, autor, lang = meta.get("titulo", slug), meta.get("autor", ""), lang_html(meta)
+    i = ui(cfg, lang)
+    t = TEXTOS[i]
 
     with tempfile.NamedTemporaryFile("w", suffix=".yml", delete=False, encoding="utf-8") as f:
         yaml.safe_dump({"title": titulo, "author": autor, "lang": lang,
-                        "rights": "Domínio público", "publisher": cfg.get("nome", "")},
+                        "rights": "Domínio público", "publisher": t["nome"]},
                        f, allow_unicode=True)
         metafile = f.name
 
@@ -76,12 +105,16 @@ def construir_livro(pasta, meta, cfg, repo):
         if repo else "#")
     if revisavel:
         erro_url = "revisar/"
-    variaveis = {"biblioteca": cfg.get("nome", "Biblioteca"), "slug": slug,
-                 "ficha": ficha(meta), "status": meta["status"],
-                 "status_texto": STATUS.get(meta["status"], meta["status"]),
+    variaveis = {"slug": slug, "ficha": ficha(meta), "status": meta["status"],
+                 "status_texto": t["status"].get(meta["status"], meta["status"]),
                  "descricao": meta.get("descricao", ""), "fonte_url": meta.get("fonte_url", ""),
-                 "erro_url": erro_url, "revisar": "1" if revisavel else "",
-                 "topo": topo(cfg, "../")}
+                 "revisar": "1" if revisavel else "",
+                 "topo": topo(cfg, i, "../"),
+                 "meta_descricao": html.escape(t["meta_livro"].format(titulo=titulo, autor=autor)),
+                 "baixar_epub": t["baixar_epub"], "baixar_pdf": t["baixar_pdf"],
+                 "baixar_md": t["baixar_md"], "ajudar": t["ajudar"], "original": t["original"],
+                 "erro": t["erro_revisar"] if revisavel else
+                         t["erro_aviso"].format(url=html.escape(erro_url))}
     vs = [a for k, v in variaveis.items() if v for a in ("-V", f"{k}={v}")]
     pandoc(texto, destino / "index.html", "--metadata-file", metafile, "--standalone",
            "--template", str(MODELOS / "livro.html"), "--toc", "--toc-depth=2", *vs)
@@ -93,7 +126,7 @@ def construir_livro(pasta, meta, cfg, repo):
     e = html.escape
     pagina = (f'<html lang="{lang}"><body><section class="rosto"><h1>{e(titulo)}</h1>'
               f'<p class="autor">{e(autor)}</p><p class="ficha">{e(ficha(meta))}<br>'
-              f'{e(cfg.get("nome", ""))}</p></section>{corpo}</body></html>')
+              f'{e(t["nome"])}</p></section>{corpo}</body></html>')
     HTML(string=pagina).write_pdf(destino / f"{slug}.pdf",
                                   stylesheets=[CSS(filename=str(MODELOS / "pdf.css"))])
 
@@ -116,7 +149,7 @@ def construir_revisao(pasta, meta, cfg, repo, destino):
     rc = cfg.get("revisao") or {}
     conf = {"slug": meta["slug"], "titulo": meta.get("titulo", meta["slug"]),
             "worker": rc.get("worker_url", ""), "turnstile": rc.get("turnstile_sitekey", ""),
-            "repo": repo, "biblioteca": cfg.get("nome", "Biblioteca")}
+            "repo": repo, "biblioteca": TEXTOS[ui(cfg, lang_html(meta))]["nome"]}
     modelo = (MODELOS / "revisar.html").read_text(encoding="utf-8")
     (rev / "index.html").write_text(
         modelo.replace("__CONFIG__", json.dumps(conf, ensure_ascii=False))
@@ -125,58 +158,72 @@ def construir_revisao(pasta, meta, cfg, repo, destino):
         encoding="utf-8")
 
 
-def construir_catalogo(itens, cfg):
+BUSCA_JS = """<script>
+const b=document.getElementById('busca');let filtro='';
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'');
+function aplicar(){const q=norm(b.value);document.querySelectorAll('.livro').forEach(el=>{
+ el.style.display=norm(el.dataset.busca).includes(q)&&(!filtro||el.dataset.idioma===filtro)?'':'none';});}
+b.addEventListener('input',aplicar);
+document.querySelectorAll('.filtros button').forEach(bt=>bt.addEventListener('click',()=>{
+ filtro=bt.dataset.idioma;document.querySelectorAll('.filtros button').forEach(x=>x.classList.toggle('ativo',x===bt));aplicar();}));
+</script>"""
+
+
+def construir_catalogo(itens, cfg, repo):
     e = html.escape
     itens = sorted(itens, key=lambda x: (x["autor"].lower(), x["titulo"].lower()))
-    cartoes = "\n".join(
-        f'<a class="livro" href="{e(i["slug"])}/" data-busca="{e((i["titulo"] + " " + i["autor"]).lower())}">'
-        f'<h2>{e(i["titulo"])}</h2><p>{e(i["autor"])}'
-        f'{" · " + str(i["ano"]) if i.get("ano") else ""} · '
-        f'<span class="selo {e(i["status"])}">{ROTULO.get(i["status"], i["status"])}</span></p></a>'
-        for i in itens)
-    destaques = "\n".join(
-        f'<a class="destaque" href="{e(d["url"])}"><b>{e(d["titulo"])}</b><span>{e(d.get("texto", ""))}</span></a>'
-        for d in cfg.get("destaques") or [])
-    pagina = f"""<!DOCTYPE html>
-<html lang="{e(cfg.get('lang', 'es'))}"><head><meta charset="utf-8">
+    gh = f"https://github.com/{repo}/issues" if repo else "#"
+    # idiomas dos livros (filtro), com o nome escrito no próprio idioma
+    langs = sorted({x["idioma"].split("-")[0] for x in itens})
+    for i in idiomas(cfg):
+        t, pre = TEXTOS[i], prefixo(cfg, i)
+        raiz = "../" if pre else ""
+        pasta = DIST / pre
+        pasta.mkdir(parents=True, exist_ok=True)
+        cartoes = "\n".join(
+            f'<a class="livro" href="{raiz}{e(x["slug"])}/" data-idioma="{e(x["idioma"].split("-")[0])}" '
+            f'data-busca="{e((x["titulo"] + " " + x["autor"]).lower())}">'
+            f'<h2 lang="{e(x["idioma"])}">{e(x["titulo"])}</h2><p>{e(x["autor"])}'
+            f'{" · " + str(x["ano"]) if x.get("ano") else ""} · '
+            f'<span class="selo {e(x["status"])}">{e(t["rotulo"].get(x["status"], x["status"]))}</span></p></a>'
+            for x in itens)
+        filtros = ""
+        if len(langs) > 1:
+            filtros = ('<div class="filtros"><button class="ativo" data-idioma="">' + e(t["todos"]) + '</button>'
+                       + "".join(f'<button data-idioma="{l}" lang="{l}">'
+                                 f'{e(TEXTOS[l]["nome_idioma"]) if l in TEXTOS else l}</button>' for l in langs)
+                       + '</div>')
+        destaque = (f'<a class="destaque" href="{e(cfg["destaque_url"])}"><b>{e(t["destaque_titulo"])}</b>'
+                    f'<span>{e(t["destaque_texto"])}</span></a>') if cfg.get("destaque_url") else ""
+        pagina = f"""<!DOCTYPE html>
+<html lang="{i}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(cfg.get('nome', 'Biblioteca'))}</title>
-<meta name="description" content="{e(cfg.get('descricao', ''))}">
-<link rel="stylesheet" href="estilo.css"></head><body>
-{topo(cfg)}
+<title>{e(t['nome'])}</title>
+<meta name="description" content="{e(t['descricao'])}">
+{alternativas(cfg, raiz)}
+<link rel="stylesheet" href="{raiz}estilo.css"></head><body>
+{topo(cfg, i, raiz, trocar="")}
 <main>
-<p class="intro">{e(cfg.get('descricao', ''))}</p>
-{destaques}
-<input id="busca" type="search" placeholder="Buscar por título ou autor…" aria-label="Buscar">
+<p class="intro">{e(t['descricao'])}</p>
+{destaque}
+<input id="busca" type="search" placeholder="{e(t['buscar'])}" aria-label="{e(t['buscar'])}">
+{filtros}
 <div id="lista">
 {cartoes}
 </div>
 </main>
-<footer>{len(itens)} livro(s). Todos em domínio público; textos livres para ler, copiar e redistribuir. · <a href="colaborar.html">Como colaborar</a></footer>
-<script>
-const b=document.getElementById('busca');
-b.addEventListener('input',()=>{{const q=b.value.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'');
-document.querySelectorAll('.livro').forEach(el=>{{const t=el.dataset.busca.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'');
-el.style.display=t.includes(q)?'':'none';}});}});
-</script>
+<footer>{e(t['rodape'].format(n=len(itens)))} · <a href="colaborar.html">{e(t['como_colaborar'])}</a></footer>
+{BUSCA_JS}
 </body></html>"""
-    (DIST / "index.html").write_text(pagina, encoding="utf-8")
-    repo = os.environ.get("GITHUB_REPOSITORY") or cfg.get("repositorio", "")
-    gh = f"https://github.com/{repo}" if repo else "#"
-    colab = f"""<!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Como colaborar — {e(cfg.get('nome', 'Biblioteca'))}</title><link rel="stylesheet" href="estilo.css"></head><body>
-{topo(cfg)}
-<main><h1>Como colaborar</h1>
-<p>Esta biblioteca é gratuita e feita a muitas mãos. Os textos vêm de escaneamentos antigos e passam por OCR, então sempre há o que corrigir.</p>
-<h2>Corrigir um erro</h2>
-<p>Abra o livro e clique em <b>Ajudar a revisar</b>. Você verá a página escaneada ao lado do texto: corrija o que estiver diferente e clique em <b>Enviar correção</b>. Não precisa de cadastro. Cada correção é conferida antes de entrar no livro.</p>
-<h2>Revisar um livro inteiro</h2>
-<p>Livros marcados como <em>automático</em> ou <em>corrigido</em> precisam de uma leitura atenta, página por página. Se quiser adotar um livro inteiro ou um capítulo, <a href="{gh}/issues/new?title=Quero%20revisar%3A%20">avise qual</a>, para que duas pessoas não revisem a mesma parte.</p>
-<h2>Sugerir um livro</h2>
-<p>Conhece uma obra católica em domínio público (autor e tradutor falecidos há mais de 70 anos) que só existe em escaneamento? <a href="{gh}/issues/new?title=Sugest%C3%A3o%20de%20livro%3A%20">Sugira aqui</a>, de preferência com o link do PDF.</p>
-</main></body></html>"""
-    (DIST / "colaborar.html").write_text(colab, encoding="utf-8")
+        (pasta / "index.html").write_text(pagina, encoding="utf-8")
+        colab = f"""<!DOCTYPE html>
+<html lang="{i}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(t['como_colaborar'])} — {e(t['nome'])}</title>
+{alternativas(cfg, raiz, "colaborar.html")}
+<link rel="stylesheet" href="{raiz}estilo.css"></head><body>
+{topo(cfg, i, raiz, trocar="colaborar.html")}
+<main>{t['colaborar_html'].replace('{issues}', gh)}</main></body></html>"""
+        (pasta / "colaborar.html").write_text(colab, encoding="utf-8")
     (DIST / "catalogo.json").write_text(json.dumps(itens, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
@@ -194,7 +241,7 @@ def main():
             continue
         print(f"- {pasta.name}")
         itens.append(construir_livro(pasta, meta, cfg, repo))
-    construir_catalogo(itens, cfg)
+    construir_catalogo(itens, cfg, repo)
     (DIST / ".nojekyll").touch()
     print(f"Site gerado em dist/ com {len(itens)} livro(s).")
 

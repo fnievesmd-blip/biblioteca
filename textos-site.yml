@@ -1,0 +1,103 @@
+# Textos da interface do site, um bloco por idioma.
+# Os livros ficam sempre no idioma original; isto só traduz menus, botões e páginas fixas.
+# Quais idiomas são publicados está em biblioteca.yml ("idiomas"). O primeiro da lista fica na raiz do site.
+# Em "colaborar_*", {issues} vira o link do GitHub.
+
+es:
+  nome_idioma: Español
+  nome: Biblioteca de Clásicos Católicos
+  descricao: Libros católicos antiguos de dominio público, transcritos de los escaneos originales para leer en el celular, en el Kindle y en papel.
+  buscar: Buscar por título o autor…
+  todos: Todos
+  rodape: "{n} libro(s). Todos de dominio público; textos libres para leer, copiar y redistribuir."
+  como_colaborar: Cómo colaborar
+  destaque_titulo: Año Cristiano en audio
+  destaque_texto: El Año Cristiano del P. Juan Croisset, un episodio por día — vida del santo, misa del día, meditación y propósitos.
+  status:
+    automatico: Texto automático — puede tener errores de OCR
+    corrigido: Texto corregido — revisión final en curso
+    revisado: Edición revisada
+  rotulo: {automatico: automático, corrigido: corregido, revisado: revisado}
+  baixar_epub: EPUB (Kindle, Kobo, celular)
+  baixar_pdf: PDF
+  baixar_md: Texto (Markdown)
+  ajudar: ✎ Ayudar a revisar
+  original: Escaneo original
+  erro_revisar: "¿Encontró un error? <a href=\"revisar/\">Corríjalo aquí</a>, comparando con la página escaneada. No hace falta registrarse."
+  erro_aviso: "¿Encontró un error de tipeo? <a href=\"{url}\">Avise aquí</a>."
+  meta_livro: "{titulo}, de {autor} — edición digital gratuita de dominio público."
+  colaborar_html: |
+    <h1>Cómo colaborar</h1>
+    <p>Esta biblioteca es gratuita y está hecha entre muchos. Los textos vienen de escaneos antiguos y pasan por OCR, así que siempre hay algo para corregir.</p>
+    <h2>Corregir un error</h2>
+    <p>Abra el libro y haga clic en <b>Ayudar a revisar</b>. Verá la página escaneada junto al texto: corrija lo que esté distinto y haga clic en <b>Enviar corrección</b>. No hace falta registrarse. Cada corrección se revisa antes de entrar al libro.</p>
+    <h2>Revisar un libro entero</h2>
+    <p>Los libros marcados como <em>automático</em> o <em>corregido</em> necesitan una lectura atenta, página por página. Si quiere adoptar un libro o un capítulo, <a href="{issues}/new?title=Quiero%20revisar%3A%20">avise cuál</a>, para que dos personas no revisen la misma parte.</p>
+    <h2>Sugerir un libro</h2>
+    <p>¿Conoce una obra católica de dominio público (autor y traductor fallecidos hace más de 70 años) que solo exista escaneada? <a href="{issues}/new?title=Sugerencia%20de%20libro%3A%20">Sugiérala aquí</a>, si es posible con el enlace al PDF.</p>
+
+pt:
+  nome_idioma: Português
+  nome: Biblioteca de Clássicos Católicos
+  descricao: Livros católicos antigos em domínio público, transcritos dos escaneamentos originais para leitura no celular, no Kindle e no papel.
+  buscar: Buscar por título ou autor…
+  todos: Todos
+  rodape: "{n} livro(s). Todos em domínio público; textos livres para ler, copiar e redistribuir."
+  como_colaborar: Como colaborar
+  destaque_titulo: Año Cristiano em áudio
+  destaque_texto: O Año Cristiano do Pe. Juan Croisset (em espanhol), um episódio por dia — vida do santo, missa do dia, meditação e propósitos.
+  status:
+    automatico: Texto automático — pode conter erros de OCR
+    corrigido: Texto corrigido — revisão final em andamento
+    revisado: Edição revisada
+  rotulo: {automatico: automático, corrigido: corrigido, revisado: revisado}
+  baixar_epub: EPUB (Kindle, Kobo, celular)
+  baixar_pdf: PDF
+  baixar_md: Texto (Markdown)
+  ajudar: ✎ Ajudar a revisar
+  original: Escaneamento original
+  erro_revisar: "Achou um erro? <a href=\"revisar/\">Corrija aqui</a>, comparando com a página escaneada. Não precisa de cadastro."
+  erro_aviso: "Achou um erro de digitação? <a href=\"{url}\">Avise aqui</a>."
+  meta_livro: "{titulo}, de {autor} — edição digital gratuita em domínio público."
+  colaborar_html: |
+    <h1>Como colaborar</h1>
+    <p>Esta biblioteca é gratuita e feita a muitas mãos. Os textos vêm de escaneamentos antigos e passam por OCR, então sempre há o que corrigir.</p>
+    <h2>Corrigir um erro</h2>
+    <p>Abra o livro e clique em <b>Ajudar a revisar</b>. Você verá a página escaneada ao lado do texto: corrija o que estiver diferente e clique em <b>Enviar correção</b>. Não precisa de cadastro. Cada correção é conferida antes de entrar no livro.</p>
+    <h2>Revisar um livro inteiro</h2>
+    <p>Livros marcados como <em>automático</em> ou <em>corrigido</em> precisam de uma leitura atenta, página por página. Se quiser adotar um livro inteiro ou um capítulo, <a href="{issues}/new?title=Quero%20revisar%3A%20">avise qual</a>, para que duas pessoas não revisem a mesma parte.</p>
+    <h2>Sugerir um livro</h2>
+    <p>Conhece uma obra católica em domínio público (autor e tradutor falecidos há mais de 70 anos) que só existe em escaneamento? <a href="{issues}/new?title=Sugest%C3%A3o%20de%20livro%3A%20">Sugira aqui</a>, de preferência com o link do PDF.</p>
+
+en:
+  nome_idioma: English
+  nome: Library of Catholic Classics
+  descricao: Old Catholic books in the public domain, transcribed from the original scans to read on your phone, on a Kindle or on paper.
+  buscar: Search by title or author…
+  todos: All
+  rodape: "{n} book(s). All in the public domain; free to read, copy and share."
+  como_colaborar: How to help
+  destaque_titulo: Año Cristiano in audio
+  destaque_texto: Fr. Juan Croisset's Año Cristiano (in Spanish), one episode a day — the saint's life, the Mass of the day, a meditation and resolutions.
+  status:
+    automatico: Automatic text — may contain OCR errors
+    corrigido: Corrected text — final review in progress
+    revisado: Reviewed edition
+  rotulo: {automatico: automatic, corrigido: corrected, revisado: reviewed}
+  baixar_epub: EPUB (Kindle, Kobo, phone)
+  baixar_pdf: PDF
+  baixar_md: Text (Markdown)
+  ajudar: ✎ Help proofread
+  original: Original scan
+  erro_revisar: "Found a mistake? <a href=\"revisar/\">Fix it here</a> by comparing with the scanned page. No account needed."
+  erro_aviso: "Found a typo? <a href=\"{url}\">Let us know</a>."
+  meta_livro: "{titulo}, by {autor} — free digital edition in the public domain."
+  colaborar_html: |
+    <h1>How to help</h1>
+    <p>This library is free and built by many hands. The texts come from old scans and go through OCR, so there is always something to fix.</p>
+    <h2>Fix a mistake</h2>
+    <p>Open a book and click <b>Help proofread</b>. You will see the scanned page next to the text: correct anything that differs and click <b>Send correction</b>. No account needed. Every correction is checked before it goes into the book.</p>
+    <h2>Proofread a whole book</h2>
+    <p>Books marked <em>automatic</em> or <em>corrected</em> need a careful page-by-page reading. If you would like to adopt a book or a chapter, <a href="{issues}/new?title=I%20want%20to%20proofread%3A%20">tell us which</a>, so two people don't review the same part.</p>
+    <h2>Suggest a book</h2>
+    <p>Do you know a public-domain Catholic work (author and translator dead for more than 70 years) that only exists as a scan? <a href="{issues}/new?title=Book%20suggestion%3A%20">Suggest it here</a>, ideally with a link to the PDF.</p>

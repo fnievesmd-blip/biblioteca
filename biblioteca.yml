@@ -1,7 +1,8 @@
 # Configuração geral do site (pode mudar à vontade)
-nome: Biblioteca de Clássicos Católicos
-descricao: Livros católicos antigos em domínio público, transcritos dos escaneamentos originais para leitura no celular, no Kindle e no papel.
-lang: es
+# Nome, descrição e demais textos da interface estão em textos-site.yml, por idioma.
+# Idiomas publicados: o primeiro fica na raiz do site, os outros em /pt/, /en/...
+# Para publicar em inglês, acrescente "en" (os textos já estão prontos).
+idiomas: [es, pt]
 
 # Menu comum aos sites do projeto (aparece no topo de todas as páginas)
 rede:
@@ -10,11 +11,8 @@ rede:
   - nome: Año Cristiano (podcast)
     url: https://fnievesmd-blip.github.io/ano-cristiano/
 
-# Destaques no topo do catálogo (outros projetos ligados à biblioteca)
-destaques:
-  - titulo: Año Cristiano en audio
-    texto: El Año Cristiano del P. Juan Croisset, un episodio por día — vida del santo, misa del día, meditación y propósitos.
-    url: https://fnievesmd-blip.github.io/ano-cristiano/
+# Destaque no topo do catálogo (o título e o texto, por idioma, estão em textos-site.yml)
+destaque_url: https://fnievesmd-blip.github.io/ano-cristiano/
 
 # Revisão colaborativa sem cadastro (ver worker/COMO-INSTALAR.md).
 # Enquanto vazio, o botão "Enviar" da página Revisar abre o editor do GitHub.

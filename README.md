@@ -66,3 +66,10 @@ pip install pyyaml weasyprint
 python scripts/ocr.py
 python scripts/construir.py   # o site fica em dist/
 ```
+
+## Idiomas do site
+
+Os livros ficam sempre no idioma original. A interface (menus, botões, "Como colaborar") sai em
+cada idioma listado em `idiomas:` no `biblioteca.yml`: o primeiro na raiz do site, os outros em
+`/pt/`, `/en/`... Os textos estão em `textos-site.yml`. A página de cada livro usa o idioma do próprio livro.
+Para publicar em inglês, acrescente `en` à lista (os textos já estão prontos).

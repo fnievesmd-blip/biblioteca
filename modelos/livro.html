@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>$title$ — $author$</title>
-<meta name="description" content="$title$, de $author$ — edição digital gratuita em domínio público.">
+<meta name="description" content="$meta_descricao$">
 <link rel="stylesheet" href="../estilo.css">
 </head>
 <body>
@@ -16,11 +16,11 @@ $topo$
 <p class="ficha">$ficha$</p>
 <span class="selo $status$">$status_texto$</span>
 <div class="baixar">
-<a href="$slug$.epub">EPUB (Kindle, Kobo, celular)</a>
-<a href="$slug$.pdf">PDF</a>
-<a href="$slug$.md">Texto (Markdown)</a>
-$if(revisar)$<a class="ajudar" href="revisar/">✎ Ajudar a revisar</a>$endif$
-$if(fonte_url)$<a href="$fonte_url$">Escaneamento original</a>$endif$
+<a href="$slug$.epub">$baixar_epub$</a>
+<a href="$slug$.pdf">$baixar_pdf$</a>
+<a href="$slug$.md">$baixar_md$</a>
+$if(revisar)$<a class="ajudar" href="revisar/">$ajudar$</a>$endif$
+$if(fonte_url)$<a href="$fonte_url$">$original$</a>$endif$
 </div>
 $if(descricao)$<p>$descricao$</p>$endif$
 </section>
@@ -28,7 +28,7 @@ $if(toc)$<nav id="TOC">$table-of-contents$</nav>$endif$
 <article>
 $body$
 </article>
-$if(revisar)$<p class="erro">Achou um erro? <a href="revisar/">Corrija aqui</a>, comparando com a página escaneada. Não precisa de cadastro.</p>$else$<p class="erro">Achou um erro de digitação? <a href="$erro_url$">Avise aqui</a>.</p>$endif$
+<p class="erro">$erro$</p>
 </main>
 </body>
 </html>

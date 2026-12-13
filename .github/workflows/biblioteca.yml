@@ -3,7 +3,7 @@ name: Biblioteca
 on:
   push:
     branches: [main]
-    paths: ["livros/**", "scripts/**", "modelos/**", "biblioteca.yml", ".github/workflows/**"]
+    paths: ["livros/**", "scripts/**", "modelos/**", "biblioteca.yml", "textos-site.yml", ".github/workflows/**"]
   workflow_dispatch:
     inputs:
       refazer:
