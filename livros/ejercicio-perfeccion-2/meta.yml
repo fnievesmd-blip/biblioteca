@@ -1,10 +1,8 @@
 titulo: Ejercicio de perfección y virtudes cristianas — Parte segunda
 autor: P. Alonso Rodríguez, S.J.
-autor_falecimento: 1616          # para conferir o domínio público
-ano: 1609                        # ano da obra original
-edicao_origem: Barcelona, 1861   # edição escaneada que serviu de fonte
-idioma: spa+lat                  # idiomas do Tesseract (spa, por, eng, lat, ita, fra, deu)
-status: automatico               # automatico | revisado
-descricao: Segunda parte do clássico de ascética do jesuíta Alonso Rodríguez, lido por gerações em noviciados e casas religiosas.
-# paginas_ignorar: 1-4           # capa, folhas em branco, índice final…
-# fonte_url: https://archive.org/download/...pdf   # use se o PDF passar de 100 MB
+autor_falecimento: 1616
+ano: 1609
+edicao_origem: Barcelona, Librería Religiosa (Imprenta de Pablo Riera), 1861 — exemplar digitalizado pelo Google Books
+idioma: spa+lat
+status: automatico    # automatico | corrigido | revisado
+descricao: De varios medios para alcanzar la virtud y perfección — tratados de la mortificación, la modestia y el silencio, la humildad, las tentaciones, la afición desordenada a los parientes, la tristeza y la alegría, los bienes que tenemos en Cristo y la sagrada comunión y la Misa.

@@ -31,3 +31,6 @@ article h1+p,article h2+p{text-indent:0}
 .livro p{margin:0;color:var(--suave);font-size:.95rem}
 footer{max-width:44rem;margin:0 auto;padding:0 1.25rem 3rem;color:var(--suave);font-size:.85rem}
 @media print{header.topo,.baixar,nav#TOC,.erro{display:none}}
+main>h1{font-weight:normal;font-size:2rem;margin:.5rem 0 1rem}
+main>h2{font-weight:normal;font-size:1.25rem;color:var(--acento);margin:2rem 0 .5rem}
+.selo.corrigido{background:#e3e8f0;color:#2c3e5c}

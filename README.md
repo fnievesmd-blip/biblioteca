@@ -26,7 +26,7 @@ Para acompanhar, use a aba **Actions**. Um livro de 600 páginas leva uns 15 a 3
   Para editar com mais conforto, aperte `.` na página do repositório: abre um editor completo no navegador.
 - Para saber por onde começar, veja `relatorio_ocr.md`: ele lista as páginas do PDF em que o OCR teve menos confiança.
 - No `texto.md`, `#` marca título de tratado/livro/parte e `##` marca capítulo. Essas marcas viram o sumário do EPUB.
-- Quando terminar, mude `status: automatico` para `status: revisado` no `meta.yml`. O selo do site muda.
+- Status possíveis: `automatico` (OCR com limpeza automática), `corrigido` (já passou por correção, falta revisão final) e `revisado`. Quando terminar, mude para `status: revisado` no `meta.yml`. O selo do site muda.
 - Os leitores podem avisar de erros pelo link no fim de cada livro. Os avisos chegam como *Issues*.
 
 ## Refazer o OCR de um livro

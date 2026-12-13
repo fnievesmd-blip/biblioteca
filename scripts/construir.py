@@ -20,7 +20,9 @@ from comum import RAIZ, config, lang_html, livros  # noqa: E402
 DIST = RAIZ / "dist"
 MODELOS = RAIZ / "modelos"
 STATUS = {"automatico": "Texto automático — pode conter erros de OCR",
+          "corrigido": "Texto corrigido — revisão final em andamento",
           "revisado": "Edição revisada"}
+ROTULO = {"automatico": "automático", "corrigido": "corrigido", "revisado": "revisado"}
 
 
 def ficha(meta):
@@ -87,7 +89,7 @@ def construir_catalogo(itens, cfg):
         f'<a class="livro" href="{e(i["slug"])}/" data-busca="{e((i["titulo"] + " " + i["autor"]).lower())}">'
         f'<h2>{e(i["titulo"])}</h2><p>{e(i["autor"])}'
         f'{" · " + str(i["ano"]) if i.get("ano") else ""} · '
-        f'<span class="selo {e(i["status"])}">{"revisado" if i["status"] == "revisado" else "automático"}</span></p></a>'
+        f'<span class="selo {e(i["status"])}">{ROTULO.get(i["status"], i["status"])}</span></p></a>'
         for i in itens)
     pagina = f"""<!DOCTYPE html>
 <html lang="{e(cfg.get('lang', 'es'))}"><head><meta charset="utf-8">
@@ -103,7 +105,7 @@ def construir_catalogo(itens, cfg):
 {cartoes}
 </div>
 </main>
-<footer>{len(itens)} livro(s). Todos em domínio público; textos livres para ler, copiar e redistribuir.</footer>
+<footer>{len(itens)} livro(s). Todos em domínio público; textos livres para ler, copiar e redistribuir. · <a href="colaborar.html">Como colaborar</a></footer>
 <script>
 const b=document.getElementById('busca');
 b.addEventListener('input',()=>{{const q=b.value.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'');
@@ -112,6 +114,22 @@ el.style.display=t.includes(q)?'':'none';}});}});
 </script>
 </body></html>"""
     (DIST / "index.html").write_text(pagina, encoding="utf-8")
+    repo = os.environ.get("GITHUB_REPOSITORY") or cfg.get("repositorio", "")
+    gh = f"https://github.com/{repo}" if repo else "#"
+    colab = f"""<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Como colaborar — {e(cfg.get('nome', 'Biblioteca'))}</title><link rel="stylesheet" href="estilo.css"></head><body>
+<header class="topo"><a href="./">{e(cfg.get('nome', 'Biblioteca'))}</a></header>
+<main><h1>Como colaborar</h1>
+<p>Esta biblioteca é gratuita e feita a muitas mãos. Os textos vêm de escaneamentos antigos e passam por OCR, então sempre há o que corrigir.</p>
+<h2>Corrigir um erro</h2>
+<p>No fim de cada livro há um link “Avise aqui”. Diga o capítulo, como está e como deveria ficar. Quem tiver conta no GitHub pode também editar o arquivo <code>texto.md</code> do livro diretamente <a href="{gh}">no repositório</a> e propor a correção.</p>
+<h2>Revisar um livro inteiro</h2>
+<p>Livros marcados como <em>automático</em> ou <em>corrigido</em> precisam de uma leitura atenta comparando com o escaneamento original. Se quiser adotar um livro, <a href="{gh}/issues/new?title=Quero%20revisar%3A%20">avise qual</a>.</p>
+<h2>Sugerir um livro</h2>
+<p>Conhece uma obra católica em domínio público (autor e tradutor falecidos há mais de 70 anos) que só existe em escaneamento? <a href="{gh}/issues/new?title=Sugest%C3%A3o%20de%20livro%3A%20">Sugira aqui</a>, de preferência com o link do PDF.</p>
+</main></body></html>"""
+    (DIST / "colaborar.html").write_text(colab, encoding="utf-8")
     (DIST / "catalogo.json").write_text(json.dumps(itens, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
