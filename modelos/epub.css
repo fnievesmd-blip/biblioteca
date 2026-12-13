@@ -1,0 +1,7 @@
+body{font-family:serif;line-height:1.5}
+h1{text-align:center;font-weight:normal;font-variant:small-caps;margin:2em 0 1em;page-break-before:always}
+h2{text-align:center;font-weight:normal;margin:2em 0 1em;page-break-before:always}
+p{text-align:justify;text-indent:1.5em;margin:0}
+h1+p,h2+p{text-indent:0}
+.title-page{text-align:center}
+h1+h2{page-break-before:avoid}

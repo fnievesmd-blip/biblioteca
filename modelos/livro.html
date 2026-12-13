@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="$lang$">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$title$ — $author$</title>
+<meta name="description" content="$title$, de $author$ — edição digital gratuita em domínio público.">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<header class="topo"><a href="../">$biblioteca$</a></header>
+<main>
+<section class="capa">
+<h1>$title$</h1>
+<p class="autor">$author$</p>
+<p class="ficha">$ficha$</p>
+<span class="selo $status$">$status_texto$</span>
+<div class="baixar">
+<a href="$slug$.epub">EPUB (Kindle, Kobo, celular)</a>
+<a href="$slug$.pdf">PDF</a>
+<a href="$slug$.md">Texto (Markdown)</a>
+$if(fonte_url)$<a href="$fonte_url$">Escaneamento original</a>$endif$
+</div>
+$if(descricao)$<p>$descricao$</p>$endif$
+</section>
+$if(toc)$<nav id="TOC">$table-of-contents$</nav>$endif$
+<article>
+$body$
+</article>
+<p class="erro">Achou um erro de digitação? <a href="$erro_url$">Avise aqui</a>.</p>
+</main>
+</body>
+</html>

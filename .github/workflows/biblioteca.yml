@@ -1,0 +1,66 @@
+name: Biblioteca
+
+on:
+  push:
+    branches: [main]
+    paths: ["livros/**", "scripts/**", "modelos/**", "biblioteca.yml", ".github/workflows/**"]
+  workflow_dispatch:
+    inputs:
+      refazer:
+        description: "Slug de um livro para refazer o OCR do zero (opcional)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: biblioteca
+  cancel-in-progress: false
+
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Instalar Tesseract, Poppler, Pandoc e WeasyPrint
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q poppler-utils pandoc fonts-dejavu \
+            libpango-1.0-0 libpangoft2-1.0-0 \
+            tesseract-ocr tesseract-ocr-spa tesseract-ocr-por tesseract-ocr-eng \
+            tesseract-ocr-lat tesseract-ocr-ita tesseract-ocr-fra tesseract-ocr-deu
+          pip install -q pyyaml weasyprint
+
+      - name: OCR dos livros novos
+        env:
+          REFAZER: ${{ inputs.refazer }}
+        run: |
+          if [ -n "$REFAZER" ]; then python scripts/ocr.py --refazer "$REFAZER"; else python scripts/ocr.py; fi
+
+      - name: Guardar o texto gerado no repositório
+        run: |
+          git config user.name "biblioteca-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add livros
+          if ! git diff --cached --quiet; then
+            git commit -m "OCR automático"
+            git push
+          fi
+
+      - name: Construir o site (EPUB, PDF, páginas)
+        run: python scripts/construir.py
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deploy
+        uses: actions/deploy-pages@v4

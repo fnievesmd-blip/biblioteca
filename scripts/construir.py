@@ -1,0 +1,138 @@
+"""Constrói o site da biblioteca em dist/: catálogo + página, EPUB, PDF e Markdown de cada livro.
+
+Uso:  python scripts/construir.py
+"""
+import html
+import json
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+import urllib.parse
+from pathlib import Path
+
+import yaml
+
+sys.path.insert(0, str(Path(__file__).parent))
+from comum import RAIZ, config, lang_html, livros  # noqa: E402
+
+DIST = RAIZ / "dist"
+MODELOS = RAIZ / "modelos"
+STATUS = {"automatico": "Texto automático — pode conter erros de OCR",
+          "revisado": "Edição revisada"}
+
+
+def ficha(meta):
+    partes = [meta.get("edicao_origem"), meta.get("tradutor") and f"Trad. {meta['tradutor']}"]
+    return " · ".join(p for p in partes if p)
+
+
+def pandoc(entrada, saida, *args):
+    subprocess.run(["pandoc", str(entrada), "-f", "markdown-smart", "-o", str(saida), *args],
+                   check=True)
+
+
+def construir_livro(pasta, meta, cfg, repo):
+    slug = meta["slug"]
+    texto = pasta / "texto.md"
+    destino = DIST / slug
+    destino.mkdir(parents=True, exist_ok=True)
+    titulo, autor, lang = meta.get("titulo", slug), meta.get("autor", ""), lang_html(meta)
+
+    with tempfile.NamedTemporaryFile("w", suffix=".yml", delete=False, encoding="utf-8") as f:
+        yaml.safe_dump({"title": titulo, "author": autor, "lang": lang,
+                        "rights": "Domínio público", "publisher": cfg.get("nome", "")},
+                       f, allow_unicode=True)
+        metafile = f.name
+
+    # EPUB
+    pandoc(texto, destino / f"{slug}.epub", "--metadata-file", metafile, "--toc",
+           "--split-level=2", "--css", str(MODELOS / "epub.css"))
+
+    # Página web
+    erro_url = (f"https://github.com/{repo}/issues/new?" + urllib.parse.urlencode(
+        {"title": f"Erro em {titulo}", "body": "Capítulo/trecho:\n\nComo está:\n\nComo deveria ser:\n"})
+        if repo else "#")
+    variaveis = {"biblioteca": cfg.get("nome", "Biblioteca"), "slug": slug,
+                 "ficha": ficha(meta), "status": meta["status"],
+                 "status_texto": STATUS.get(meta["status"], meta["status"]),
+                 "descricao": meta.get("descricao", ""), "fonte_url": meta.get("fonte_url", ""),
+                 "erro_url": erro_url}
+    vs = [a for k, v in variaveis.items() if v for a in ("-V", f"{k}={v}")]
+    pandoc(texto, destino / "index.html", "--metadata-file", metafile, "--standalone",
+           "--template", str(MODELOS / "livro.html"), "--toc", "--toc-depth=2", *vs)
+
+    # PDF (A5) via WeasyPrint
+    from weasyprint import HTML, CSS
+    corpo = subprocess.run(["pandoc", str(texto), "-f", "markdown-smart", "-t", "html"],
+                           capture_output=True, text=True, check=True).stdout
+    e = html.escape
+    pagina = (f'<html lang="{lang}"><body><section class="rosto"><h1>{e(titulo)}</h1>'
+              f'<p class="autor">{e(autor)}</p><p class="ficha">{e(ficha(meta))}<br>'
+              f'{e(cfg.get("nome", ""))}</p></section>{corpo}</body></html>')
+    HTML(string=pagina).write_pdf(destino / f"{slug}.pdf",
+                                  stylesheets=[CSS(filename=str(MODELOS / "pdf.css"))])
+
+    shutil.copy(texto, destino / f"{slug}.md")
+    os.unlink(metafile)
+    return {"slug": slug, "titulo": titulo, "autor": autor, "idioma": lang,
+            "status": meta["status"], "ano": meta.get("ano"), "descricao": meta.get("descricao", "")}
+
+
+def construir_catalogo(itens, cfg):
+    e = html.escape
+    itens = sorted(itens, key=lambda x: (x["autor"].lower(), x["titulo"].lower()))
+    cartoes = "\n".join(
+        f'<a class="livro" href="{e(i["slug"])}/" data-busca="{e((i["titulo"] + " " + i["autor"]).lower())}">'
+        f'<h2>{e(i["titulo"])}</h2><p>{e(i["autor"])}'
+        f'{" · " + str(i["ano"]) if i.get("ano") else ""} · '
+        f'<span class="selo {e(i["status"])}">{"revisado" if i["status"] == "revisado" else "automático"}</span></p></a>'
+        for i in itens)
+    pagina = f"""<!DOCTYPE html>
+<html lang="{e(cfg.get('lang', 'es'))}"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(cfg.get('nome', 'Biblioteca'))}</title>
+<meta name="description" content="{e(cfg.get('descricao', ''))}">
+<link rel="stylesheet" href="estilo.css"></head><body>
+<header class="topo"><a href="./">{e(cfg.get('nome', 'Biblioteca'))}</a></header>
+<main>
+<p class="intro">{e(cfg.get('descricao', ''))}</p>
+<input id="busca" type="search" placeholder="Buscar por título ou autor…" aria-label="Buscar">
+<div id="lista">
+{cartoes}
+</div>
+</main>
+<footer>{len(itens)} livro(s). Todos em domínio público; textos livres para ler, copiar e redistribuir.</footer>
+<script>
+const b=document.getElementById('busca');
+b.addEventListener('input',()=>{{const q=b.value.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'');
+document.querySelectorAll('.livro').forEach(el=>{{const t=el.dataset.busca.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'');
+el.style.display=t.includes(q)?'':'none';}});}});
+</script>
+</body></html>"""
+    (DIST / "index.html").write_text(pagina, encoding="utf-8")
+    (DIST / "catalogo.json").write_text(json.dumps(itens, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def main():
+    cfg = config()
+    repo = os.environ.get("GITHUB_REPOSITORY") or cfg.get("repositorio", "")
+    if DIST.exists():
+        shutil.rmtree(DIST)
+    DIST.mkdir()
+    shutil.copy(MODELOS / "estilo.css", DIST / "estilo.css")
+    itens = []
+    for pasta, meta in livros():
+        if not (pasta / "texto.md").exists():
+            print(f"- {pasta.name}: ainda sem texto.md, pulando")
+            continue
+        print(f"- {pasta.name}")
+        itens.append(construir_livro(pasta, meta, cfg, repo))
+    construir_catalogo(itens, cfg)
+    (DIST / ".nojekyll").touch()
+    print(f"Site gerado em dist/ com {len(itens)} livro(s).")
+
+
+if __name__ == "__main__":
+    main()
