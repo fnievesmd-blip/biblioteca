@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revisar — __TITULO__</title>
+<link rel="stylesheet" href="../../estilo.css">
+<style>
+body{font-size:17px}
+.barra{position:sticky;top:0;z-index:5;background:var(--papel);border-bottom:1px solid var(--linha);padding:.6rem 1rem;display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;font-family:system-ui,sans-serif;font-size:.9rem}
+.barra .livro{flex:1 1 14rem;min-width:0}
+.barra .livro a{color:var(--tinta);text-decoration:none}
+.barra .livro small{display:block;color:var(--suave)}
+.nav{display:flex;gap:.35rem;align-items:center}
+.nav button,.nav input{font:inherit;padding:.4rem .6rem;border:1px solid var(--linha);background:#fff;border-radius:4px}
+.nav input{width:4.5rem;text-align:center}
+.nav button:disabled{opacity:.4}
+.mesa{display:grid;grid-template-columns:1fr 1fr;gap:1rem;padding:1rem;max-width:90rem;margin:0 auto}
+@media(max-width:860px){.mesa{grid-template-columns:1fr}}
+.scan{background:#fff;border:1px solid var(--linha);border-radius:4px;overflow:auto;max-height:calc(100vh - 7rem);position:sticky;top:4.5rem}
+@media(max-width:860px){.scan{position:static;max-height:60vh}}
+.scan img{display:block;width:100%;cursor:zoom-in}
+.scan.zoom img{width:180%;cursor:zoom-out}
+.scan .sem{padding:2rem;color:var(--suave);font:.9rem system-ui,sans-serif}
+.editor{display:flex;flex-direction:column;gap:.75rem;font-family:system-ui,sans-serif;font-size:.9rem}
+textarea{width:100%;min-height:60vh;font:17px/1.6 "Iowan Old Style",Palatino,Georgia,serif;padding:.9rem;border:1px solid var(--linha);border-radius:4px;background:#fff;color:var(--tinta);resize:vertical}
+textarea:focus{outline:2px solid var(--ouro);outline-offset:-1px}
+.dicas{color:var(--suave);line-height:1.45}
+.dicas summary{cursor:pointer;color:var(--tinta)}
+.dicas ul{margin:.4rem 0 0;padding-left:1.1rem}
+.campos{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.campos input{font:inherit;padding:.5rem .6rem;border:1px solid var(--linha);border-radius:4px;background:#fff}
+@media(max-width:500px){.campos{grid-template-columns:1fr}}
+.acoes{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.btn{font:600 .95rem system-ui,sans-serif;padding:.65rem 1.1rem;border-radius:4px;border:1px solid var(--acento);background:var(--acento);color:#fff;cursor:pointer}
+.btn:disabled{opacity:.45;cursor:default}
+.btn.sec{background:#fff;color:var(--acento)}
+.estado{color:var(--suave)}
+.msg{padding:.7rem .9rem;border-radius:4px;display:none}
+.msg.ok{display:block;background:#dcebd9;color:#24502a}
+.msg.erro{display:block;background:#f6dcdc;color:#7a1f1f}
+.enviada{font:600 .72rem system-ui,sans-serif;background:#dcebd9;color:#24502a;padding:.2rem .45rem;border-radius:3px;display:none}
+</style>
+</head>
+<body>
+<div class="barra">
+  <div class="livro"><a href="../">← __TITULO__</a><small>Revisão colaborativa · __BIBLIOTECA__</small></div>
+  <div class="nav">
+    <button id="ant" aria-label="Página anterior">‹</button>
+    <input id="num" type="number" min="1" inputmode="numeric" aria-label="Página">
+    <span id="total"></span>
+    <button id="prox" aria-label="Próxima página">›</button>
+  </div>
+</div>
+
+<div class="mesa">
+  <div class="scan" id="scan"></div>
+  <div class="editor">
+    <div class="acoes"><strong id="titulo-pag"></strong><span class="enviada" id="selo-enviada">correção enviada</span></div>
+    <textarea id="texto" spellcheck="true" aria-label="Texto da página"></textarea>
+    <details class="dicas">
+      <summary>Como revisar (leia antes da primeira vez)</summary>
+      <ul>
+        <li>Compare com a imagem e corrija só o que estiver diferente do original.</li>
+        <li><b>Não modernize</b> a ortografia: se o livro diz «mortificacion» ou «sôbre», deixe assim.</li>
+        <li>Parágrafos são separados por uma linha em branco. Dentro do parágrafo, as quebras de linha não importam.</li>
+        <li>Pode apagar cabeçalhos, números de página e sujeira do escaneamento.</li>
+        <li>Títulos de capítulo podem ser marcados com <code>## </code> no começo da linha.</li>
+        <li>Palavra cortada no fim da linha (ex.: «perfec-» / «cion»): pode juntar ou deixar, o sistema junta sozinho.</li>
+      </ul>
+    </details>
+    <div class="campos">
+      <input id="nome" placeholder="Seu nome (opcional, para os créditos)" maxlength="80" autocomplete="name">
+      <input id="nota" placeholder="Comentário (opcional)" maxlength="300">
+    </div>
+    <input id="mel" name="site" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+    <div id="captcha"></div>
+    <div class="acoes">
+      <button class="btn" id="enviar" disabled>Enviar correção</button>
+      <button class="btn sec" id="desfazer" disabled>Desfazer mudanças</button>
+      <span class="estado" id="estado"></span>
+    </div>
+    <div class="msg" id="msg"></div>
+  </div>
+</div>
+
+<script>
+const CFG = __CONFIG__;
+const $ = id => document.getElementById(id);
+const guarda = {
+  get(k){ try { return localStorage.getItem(k); } catch(e){ return null; } },
+  set(k,v){ try { localStorage.setItem(k,v); } catch(e){} },
+  del(k){ try { localStorage.removeItem(k); } catch(e){} }
+};
+let paginas = [], atual = 0, tokenCaptcha = "";
+
+function chave(n){ return `rev:${CFG.slug}:${n}`; }
+function pag(){ return paginas[atual]; }
+
+function mostrar(i){
+  atual = Math.max(0, Math.min(paginas.length - 1, i));
+  const p = pag();
+  $("num").value = p.n;
+  $("titulo-pag").textContent = `Página ${p.n}`;
+  $("ant").disabled = atual === 0;
+  $("prox").disabled = atual === paginas.length - 1;
+  $("scan").classList.remove("zoom");
+  $("scan").innerHTML = p.img
+    ? `<img src="${p.img}" alt="Escaneamento da página ${p.n}">`
+    : `<p class="sem">Sem imagem para esta página.</p>`;
+  const img = $("scan").querySelector("img");
+  if (img) img.onclick = () => $("scan").classList.toggle("zoom");
+  $("texto").value = guarda.get(chave(p.n)) ?? p.texto;
+  $("selo-enviada").style.display = guarda.get(chave(p.n) + ":enviada") ? "inline-block" : "none";
+  $("msg").className = "msg";
+  history.replaceState(null, "", `#p=${p.n}`);
+  atualizar();
+  // pré-carrega a próxima imagem
+  const seg = paginas[atual + 1];
+  if (seg && seg.img) new Image().src = seg.img;
+}
+
+function mudou(){ return $("texto").value.trim() !== pag().texto.trim(); }
+
+function atualizar(){
+  const m = mudou();
+  $("enviar").disabled = !m || (CFG.turnstile && !tokenCaptcha);
+  $("desfazer").disabled = !m;
+  $("estado").textContent = m ? "Mudanças não enviadas" : "";
+}
+
+$("texto").addEventListener("input", () => {
+  if (mudou()) guarda.set(chave(pag().n), $("texto").value); else guarda.del(chave(pag().n));
+  atualizar();
+});
+$("desfazer").onclick = () => { guarda.del(chave(pag().n)); $("texto").value = pag().texto; atualizar(); };
+$("ant").onclick = () => mostrar(atual - 1);
+$("prox").onclick = () => mostrar(atual + 1);
+$("num").onchange = () => {
+  const i = paginas.findIndex(p => p.n === +$("num").value);
+  mostrar(i >= 0 ? i : atual);
+};
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "TEXTAREA" || e.target.tagName === "INPUT") return;
+  if (e.key === "ArrowLeft") mostrar(atual - 1);
+  if (e.key === "ArrowRight") mostrar(atual + 1);
+});
+$("nome").value = guarda.get("rev:nome") || "";
+$("nome").onchange = () => guarda.set("rev:nome", $("nome").value);
+
+function aviso(tipo, html){ const m = $("msg"); m.className = "msg " + tipo; m.innerHTML = html; }
+
+$("enviar").onclick = async () => {
+  const p = pag();
+  if (!CFG.worker) {
+    // sem servidor configurado: manda para o editor do GitHub
+    try { await navigator.clipboard.writeText($("texto").value); } catch(e) {}
+    window.open(`https://github.com/${CFG.repo}/edit/main/livros/${CFG.slug}/paginas/${String(p.n).padStart(4,"0")}.txt`, "_blank");
+    aviso("ok", "O texto corrigido foi copiado. Cole no editor do GitHub que abriu e clique em <b>Propose changes</b>.");
+    return;
+  }
+  $("enviar").disabled = true; $("estado").textContent = "Enviando…";
+  try {
+    const r = await fetch(CFG.worker, {
+      method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({ livro: CFG.slug, pagina: p.n, original: p.texto, texto: $("texto").value,
+        nome: $("nome").value, nota: $("nota").value, site: $("mel").value, captcha: tokenCaptcha })
+    });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok || !d.ok) throw new Error(d.erro || `Erro ${r.status}`);
+    guarda.set(chave(p.n) + ":enviada", "1");
+    $("selo-enviada").style.display = "inline-block";
+    aviso("ok", `Obrigado! Sua correção da página ${p.n} foi enviada e entra no livro depois de aprovada.
+      <a href="#" id="seguir">Ir para a próxima página →</a>`);
+    $("seguir").onclick = e => { e.preventDefault(); mostrar(atual + 1); };
+    $("estado").textContent = "";
+    if (window.turnstile) { turnstile.reset(); tokenCaptcha = ""; }
+  } catch (e) {
+    aviso("erro", "Não deu para enviar: " + e.message + ". Suas mudanças continuam salvas neste navegador; tente de novo em instantes.");
+    $("estado").textContent = "";
+    atualizar();
+  }
+};
+
+window.captchaOk = t => { tokenCaptcha = t; atualizar(); };
+window.captchaExpirou = () => { tokenCaptcha = ""; atualizar(); };
+if (CFG.worker && CFG.turnstile) {
+  $("captcha").innerHTML = `<div class="cf-turnstile" data-sitekey="${CFG.turnstile}" data-callback="captchaOk" data-expired-callback="captchaExpirou" data-size="flexible"></div>`;
+  const s = document.createElement("script");
+  s.src = "https://challenges.cloudflare.com/turnstile/v0/api.js"; s.async = true;
+  document.head.appendChild(s);
+}
+if (!CFG.worker) $("enviar").textContent = "Enviar pelo GitHub";
+
+fetch("paginas.json").then(r => r.json()).then(d => {
+  paginas = d;
+  $("total").textContent = `de ${paginas.length}`;
+  $("num").max = paginas.length;
+  const m = location.hash.match(/p=(\d+)/);
+  const i = m ? paginas.findIndex(p => p.n === +m[1]) : 0;
+  mostrar(i >= 0 ? i : 0);
+});
+</script>
+</body>
+</html>

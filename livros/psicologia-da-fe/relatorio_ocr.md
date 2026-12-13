@@ -4,7 +4,7 @@ Confiança média do Tesseract: **87.4%** em 234 páginas com texto.
 
 Páginas com menor confiança (comece a revisão por elas):
 
-| Página do PDF | Confiança |
+| Página | Confiança |
 |---|---|
 | 195 | 15.4% |
 | 1 | 27.1% |

@@ -19,6 +19,7 @@
 <a href="$slug$.epub">EPUB (Kindle, Kobo, celular)</a>
 <a href="$slug$.pdf">PDF</a>
 <a href="$slug$.md">Texto (Markdown)</a>
+$if(revisar)$<a class="ajudar" href="revisar/">✎ Ajudar a revisar</a>$endif$
 $if(fonte_url)$<a href="$fonte_url$">Escaneamento original</a>$endif$
 </div>
 $if(descricao)$<p>$descricao$</p>$endif$
@@ -27,7 +28,7 @@ $if(toc)$<nav id="TOC">$table-of-contents$</nav>$endif$
 <article>
 $body$
 </article>
-<p class="erro">Achou um erro de digitação? <a href="$erro_url$">Avise aqui</a>.</p>
+$if(revisar)$<p class="erro">Achou um erro? <a href="revisar/">Corrija aqui</a>, comparando com a página escaneada. Não precisa de cadastro.</p>$else$<p class="erro">Achou um erro de digitação? <a href="$erro_url$">Avise aqui</a>.</p>$endif$
 </main>
 </body>
 </html>

@@ -16,6 +16,8 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).parent))
 from comum import RAIZ, config, lang_html, livros  # noqa: E402
+from limpar import limpar  # noqa: E402
+from paginas import ler, obter_pdf, renderizar, tem_paginas  # noqa: E402
 
 DIST = RAIZ / "dist"
 MODELOS = RAIZ / "modelos"
@@ -37,9 +39,16 @@ def pandoc(entrada, saida, *args):
 
 def construir_livro(pasta, meta, cfg, repo):
     slug = meta["slug"]
-    texto = pasta / "texto.md"
     destino = DIST / slug
     destino.mkdir(parents=True, exist_ok=True)
+    revisavel = tem_paginas(pasta)
+    if revisavel:
+        # o livro é montado a partir das páginas revisadas
+        texto = destino / f"{slug}.md"
+        texto.write_text(limpar(ler(pasta), meta), encoding="utf-8")
+        construir_revisao(pasta, meta, cfg, repo, destino)
+    else:
+        texto = pasta / "texto.md"
     titulo, autor, lang = meta.get("titulo", slug), meta.get("autor", ""), lang_html(meta)
 
     with tempfile.NamedTemporaryFile("w", suffix=".yml", delete=False, encoding="utf-8") as f:
@@ -56,11 +65,13 @@ def construir_livro(pasta, meta, cfg, repo):
     erro_url = (f"https://github.com/{repo}/issues/new?" + urllib.parse.urlencode(
         {"title": f"Erro em {titulo}", "body": "Capítulo/trecho:\n\nComo está:\n\nComo deveria ser:\n"})
         if repo else "#")
+    if revisavel:
+        erro_url = "revisar/"
     variaveis = {"biblioteca": cfg.get("nome", "Biblioteca"), "slug": slug,
                  "ficha": ficha(meta), "status": meta["status"],
                  "status_texto": STATUS.get(meta["status"], meta["status"]),
                  "descricao": meta.get("descricao", ""), "fonte_url": meta.get("fonte_url", ""),
-                 "erro_url": erro_url}
+                 "erro_url": erro_url, "revisar": "1" if revisavel else ""}
     vs = [a for k, v in variaveis.items() if v for a in ("-V", f"{k}={v}")]
     pandoc(texto, destino / "index.html", "--metadata-file", metafile, "--standalone",
            "--template", str(MODELOS / "livro.html"), "--toc", "--toc-depth=2", *vs)
@@ -76,10 +87,32 @@ def construir_livro(pasta, meta, cfg, repo):
     HTML(string=pagina).write_pdf(destino / f"{slug}.pdf",
                                   stylesheets=[CSS(filename=str(MODELOS / "pdf.css"))])
 
-    shutil.copy(texto, destino / f"{slug}.md")
+    if not revisavel:
+        shutil.copy(texto, destino / f"{slug}.md")
     os.unlink(metafile)
     return {"slug": slug, "titulo": titulo, "autor": autor, "idioma": lang,
             "status": meta["status"], "ano": meta.get("ano"), "descricao": meta.get("descricao", "")}
+
+
+def construir_revisao(pasta, meta, cfg, repo, destino):
+    """Imagens das páginas (JPEG leve) + paginas.json + página do revisor."""
+    rev = destino / "revisar"
+    with tempfile.TemporaryDirectory() as tmp:
+        pdf = obter_pdf(pasta, meta, tmp)
+        imagens = renderizar(pdf, rev / "img", meta, dpi=110, formato="jpg", largura_max=900) if pdf else []
+    paginas = [{"n": n, "texto": t, "img": f"img/{n:04d}.jpg" if n <= len(imagens) else None}
+               for n, t in ler(pasta)]
+    (rev / "paginas.json").write_text(json.dumps(paginas, ensure_ascii=False), encoding="utf-8")
+    rc = cfg.get("revisao") or {}
+    conf = {"slug": meta["slug"], "titulo": meta.get("titulo", meta["slug"]),
+            "worker": rc.get("worker_url", ""), "turnstile": rc.get("turnstile_sitekey", ""),
+            "repo": repo, "biblioteca": cfg.get("nome", "Biblioteca")}
+    modelo = (MODELOS / "revisar.html").read_text(encoding="utf-8")
+    (rev / "index.html").write_text(
+        modelo.replace("__CONFIG__", json.dumps(conf, ensure_ascii=False))
+              .replace("__TITULO__", html.escape(conf["titulo"]))
+              .replace("__BIBLIOTECA__", html.escape(conf["biblioteca"])),
+        encoding="utf-8")
 
 
 def construir_catalogo(itens, cfg):
@@ -123,9 +156,9 @@ el.style.display=t.includes(q)?'':'none';}});}});
 <main><h1>Como colaborar</h1>
 <p>Esta biblioteca é gratuita e feita a muitas mãos. Os textos vêm de escaneamentos antigos e passam por OCR, então sempre há o que corrigir.</p>
 <h2>Corrigir um erro</h2>
-<p>No fim de cada livro há um link “Avise aqui”. Diga o capítulo, como está e como deveria ficar. Quem tiver conta no GitHub pode também editar o arquivo <code>texto.md</code> do livro diretamente <a href="{gh}">no repositório</a> e propor a correção.</p>
+<p>Abra o livro e clique em <b>Ajudar a revisar</b>. Você verá a página escaneada ao lado do texto: corrija o que estiver diferente e clique em <b>Enviar correção</b>. Não precisa de cadastro. Cada correção é conferida antes de entrar no livro.</p>
 <h2>Revisar um livro inteiro</h2>
-<p>Livros marcados como <em>automático</em> ou <em>corrigido</em> precisam de uma leitura atenta comparando com o escaneamento original. Se quiser adotar um livro, <a href="{gh}/issues/new?title=Quero%20revisar%3A%20">avise qual</a>.</p>
+<p>Livros marcados como <em>automático</em> ou <em>corrigido</em> precisam de uma leitura atenta, página por página. Se quiser adotar um livro inteiro ou um capítulo, <a href="{gh}/issues/new?title=Quero%20revisar%3A%20">avise qual</a>, para que duas pessoas não revisem a mesma parte.</p>
 <h2>Sugerir um livro</h2>
 <p>Conhece uma obra católica em domínio público (autor e tradutor falecidos há mais de 70 anos) que só existe em escaneamento? <a href="{gh}/issues/new?title=Sugest%C3%A3o%20de%20livro%3A%20">Sugira aqui</a>, de preferência com o link do PDF.</p>
 </main></body></html>"""
@@ -142,8 +175,8 @@ def main():
     shutil.copy(MODELOS / "estilo.css", DIST / "estilo.css")
     itens = []
     for pasta, meta in livros():
-        if not (pasta / "texto.md").exists():
-            print(f"- {pasta.name}: ainda sem texto.md, pulando")
+        if not (pasta / "texto.md").exists() and not tem_paginas(pasta):
+            print(f"- {pasta.name}: ainda sem texto (aguardando OCR), pulando")
             continue
         print(f"- {pasta.name}")
         itens.append(construir_livro(pasta, meta, cfg, repo))

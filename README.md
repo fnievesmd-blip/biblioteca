@@ -22,16 +22,28 @@ Para acompanhar, use a aba **Actions**. Um livro de 600 páginas leva uns 15 a 3
 
 ## Como revisar
 
-- Abra `livros/<livro>/texto.md` no GitHub, clique no lápis, corrija e faça o commit. O site se atualiza sozinho.
-  Para editar com mais conforto, aperte `.` na página do repositório: abre um editor completo no navegador.
-- Para saber por onde começar, veja `relatorio_ocr.md`: ele lista as páginas do PDF em que o OCR teve menos confiança.
-- No `texto.md`, `#` marca título de tratado/livro/parte e `##` marca capítulo. Essas marcas viram o sumário do EPUB.
-- Status possíveis: `automatico` (OCR com limpeza automática), `corrigido` (já passou por correção, falta revisão final) e `revisado`. Quando terminar, mude para `status: revisado` no `meta.yml`. O selo do site muda.
-- Os leitores podem avisar de erros pelo link no fim de cada livro. Os avisos chegam como *Issues*.
+### Pelo site (qualquer pessoa, sem cadastro)
+
+Cada livro tem o botão **Ajudar a revisar**. Ele mostra a imagem escaneada de cada página
+ao lado do texto. Quem revisa corrige e clica em **Enviar correção**.
+A correção chega como *pull request*, e você aprova com **Merge** (veja `worker/COMO-INSTALAR.md`).
+
+### Direto no repositório
+
+- O texto de cada livro fica em `livros/<livro>/paginas/0001.txt`, `0002.txt`… (uma página por arquivo,
+  na mesma numeração da página "Revisar"). O livro final é montado a partir delas.
+- Títulos: uma linha começando com `# ` (livro, parte) ou `## ` (capítulo) vira título e entra no sumário.
+  Linhas que começam com `CAPÍTULO`, `TRATADO`, `LIBRO` etc. já são reconhecidas sozinhas.
+- Páginas que não devem entrar no livro (folha de rosto, índices, marcas d'água) vão em
+  `paginas_ignorar` no `meta.yml`, por exemplo `paginas_ignorar: 1-7, 59, 234-238`.
+- `relatorio_ocr.md` lista as páginas em que o OCR teve menos confiança.
+- Status do livro no `meta.yml`: `automatico` (só OCR), `corrigido` (já corrigido, falta a revisão final)
+  ou `revisado`.
+- Livros importados de um EPUB já pronto (sem escaneamento) usam um `texto.md` único, que se edita direto.
 
 ## Refazer o OCR de um livro
 
-Vá em **Actions → Biblioteca → Run workflow** e escreva o nome da pasta do livro. Isso **sobrescreve** o `texto.md`,
+Vá em **Actions → Biblioteca → Run workflow** e escreva o nome da pasta do livro. Isso **apaga as páginas revisadas** e refaz tudo do zero,
 então só faça antes de começar a revisão.
 
 ## Configuração única (primeira vez)

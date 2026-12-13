@@ -1,4 +1,4 @@
-"""Limpeza automática do OCR: ocr_bruto.txt -> texto.md (Markdown).
+"""Limpeza automática do OCR: páginas (paginas/NNNN.txt) -> livro em Markdown.
 
 O que faz:
   - remove cabeçalhos correntes (linhas que se repetem no topo/rodapé de várias páginas)
@@ -8,14 +8,17 @@ O que faz:
   - transforma LIBRO/TRATADO/PARTE e CAPÍTULO em títulos (# e ##)
   - corrige ligaduras e espaços antes de pontuação
 
-Uso isolado:  python scripts/limpar.py livros/<slug>
+Nas páginas, uma linha começando com "# " ou "## " é um título escrito à mão pelo
+revisor: é mantida como está. Páginas listadas em paginas_ignorar no meta.yml
+(folha de rosto, índices…) ficam fora do livro.
+
+Uso isolado:  python scripts/limpar.py livros/<slug>   (mostra o livro montado)
 """
 import re
 import sys
 from collections import Counter
 from pathlib import Path
 
-MARCA = re.compile(r"^<<<PAGINA (\d+)>>>$", re.M)
 NUM_PAGINA = re.compile(r"^[\W_]*(\d{1,4}|[ivxlcdmIVXLCDM]{1,7})[\W_]*$")
 
 TITULO_MAIOR = r"(LIBRO|TRATADO|PARTE|LIVRO|BOOK|PART|SECCI[OÓ]N)\b"
@@ -33,15 +36,15 @@ def normalizar_cabecalho(linha):
     return re.sub(r"[\d\W_]+", "", sem_acento)
 
 
-def paginas(bruto):
-    partes = MARCA.split(bruto)
-    # partes = ['', '1', texto1, '2', texto2, ...]
-    return [(int(partes[i]), partes[i + 1]) for i in range(1, len(partes), 2)]
+def eh_manual(linha):
+    return linha.lstrip().startswith("#")
 
 
 def remover_cabecalhos(pags, minimo=3):
     """Tira cabeçalhos correntes e números de página do topo e do rodapé."""
-    blocos_pag = [[b for b in re.split(r"\n\s*\n", t.strip()) if b.strip()] for _, t in pags]
+    # títulos manuais ("# …") viram blocos próprios
+    pags = [(n, re.sub(r"^(#{1,3} .*)$", r"\n\1\n", t, flags=re.M)) for n, t in pags]
+    blocos_pag = [[b.strip() for b in re.split(r"\n\s*\n", t.strip()) if b.strip()] for _, t in pags]
 
     def linhas_borda(blocos):
         if not blocos:
@@ -58,6 +61,8 @@ def remover_cabecalhos(pags, minimo=3):
 
     def descartavel(linha):
         s = linha.strip()
+        if eh_manual(s):
+            return False
         if s and re.match(TITULO_MAIOR + "|" + TITULO_CAPITULO, s) and s.split()[0].isupper():
             return False  # nunca apagar um título de capítulo
         return (not s or NUM_PAGINA.match(s)
@@ -67,7 +72,7 @@ def remover_cabecalhos(pags, minimo=3):
     # (ex.: "A VONTADE E A FÉ — 35", "38 — ANÁLISE DO ATO DE FÉ")
     def cabecalho_com_numero(linha):
         s = linha.strip(" |\\'\"“”)+")
-        if len(s) > 80 or re.match(TITULO_MAIOR + "|" + TITULO_CAPITULO, s):
+        if len(s) > 80 or eh_manual(s) or re.match(TITULO_MAIOR + "|" + TITULO_CAPITULO, s):
             return False
         # número de página + travessão numa ponta, texto em maiúsculas
         if (re.match(r"^\S{0,3}\d\S{0,3}\s*[—–-]+\s*\D{4,}$", s) or re.match(r"^\D{4,}?\s*[—–.-]+\s*\d[\d,\]]{0,3}$", s)) \
@@ -109,7 +114,8 @@ def juntar_linhas(texto):
 
 def continua(anterior, seguinte):
     """O parágrafo seguinte (início de página) é continuação do anterior?"""
-    if eh_titulo(seguinte.split("\n")[0]) or eh_titulo(anterior):
+    if (eh_manual(seguinte) or eh_manual(anterior)
+            or eh_titulo(seguinte.split("\n")[0]) or eh_titulo(anterior)):
         return False
     return (anterior and anterior[-1] not in FIM_FRASE
             and (seguinte[:1].islower() or anterior.endswith("-")))
@@ -155,9 +161,13 @@ def corrigir(p):
     return p.strip()
 
 
-def limpar(bruto, meta=None):
+def limpar(pags, meta=None):
+    """pags: [(número, texto)] -> Markdown do livro."""
     meta = meta or {}
-    pags = paginas(bruto)
+    sys.path.insert(0, str(Path(__file__).parent))
+    from paginas import intervalo
+    ignorar = intervalo(meta.get("paginas_ignorar"))
+    pags = [(n, t) for n, t in pags if n not in ignorar]
     minimo = meta.get("cabecalho_minimo", 3 if len(pags) >= 20 else 2)
     blocos_pag = remover_cabecalhos(pags, minimo=minimo)
 
@@ -173,6 +183,10 @@ def limpar(bruto, meta=None):
     md = []
     i = 0
     while i < len(paragrafos):
+        if eh_manual(paragrafos[i]):
+            md.append(paragrafos[i].strip())
+            i += 1
+            continue
         p = corrigir(paragrafos[i])
         # "CaríTULO I", "CapríTULO II"…: o OCR erra as letras miúdas de CAPÍTULO
         m = re.match(r"^C[^\W\d_]{4,8}(?=\s+[IVXLC1l]{1,4}\.?(\s+[A-ZÁÉÍÓÚÂÊÔÃÕÇ—-]|\s*$))", p)
@@ -183,25 +197,23 @@ def limpar(bruto, meta=None):
             # o título do capítulo costuma vir no parágrafo seguinte, em maiúsculas
             if i + 1 < len(paragrafos):
                 prox = corrigir(paragrafos[i + 1])
-                if len(prox) < 160 and maiusculo(prox) and not eh_titulo(prox):
+                if len(prox) < 160 and maiusculo(prox) and not eh_titulo(prox) and not eh_manual(prox):
                     p = f"{p.rstrip('.')} — {prox.rstrip('.')}"
                     i += 1
-            md.append(f"{nivel} {corrigir_romano(p)}")
+            p = corrigir_romano(p)
+            # "CAPÍTULO I DEFINIÇÃO DA FÉ" -> "CAPÍTULO I — DEFINIÇÃO DA FÉ"
+            p = re.sub(r"^(\S+ [IVXLCDM]+)\.? +(?=[^\W\d_—])", r"\1 — ", p)
+            md.append(f"{nivel} {p}")
         elif p:
             md.append(escapar(p))
         i += 1
 
-    cab = ("<!-- Texto gerado por OCR automático. Pode ser editado à vontade: "
-           "corrija aqui e o site, o EPUB e o PDF se atualizam sozinhos. "
-           "Ao terminar a revisão, mude status para 'revisado' no meta.yml. -->\n\n")
-    return cab + "\n\n".join(md) + "\n"
+    return "\n\n".join(md) + "\n"
 
 
 if __name__ == "__main__":
     sys.path.insert(0, str(Path(__file__).parent))
     from comum import carregar_yaml
+    from paginas import ler
     pasta = Path(sys.argv[1])
-    meta = carregar_yaml(pasta / "meta.yml")
-    bruto = (pasta / "ocr_bruto.txt").read_text(encoding="utf-8")
-    (pasta / "texto.md").write_text(limpar(bruto, meta), encoding="utf-8")
-    print("texto.md regenerado")
+    print(limpar(ler(pasta), carregar_yaml(pasta / "meta.yml")))

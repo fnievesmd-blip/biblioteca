@@ -5,3 +5,4 @@ edicao_origem: Rio de Janeiro, Livraria AGIR Editora, 6.ª ed., 1952 (Obras Comp
 idioma: por
 status: automatico
 descricao: Estudo do Pe. Leonel Franca sobre o ato de fé — o papel da inteligência, da vontade e da graça no caminho que leva o homem a crer.
+paginas_ignorar: 1-7, 9, 13, 59, 129, 234-238   # rosto, folhas em branco, marcas d’água e índices

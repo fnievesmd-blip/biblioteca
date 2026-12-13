@@ -34,3 +34,4 @@ footer{max-width:44rem;margin:0 auto;padding:0 1.25rem 3rem;color:var(--suave);f
 main>h1{font-weight:normal;font-size:2rem;margin:.5rem 0 1rem}
 main>h2{font-weight:normal;font-size:1.25rem;color:var(--acento);margin:2rem 0 .5rem}
 .selo.corrigido{background:#e3e8f0;color:#2c3e5c}
+.baixar a.ajudar{background:var(--acento);color:#fff;border-color:var(--acento)}

@@ -2,3 +2,9 @@
 nome: Biblioteca de Clássicos Católicos
 descricao: Livros católicos antigos em domínio público, transcritos dos escaneamentos originais para leitura no celular, no Kindle e no papel.
 lang: es
+
+# Revisão colaborativa sem cadastro (ver worker/COMO-INSTALAR.md).
+# Enquanto vazio, o botão "Enviar" da página Revisar abre o editor do GitHub.
+revisao:
+  worker_url: ""
+  turnstile_sitekey: ""
