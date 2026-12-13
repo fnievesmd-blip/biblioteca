@@ -27,6 +27,15 @@ STATUS = {"automatico": "Texto automático — pode conter erros de OCR",
 ROTULO = {"automatico": "automático", "corrigido": "corrigido", "revisado": "revisado"}
 
 
+def topo(cfg, raiz="./"):
+    """Cabeçalho comum: nome da biblioteca + menu com os outros sites do projeto."""
+    e = html.escape
+    links = "".join(f'<a href="{e(r["url"])}">{e(r["nome"])}</a>'
+                    for r in cfg.get("rede") or [] if "biblioteca" not in r["url"].rstrip("/").rsplit("/", 1)[-1])
+    menu = f'<nav class="rede">{links}</nav>' if links else ""
+    return f'<header class="topo"><a class="marca" href="{raiz}">{e(cfg.get("nome", "Biblioteca"))}</a>{menu}</header>'
+
+
 def ficha(meta):
     partes = [meta.get("edicao_origem"), meta.get("tradutor") and f"Trad. {meta['tradutor']}"]
     return " · ".join(p for p in partes if p)
@@ -71,7 +80,8 @@ def construir_livro(pasta, meta, cfg, repo):
                  "ficha": ficha(meta), "status": meta["status"],
                  "status_texto": STATUS.get(meta["status"], meta["status"]),
                  "descricao": meta.get("descricao", ""), "fonte_url": meta.get("fonte_url", ""),
-                 "erro_url": erro_url, "revisar": "1" if revisavel else ""}
+                 "erro_url": erro_url, "revisar": "1" if revisavel else "",
+                 "topo": topo(cfg, "../")}
     vs = [a for k, v in variaveis.items() if v for a in ("-V", f"{k}={v}")]
     pandoc(texto, destino / "index.html", "--metadata-file", metafile, "--standalone",
            "--template", str(MODELOS / "livro.html"), "--toc", "--toc-depth=2", *vs)
@@ -124,15 +134,19 @@ def construir_catalogo(itens, cfg):
         f'{" · " + str(i["ano"]) if i.get("ano") else ""} · '
         f'<span class="selo {e(i["status"])}">{ROTULO.get(i["status"], i["status"])}</span></p></a>'
         for i in itens)
+    destaques = "\n".join(
+        f'<a class="destaque" href="{e(d["url"])}"><b>{e(d["titulo"])}</b><span>{e(d.get("texto", ""))}</span></a>'
+        for d in cfg.get("destaques") or [])
     pagina = f"""<!DOCTYPE html>
 <html lang="{e(cfg.get('lang', 'es'))}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(cfg.get('nome', 'Biblioteca'))}</title>
 <meta name="description" content="{e(cfg.get('descricao', ''))}">
 <link rel="stylesheet" href="estilo.css"></head><body>
-<header class="topo"><a href="./">{e(cfg.get('nome', 'Biblioteca'))}</a></header>
+{topo(cfg)}
 <main>
 <p class="intro">{e(cfg.get('descricao', ''))}</p>
+{destaques}
 <input id="busca" type="search" placeholder="Buscar por título ou autor…" aria-label="Buscar">
 <div id="lista">
 {cartoes}
@@ -152,7 +166,7 @@ el.style.display=t.includes(q)?'':'none';}});}});
     colab = f"""<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Como colaborar — {e(cfg.get('nome', 'Biblioteca'))}</title><link rel="stylesheet" href="estilo.css"></head><body>
-<header class="topo"><a href="./">{e(cfg.get('nome', 'Biblioteca'))}</a></header>
+{topo(cfg)}
 <main><h1>Como colaborar</h1>
 <p>Esta biblioteca é gratuita e feita a muitas mãos. Os textos vêm de escaneamentos antigos e passam por OCR, então sempre há o que corrigir.</p>
 <h2>Corrigir um erro</h2>

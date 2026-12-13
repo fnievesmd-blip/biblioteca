@@ -4,7 +4,11 @@ html{background:var(--papel);color:var(--tinta)}
 body{margin:0;font:18px/1.65 "Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif}
 a{color:var(--acento)}
 header.topo{border-bottom:1px solid var(--linha);padding:1.1rem 1.25rem}
-header.topo a{text-decoration:none;color:var(--tinta);font-variant:small-caps;letter-spacing:.06em;font-size:1.15rem}
+header.topo{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.4rem 1.2rem}
+header.topo a{text-decoration:none;color:var(--tinta)}
+header.topo a.marca{font-variant:small-caps;letter-spacing:.06em;font-size:1.15rem}
+nav.rede{display:flex;flex-wrap:wrap;gap:1rem;font:500 .85rem system-ui,sans-serif}
+nav.rede a{color:var(--acento)}
 main{max-width:44rem;margin:0 auto;padding:2rem 1.25rem 5rem}
 .capa h1{font-size:2.1rem;line-height:1.2;margin:.2rem 0 .4rem;font-weight:normal}
 .autor{font-size:1.2rem;color:var(--suave);margin:0}
@@ -35,3 +39,6 @@ main>h1{font-weight:normal;font-size:2rem;margin:.5rem 0 1rem}
 main>h2{font-weight:normal;font-size:1.25rem;color:var(--acento);margin:2rem 0 .5rem}
 .selo.corrigido{background:#e3e8f0;color:#2c3e5c}
 .baixar a.ajudar{background:var(--acento);color:#fff;border-color:var(--acento)}
+.destaque{display:block;border:1px solid var(--linha);border-left:4px solid var(--ouro);background:#fff;padding:.85rem 1rem;border-radius:4px;text-decoration:none;color:inherit;margin:1rem 0}
+.destaque b{display:block;color:var(--acento);font-weight:normal;font-size:1.15rem}
+.destaque span{color:var(--suave);font-size:.95rem}
