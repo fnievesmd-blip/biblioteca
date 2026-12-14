@@ -17,5 +17,5 @@ destaque_url: https://fnievesmd-blip.github.io/ano-cristiano/
 # Revisão colaborativa sem cadastro (ver worker/COMO-INSTALAR.md).
 # Enquanto vazio, o botão "Enviar" da página Revisar abre o editor do GitHub.
 revisao:
-  worker_url: ""
-  turnstile_sitekey: ""
+  worker_url: https://biblioteca-revisao.fnievesmd.workers.dev
+  turnstile_sitekey: 0x4AAAAAAGuMMyF-V7FJftV8
