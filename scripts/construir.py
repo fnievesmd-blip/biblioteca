@@ -63,6 +63,24 @@ def alternativas(cfg, raiz, pagina=""):
                    for j in idiomas(cfg))
 
 
+def site_url(repo):
+    """Endereço público do site (GitHub Pages), para as prévias de link (WhatsApp, redes)."""
+    dono, _, nome = (repo or "fnievesmd-blip/biblioteca").partition("/")
+    return f"https://{dono}.github.io/{nome}/"
+
+
+def previa(titulo, descricao, url, imagem, tipo="website", locale="es"):
+    """Tags Open Graph: título, texto e imagem que aparecem ao compartilhar o link."""
+    e = html.escape
+    loc = {"es": "es_AR", "pt": "pt_BR", "en": "en_US"}.get(locale.split("-")[0][:2], "es_AR")
+    return (f'<link rel="canonical" href="{e(url)}">'
+            f'<meta property="og:type" content="{tipo}"><meta property="og:locale" content="{loc}">'
+            f'<meta property="og:title" content="{e(titulo)}"><meta property="og:description" content="{e(descricao)}">'
+            f'<meta property="og:url" content="{e(url)}"><meta property="og:image" content="{e(imagem)}">'
+            f'<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
+            f'<meta name="twitter:card" content="summary_large_image">')
+
+
 def ficha(meta):
     partes = [meta.get("edicao_origem"), meta.get("tradutor") and f"Trad. {meta['tradutor']}"]
     return " · ".join(p for p in partes if p)
@@ -110,6 +128,10 @@ def construir_livro(pasta, meta, cfg, repo):
                  "descricao": meta.get("descricao", ""), "fonte_url": meta.get("fonte_url", ""),
                  "revisar": "1" if revisavel else "",
                  "topo": topo(cfg, i, "../"),
+                 "previa": previa(f"{titulo} — {autor}", meta.get("descricao") or
+                                  t["meta_livro"].format(titulo=titulo, autor=autor),
+                                  f"{site_url(repo)}{slug}/", f"{site_url(repo)}compartilhar.png",
+                                  "book", lang),
                  "meta_descricao": html.escape(t["meta_livro"].format(titulo=titulo, autor=autor)),
                  "baixar_epub": t["baixar_epub"], "baixar_pdf": t["baixar_pdf"],
                  "baixar_md": t["baixar_md"], "ajudar": t["ajudar"], "original": t["original"],
@@ -185,8 +207,14 @@ def construir_catalogo(itens, cfg, repo):
             f'data-busca="{e((x["titulo"] + " " + x["autor"]).lower())}">'
             f'<h2 lang="{e(x["idioma"])}">{e(x["titulo"])}</h2><p>{e(x["autor"])}'
             f'{" · " + str(x["ano"]) if x.get("ano") else ""} · '
-            f'<span class="selo {e(x["status"])}">{e(t["rotulo"].get(x["status"], x["status"]))}</span></p></a>'
+            f'<span class="selo {e(x["status"])}" title="{e(t["status"].get(x["status"], ""))}">'
+            f'{e(t["rotulo"].get(x["status"], x["status"]))}</span></p></a>'
             for x in itens)
+        # legenda dos selos (só os que aparecem), já que o "title" não funciona no celular
+        presentes = [k for k in ("automatico", "corrigido", "revisado") if any(x["status"] == k for x in itens)]
+        legenda = ('<p class="legenda">' + " · ".join(
+            f'<span class="selo {k}">{e(t["rotulo"][k])}</span> {e(t["status"][k])}' for k in presentes)
+            + '</p>') if presentes else ""
         filtros = ""
         if len(langs) > 1:
             filtros = ('<div class="filtros"><button class="ativo" data-idioma="">' + e(t["todos"]) + '</button>'
@@ -200,6 +228,7 @@ def construir_catalogo(itens, cfg, repo):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(t['nome'])}</title>
 <meta name="description" content="{e(t['descricao'])}">
+{previa(t['nome'], t['descricao'], site_url(repo) + pre, site_url(repo) + "compartilhar.png", locale=i)}
 {alternativas(cfg, raiz)}
 <link rel="stylesheet" href="{raiz}estilo.css"></head><body>
 {topo(cfg, i, raiz, trocar="")}
@@ -211,6 +240,7 @@ def construir_catalogo(itens, cfg, repo):
 <div id="lista">
 {cartoes}
 </div>
+{legenda}
 </main>
 <footer>{e(t['rodape'].format(n=len(itens)))} · <a href="colaborar.html">{e(t['como_colaborar'])}</a></footer>
 {BUSCA_JS}
@@ -219,6 +249,7 @@ def construir_catalogo(itens, cfg, repo):
         colab = f"""<!DOCTYPE html>
 <html lang="{i}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(t['como_colaborar'])} — {e(t['nome'])}</title>
+{previa(t['como_colaborar'] + " — " + t['nome'], t['descricao'], site_url(repo) + pre + "colaborar.html", site_url(repo) + "compartilhar.png", locale=i)}
 {alternativas(cfg, raiz, "colaborar.html")}
 <link rel="stylesheet" href="{raiz}estilo.css"></head><body>
 {topo(cfg, i, raiz, trocar="colaborar.html")}
@@ -234,6 +265,7 @@ def main():
         shutil.rmtree(DIST)
     DIST.mkdir()
     shutil.copy(MODELOS / "estilo.css", DIST / "estilo.css")
+    shutil.copy(MODELOS / "compartilhar.png", DIST / "compartilhar.png")
     itens = []
     for pasta, meta in livros():
         if not (pasta / "texto.md").exists() and not tem_paginas(pasta):

@@ -47,3 +47,4 @@ main>h2{font-weight:normal;font-size:1.25rem;color:var(--acento);margin:2rem 0 .
 .filtros{display:flex;flex-wrap:wrap;gap:.4rem;margin:-.75rem 0 1rem}
 .filtros button{font:500 .85rem system-ui,sans-serif;border:1px solid var(--linha);background:#fff;color:var(--tinta);padding:.35rem .75rem;border-radius:999px;cursor:pointer}
 .filtros button.ativo{background:var(--acento);border-color:var(--acento);color:#fff}
+.legenda{font-size:.85rem;color:#6b6058;line-height:2;margin-top:1.5rem}
