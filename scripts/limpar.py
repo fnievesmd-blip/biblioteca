@@ -36,6 +36,27 @@ def normalizar_cabecalho(linha):
     return re.sub(r"[\d\W_]+", "", sem_acento)
 
 
+# Cabeçalhos correntes de livros antigos que começam como título, p. ex.
+# "TRATADO PRIMERO, CAP. XII." e "PARTE I." (Ejercicio de perfección, 1861).
+# Diferem de um título de verdade pela vírgula + "CAP." ou por estarem sozinhos e curtos.
+CORRENTE_CAP = re.compile(r"^(\d{1,4}\s+)?(TRATADO|LIBRO|PARTE)\s+[A-ZÁÉÍÓÚÑ0-9IVXL]+\s*[,.]+[\s.,]*CAP[,.]\s*[\wIVXL]{1,7}[\s.,:;*'\-—]*")
+CORRENTE_PARTE = re.compile(r"^(\d{1,4}\s+)?PARTE\s+[IVXl1]{1,4}\s*[.,]*$")
+
+
+def tirar_corrente(linha):
+    """Devolve a linha sem o cabeçalho corrente, ou None se só havia o cabeçalho."""
+    s = linha.strip(" '\"‘’|*-")
+    if eh_manual(linha.strip()):
+        return linha
+    if CORRENTE_PARTE.match(s):
+        return None
+    m = CORRENTE_CAP.match(s)
+    if m:
+        resto = s[m.end():].lstrip(" ,.|")
+        return resto or None
+    return linha
+
+
 def eh_manual(linha):
     return linha.lstrip().startswith("#")
 
@@ -82,7 +103,8 @@ def remover_cabecalhos(pags, minimo=3):
 
     resultado = []
     for blocos in blocos_pag:
-        blocos = ["\n".join(l for l in b.split("\n") if not cabecalho_com_numero(l)) for b in blocos]
+        blocos = ["\n".join(l for l in (tirar_corrente(x) for x in b.split("\n"))
+                            if l is not None and not cabecalho_com_numero(l)) for b in blocos]
         blocos = [b for b in blocos if b.strip()]
         # achata em (bloco, linha) para tirar até 3 linhas do topo e 2 do rodapé,
         # mesmo que o Tesseract tenha posto cabeçalho e número em blocos separados
