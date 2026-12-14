@@ -71,3 +71,10 @@ e o voluntário não precisa de cadastro.
 - O token do GitHub expira. Quando expirar, gere outro (passo 3) e troque o `GITHUB_TOKEN` no Worker.
 
 O plano gratuito da Cloudflare permite 100 mil pedidos por dia, muito mais do que a revisão vai usar.
+
+## Publicação automática
+
+O Worker `biblioteca-revisao` está ligado a este repositório (Cloudflare → Workers Builds, pasta `/worker`).
+Qualquer mudança em `worker/worker.js` ou `worker/wrangler.jsonc` que entrar no `main` é publicada sozinha.
+`REPO` e `ORIGEM` estão no `wrangler.jsonc`; só as duas senhas (`GITHUB_TOKEN` e `TURNSTILE_SECRET`)
+ficam no painel da Cloudflare, em **Settings → Variables and Secrets**.
