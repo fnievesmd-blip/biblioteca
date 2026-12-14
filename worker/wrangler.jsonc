@@ -1,0 +1,12 @@
+// Configuração do Worker de revisão (a Cloudflare lê este arquivo ao publicar a partir do GitHub).
+// As senhas GITHUB_TOKEN e TURNSTILE_SECRET NÃO ficam aqui: são cadastradas no painel da Cloudflare.
+{
+  "name": "biblioteca-revisao",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "vars": {
+    "REPO": "fnievesmd-blip/biblioteca",
+    "ORIGEM": "https://fnievesmd-blip.github.io"
+  }
+}
