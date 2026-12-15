@@ -65,7 +65,7 @@ def alternativas(cfg, raiz, pagina=""):
 
 def site_url(repo):
     """Endereço público do site (GitHub Pages), para as prévias de link (WhatsApp, redes)."""
-    dono, _, nome = (repo or "fnievesmd-blip/biblioteca").partition("/")
+    dono, _, nome = (repo or "sursum-catolico/biblioteca").partition("/")
     return f"https://{dono}.github.io/{nome}/"
 
 

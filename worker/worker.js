@@ -7,8 +7,8 @@
 // Variáveis (Settings → Variables and Secrets do Worker):
 //   GITHUB_TOKEN      (segredo) token fine-grained com Contents e Pull requests em leitura e escrita
 //   TURNSTILE_SECRET  (segredo) chave secreta do Turnstile (anti-robô)
-//   REPO              ex.: fnievesmd-blip/biblioteca
-//   ORIGEM            ex.: https://fnievesmd-blip.github.io
+//   REPO              ex.: sursum-catolico/biblioteca
+//   ORIGEM            ex.: https://sursum-catolico.github.io
 
 const LIMITE_TEXTO = 20000;
 

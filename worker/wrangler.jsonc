@@ -6,7 +6,7 @@
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
   "vars": {
-    "REPO": "fnievesmd-blip/biblioteca",
-    "ORIGEM": "https://fnievesmd-blip.github.io"
+    "REPO": "sursum-catolico/biblioteca",
+    "ORIGEM": "https://sursum-catolico.github.io"
   }
 }

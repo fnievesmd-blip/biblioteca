@@ -7,12 +7,12 @@ idiomas: [es, pt]
 # Menu comum aos sites do projeto (aparece no topo de todas as páginas)
 rede:
   - nome: Biblioteca
-    url: https://fnievesmd-blip.github.io/biblioteca/
+    url: https://sursum-catolico.github.io/biblioteca/
   - nome: Año Cristiano (podcast)
-    url: https://fnievesmd-blip.github.io/ano-cristiano/
+    url: https://sursum-catolico.github.io/ano-cristiano/
 
 # Destaque no topo do catálogo (o título e o texto, por idioma, estão em textos-site.yml)
-destaque_url: https://fnievesmd-blip.github.io/ano-cristiano/
+destaque_url: https://sursum-catolico.github.io/ano-cristiano/
 
 # Revisão colaborativa sem cadastro (ver worker/COMO-INSTALAR.md).
 # Enquanto vazio, o botão "Enviar" da página Revisar abre o editor do GitHub.

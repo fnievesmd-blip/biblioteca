@@ -15,7 +15,7 @@ Crie uma conta gratuita em https://dash.cloudflare.com/sign-up. Não precisa de 
 ## 2. Anti-robô (Turnstile)
 
 1. No painel da Cloudflare, abra **Turnstile** no menu da esquerda e clique em **Add widget**.
-2. Nome: `biblioteca`. Em **Hostname**, adicione `fnievesmd-blip.github.io`.
+2. Nome: `biblioteca`. Em **Hostname**, adicione `sursum-catolico.github.io`.
 3. Em **Widget Mode**, escolha **Managed**. Crie o widget.
 4. Guarde a **Site Key** (é pública) e a **Secret Key** (é secreta).
 
@@ -41,8 +41,8 @@ Crie uma conta gratuita em https://dash.cloudflare.com/sign-up. Não precisa de 
    |--------|--------------------|------------------------------------|
    | Secret | `GITHUB_TOKEN`     | o token do passo 3                 |
    | Secret | `TURNSTILE_SECRET` | a Secret Key do passo 2            |
-   | Text   | `REPO`             | `fnievesmd-blip/biblioteca`        |
-   | Text   | `ORIGEM`           | `https://fnievesmd-blip.github.io` |
+   | Text   | `REPO`             | `sursum-catolico/biblioteca`        |
+   | Text   | `ORIGEM`           | `https://sursum-catolico.github.io` |
 
 4. Salve com **Deploy**.
 5. Copie o endereço do Worker, que aparece no topo da página. Tem a forma `https://biblioteca-revisao.SEU-NOME.workers.dev`.
