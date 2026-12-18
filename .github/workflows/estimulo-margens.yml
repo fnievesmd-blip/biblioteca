@@ -1,0 +1,36 @@
+name: Estímulo prático — margens
+on:
+  push:
+    branches: [estimulo-pratico]
+    paths: ["ferramentas-estimulo/ocr_margens.py", ".github/workflows/estimulo-margens.yml"]
+permissions:
+  contents: write
+jobs:
+  ocr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -q && sudo apt-get install -y -q tesseract-ocr tesseract-ocr-por tesseract-ocr-lat && pip install -q kraken==7.* pillow 2>&1 | tail -2
+      - run: kraken get 10.5281/zenodo.10592716
+      - run: python ferramentas-estimulo/ocr_margens.py ${{ matrix.parte }} 6
+      - uses: actions/upload-artifact@v4
+        with: {name: "margens-${{ matrix.parte }}", path: saida/}
+  juntar:
+    needs: ocr
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: baixado, merge-multiple: true}
+      - run: |
+          mkdir -p ferramentas-estimulo/margens livros/estimulo-pratico && cp -r baixado/. ferramentas-estimulo/margens/ && rm -rf baixado
+          curl -fsSL --retry 5 -o livros/estimulo-pratico/fonte.pdf https://archive.org/download/estimulopraticop00bernuoft/estimulopraticop00bernuoft.pdf
+          ls -la livros/estimulo-pratico
+          git config user.name "biblioteca-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ferramentas-estimulo livros/estimulo-pratico && git commit -qm "Estímulo prático: margens em alta resolução e PDF da fonte" && git pull -q --rebase && git push
