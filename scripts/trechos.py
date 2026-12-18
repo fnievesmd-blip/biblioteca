@@ -19,8 +19,11 @@ import re
 import subprocess
 import sys
 import tempfile
+import unicodedata
+from collections import Counter
 from pathlib import Path
 
+NOTA = re.compile(r"\[\^(\w+)\]:")       # nota de rodapé: na página em que é citada; no livro, vai para o fim
 MARCA = re.compile(r"^<!-- (\d+)( \+)? -->\n", re.M)
 TAMANHO = 2600       # letras por trecho, quando não há página escaneada
 MAXIMO = 7000        # página com mais que isto (trecho completado de outra edição) é dividida
@@ -50,6 +53,72 @@ def partir(texto, tamanho):
         out.append((cont, texto[:k].strip()))
         texto, cont = texto[k:].strip(), meio
     return out + [(cont, texto.strip())]
+
+
+def palavras(texto):
+    sem_acento = lambda t: "".join(c for c in unicodedata.normalize("NFD", t.upper()) if "A" <= c <= "Z")
+    return [(w, m.start()) for m in re.finditer(r"\S+", texto) if (w := sem_acento(m[0]))]
+
+
+def por_pagina(texto, paginas, marca="(?!)", titulo="(?!)"):
+    """Divide o texto do livro pelas páginas do PDF, comparando-o com o OCR de cada página (o texto já
+    passou por correções, então a comparação é por grupos de 4 palavras).
+    paginas = {n: [linhas do OCR]}; marca e titulo = como começa uma divisão do livro (um dia) no texto
+    e no OCR. Devolve [(página, continua o parágrafo?, texto)]."""
+    ws = palavras(texto)
+    grupo = lambda lista, i: " ".join(w for w, _ in lista[i:i + 4])
+    vezes = Counter(grupo(ws, i) for i in range(len(ws) - 3))
+    onde = {g: i for i in range(len(ws) - 3) if vezes[g := grupo(ws, i)] == 1}
+    inicio = {0: "bloco"}        # palavra em que começa um bloco -> tipo
+    pos = {p: i for i, (_, p) in enumerate(ws)}
+    for x in re.finditer(r"\n\n(#+ )?(" + marca + ")?", texto):
+        k = next((pos[q] for q in range(x.end(1) if x[1] else x.end(), x.end() + 40) if q in pos), None)
+        if x[2]:
+            k = next((pos[q] for q in range(x.start(2), x.start(2) + 5) if q in pos), k)
+        if k is not None:
+            inicio[k] = "dia" if x[2] else "bloco"
+    achadas = []
+    for numero, linhas in sorted(paginas.items()):
+        linhas = [x for x in linhas if x.strip()]
+        if linhas and len(linhas[0]) < 45 and (re.search(r"\d", linhas[0]) or linhas[0].upper() == linhas[0]) \
+                and not re.match(titulo, linhas[0]):
+            linhas = linhas[1:]          # cabeçalho corrido
+        pag = palavras(re.sub(r"-\n", "", "\n".join(linhas)))
+        ancoras = [onde[g] - i for i in range(len(pag) - 3) if (g := grupo(pag, i)) in onde][:9]
+        if len(ancoras) < 3:
+            continue                     # estampa, página em branco, índice, página repetida
+        meio = sorted(ancoras)[len(ancoras) // 2]
+        k = max(0, next(a for a in ancoras if abs(a - meio) <= 8))
+        abre_dia = any(re.match(titulo, x) for x in linhas[:3])
+        perto = [i for i, tipo in inicio.items() if abs(i - k) <= (15 if tipo == "dia" and abre_dia else 2)]
+        if perto:
+            k = min(perto, key=lambda i: (inicio[i] != "dia" or not abre_dia, abs(i - k)))
+        achadas.append((numero, k))
+    # só a maior sequência crescente: uma página fora de ordem é um engano da comparação
+    melhor = []
+    for n, k in achadas:
+        ant = max((x for x in melhor if x[-1][1] < k), key=len, default=[])
+        melhor.append(ant + [(n, k)])
+    seq = max(melhor, key=len)
+    seq[0] = (seq[0][0], 0)
+    out = []
+    for (n, k), (_, fim) in zip(seq, seq[1:] + [(0, len(ws))]):
+        ini = ws[k][1]
+        if k in inicio:                  # inclui o "# " do título
+            ini = texto.rfind("\n\n", 0, ini + 1) + 2 if k else 0
+        bloco = texto.rfind("\n\n", 0, ini + 1) + 2 if ini else 0
+        if bloco < ini and texto.startswith("#", bloco) and "\n" not in texto[bloco:ini]:
+            ini = bloco                  # nunca corta um título no meio
+        if not out or ini > out[-1][2]:
+            out.append([n, ini != bloco and k not in inicio, ini])
+    res = []
+    for i, (n, cont, ini) in enumerate(out):
+        t = texto[ini:out[i + 1][2] if i + 1 < len(out) else len(texto)].strip()
+        partes = partir(t, TAMANHO) if len(t) > MAXIMO else [(cont, t)]
+        # os pedaços extras levam número próprio, que não muda se outras páginas mudarem
+        res += [(n if not j else 1000 + n * 10 + j, c if j else cont, p) for j, (c, p) in enumerate(partes[:10])]
+        assert len(partes) <= 10, f"página {n} grande demais"
+    return res
 
 
 def fundir(base, revisor, novo):
@@ -94,16 +163,29 @@ def gravar(pasta, trechos):
 
 def juntar(pasta):
     """O livro inteiro, a partir das páginas."""
-    out = []
+    out, notas = [], []
     for n, cont, _ in ler_origem(pasta):
         f = Path(pasta) / "paginas" / f"{n:04d}.txt"
         t = f.read_text(encoding="utf-8") if f.exists() else ""
         t = re.sub(r"^(#{1,4} .*)$", r"\n\1\n", t, flags=re.M)
         bs = [re.sub(r"\s*\n\s*", " ", b).strip() for b in re.split(r"\n\s*\n", t) if b.strip()]
+        notas += [b for b in bs if NOTA.match(b)]
+        bs = [b for b in bs if not NOTA.match(b)]
         if cont and bs and out and not bs[0].startswith("#") and not out[-1].startswith("#"):
             out[-1] += " " + bs.pop(0)
         out += bs
-    return out
+    return out + notas
+
+
+def distribuir_notas(trechos, notas):
+    """Põe cada nota de rodapé no fim da página em que ela é citada."""
+    res = []
+    for n, cont, t in trechos:
+        aqui = [b for b in notas if f"[^{NOTA.match(b)[1]}]" in t]
+        notas = [b for b in notas if b not in aqui]
+        res.append((n, cont, "\n\n".join([t, *aqui])))
+    assert not notas, notas[:3]
+    return res
 
 
 def montar(pasta, meta):

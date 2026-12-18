@@ -7,4 +7,5 @@ idioma: spa+lat
 status: automatico
 ocr: false          # o texto vem do repositório ano-cristiano (scripts/importar_ano_cristiano.py)
 montagem: simples   # as páginas são texto puro; ver scripts/trechos.py
+pdf_revisao: ../../../ano-cristiano/pdfs/12-diciembre.pdf   # a página "Revisar" lê as imagens daqui
 descricao: Ejercicios devotos para todos los dias de diciembre — la vida del santo ó el misterio de cada dia, el martirologio, la epístola con reflexiones, la meditacion sobre el evangelio, jaculatorias y propósitos.

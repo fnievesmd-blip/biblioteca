@@ -184,8 +184,6 @@ def construir_revisao(pasta, meta, cfg, repo, destino):
             if meta.get("pdf_revisao"):
                 p["pdf"] = n if n < 1000 else (n - 1000) // 10
                 p["rotulo"] = f"{p['pdf']}" + ("" if n < 1000 else "bcdefghij"[n % 10 - 1])
-            elif meta["slug"].startswith("ano-cristiano"):
-                p["rotulo"] = f"{n // 100}.{n % 100}"       # dia.trecho
     # trechos duvidosos do OCR (confianca.json): prioridade das páginas e destaques no texto
     certeza, fora = confianca.carregar(pasta), intervalo(meta.get("paginas_ignorar"))
     for p in paginas if certeza else []:
@@ -193,10 +191,13 @@ def construir_revisao(pasta, meta, cfg, repo, destino):
         p.update(d=c["d"], corrigida=p["texto"].strip() != autom[p["n"]] if origem
                  else c["h"] != confianca.hash_texto(p["texto"]), fora=p["n"] in fora)
     (rev / "paginas.json").write_text(json.dumps(paginas, ensure_ascii=False), encoding="utf-8")
+    pdf_url = meta.get("pdf_revisao", "")
+    if pdf_url == "fonte.pdf":           # a página "Revisar" desenha as imagens direto do PDF
+        shutil.copy(pasta / "fonte.pdf", rev / "fonte.pdf")
     rc = cfg.get("revisao") or {}
     conf = {"slug": meta["slug"], "titulo": meta.get("titulo", meta["slug"]),
             "worker": rc.get("worker_url", ""), "turnstile": rc.get("turnstile_sitekey", ""),
-            "confianca": bool(certeza), "pdf": meta.get("pdf_revisao", ""), "repo": repo, "biblioteca": TEXTOS[ui(cfg, lang_html(meta))]["nome"]}
+            "confianca": bool(certeza), "pdf": pdf_url, "repo": repo, "biblioteca": TEXTOS[ui(cfg, lang_html(meta))]["nome"]}
     modelo = (MODELOS / "revisar.html").read_text(encoding="utf-8")
     (rev / "index.html").write_text(
         modelo.replace("__CONFIG__", json.dumps(conf, ensure_ascii=False))
