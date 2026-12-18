@@ -39,13 +39,15 @@ A correção chega como *pull request*, e você aprova com **Merge** (veja `work
 - `relatorio_ocr.md` lista as páginas em que o OCR teve menos confiança.
 - Status do livro no `meta.yml`: `automatico` (só OCR), `corrigido` (já corrigido, falta a revisão final)
   ou `revisado`.
-- Livros importados de um EPUB já pronto (sem escaneamento) usam um `texto.md` único, que se edita direto.
+- Livros importados de um EPUB já pronto (sem escaneamento): ponha o `texto.md` na pasta e rode `python scripts/trechos.py SLUG`,
+  que o divide em trechos (`paginas/`) para a revisão. A partir daí, corrija em `paginas/`; `origem.md` é só o texto automático.
 
 ## Año Cristiano
 
 Os 12 volumes (`livros/ano-cristiano-*`) são montados por `scripts/importar_ano_cristiano.py` com os textos do
 repositório [ano-cristiano](https://github.com/sursum-catolico/ano-cristiano), a cada publicação do site: o texto
-corrigido (`fiel/`) quando existe, senão o OCR. Corrija sempre lá; o `texto.md` daqui é refeito.
+corrigido (`fiel/`) quando existe, senão o OCR. As páginas daqui (`paginas/`) são atualizadas a cada
+publicação, sem perder as correções feitas na página **Revisar** (ver `scripts/trechos.py`). Essas correções não vão sozinhas para o podcast.
 Os títulos dos dias ficam em `scripts/ano-cristiano-titulos.yml`.
 
 ## Refazer o OCR de um livro

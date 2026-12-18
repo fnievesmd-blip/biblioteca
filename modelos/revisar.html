@@ -40,6 +40,10 @@ textarea:focus{outline:2px solid var(--ouro);outline-offset:-1px}
 .msg.ok{display:block;background:#dcebd9;color:#24502a}
 .msg.erro{display:block;background:#f6dcdc;color:#7a1f1f}
 .enviada{font:600 .72rem system-ui,sans-serif;background:#dcebd9;color:#24502a;padding:.2rem .45rem;border-radius:3px;display:none}
+.barra select{font:inherit;max-width:15rem;padding:.4rem;border:1px solid var(--linha);border-radius:4px;background:#fff;color:var(--tinta)}
+.sem-scan .mesa{grid-template-columns:minmax(0,48rem);justify-content:center}
+.sem-scan .scan{height:auto;min-height:0;max-height:none;position:static}
+.sem-scan .scan .sem{padding:.7rem .9rem;margin:0}
 /* revisão por prioridade */
 .modo{display:flex;border:1px solid var(--linha);border-radius:4px;overflow:hidden}
 .modo button{font:inherit;padding:.4rem .65rem;border:0;background:#fff;color:var(--tinta);cursor:pointer}
@@ -75,7 +79,7 @@ textarea:focus{outline:2px solid var(--ouro);outline-offset:-1px}
 .mapa .grade .fora{background:none;color:#9a9087}
 .mapa .grade .aqui{border-color:var(--tinta)}
 .barra .livro{border:0;padding:0}
-@media(max-width:860px){.barra{padding:.4rem .75rem;gap:.4rem}.barra .livro{flex-basis:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.barra .livro small{display:none}.modo button,.nav button,.nav input{padding:.35rem .5rem}.nav input{width:3.6rem}.scan{max-height:34vh}#mapa,#lupa{scroll-margin-top:6rem}}
+@media(max-width:860px){.barra{padding:.4rem .75rem;gap:.4rem}.barra .livro{flex-basis:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.barra .livro small{display:none}.modo button,.nav button,.nav input{padding:.35rem .5rem}.nav input{width:3.6rem}.scan{max-height:34vh}.barra select{flex:1 1 0;min-width:0}#mapa,#lupa{scroll-margin-top:6rem}}
 .mapa .chave{display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0 0}
 </style>
 </head>
@@ -86,9 +90,10 @@ textarea:focus{outline:2px solid var(--ouro);outline-offset:-1px}
     <button data-modo="prioridade">Mais duvidosas</button>
     <button data-modo="ordem">Em ordem</button>
   </div>
+  <select id="secao" aria-label="Ir para" hidden></select>
   <div class="nav">
     <button id="ant" aria-label="Página anterior">‹</button>
-    <input id="num" type="number" min="1" inputmode="numeric" aria-label="Página">
+    <input id="num" inputmode="numeric" aria-label="Página">
     <span id="total"></span>
     <button id="prox" aria-label="Próxima página">›</button>
   </div>
@@ -114,6 +119,8 @@ textarea:focus{outline:2px solid var(--ouro);outline-offset:-1px}
       <summary>Como revisar (leia antes da primeira vez)</summary>
       <ul>
         <li>Os trechos em amarelo são os que o computador leu com menos certeza. Confira cada um no recorte da imagem: se estiver certo, confirme; se não, escreva como está no original. Pode haver erros fora deles.</li>
+        <li>Se não houver imagem, corrija só o que for claramente erro de leitura (ex.: «eon» por «con»). Na dúvida, deixe como está e escreva no comentário.</li>
+        <li>A página pode começar ou terminar no meio de uma frase: é assim no original.</li>
         <li>Compare com a imagem e corrija só o que estiver diferente do original.</li>
         <li><b>Não modernize</b> a ortografia: se o livro diz «mortificacion» ou «sôbre», deixe assim.</li>
         <li>Parágrafos são separados por uma linha em branco. Dentro do parágrafo, as quebras de linha não importam.</li>
@@ -159,6 +166,7 @@ const ALTA = 15, MEDIA = 6;   // trechos duvidosos na página
 function chave(n){ return `rev:${CFG.slug}:${n}`; }
 function pag(){ return paginas[atual]; }
 
+const nome = p => p.rotulo ?? p.n;
 const textoDe = p => guarda.get(chave(p.n)) ?? p.texto;
 const lista = k => { try { return JSON.parse(guarda.get(k)) || []; } catch(e) { return []; } };
 
@@ -216,7 +224,7 @@ function mapa(){
   if (!CFG.confianca) return;
   const c = { alta: 0, media: 0, baixa: 0, feita: 0, fora: 0 };
   $("grade").innerHTML = paginas.map((p, i) => { const nv = nivel(p); c[nv]++;
-    return `<button class="${nv}${i === atual ? " aqui" : ""}" data-i="${i}" title="${p.q} trechos duvidosos">${p.n}</button>`; }).join("");
+    return `<button class="${nv}${i === atual ? " aqui" : ""}" data-i="${i}" title="${p.q} trechos duvidosos">${nome(p)}</button>`; }).join("");
   $("resumo").textContent = `${c.alta} páginas com muitas dúvidas, ${c.media} com algumas, já vistas: ${c.feita}`;
 }
 
@@ -249,7 +257,8 @@ function lupa(){
   $("palavra").value = palavra; rotulo();
   $("duv-ant").disabled = duvAtual === 0; $("duv-prox").disabled = duvAtual === duvidas.length - 1;
   const folha = $("scan").querySelector(".folha");
-  if (!folha) { $("recorte").innerHTML = ""; return; }
+  $("recorte").hidden = !folha || !L;
+  if (!folha || !L) return;
   const c = document.createElement("div"); c.className = "caixa";
   c.style.cssText = `left:${X/10}%;top:${Y/10}%;width:${L/10}%;height:${A/10}%`;
   folha.append(c);
@@ -297,23 +306,54 @@ addEventListener("resize", () => { if (paginas.length) destacar(); });
 function mostrar(i){
   atual = Math.max(0, Math.min(paginas.length - 1, i));
   const p = pag();
-  $("num").value = p.n;
-  $("titulo-pag").textContent = `Página ${p.n}`;
+  $("num").value = nome(p);
+  $("titulo-pag").textContent = p.rotulo?.includes(".") ? `Día ${p.rotulo.split(".")[0]}, trecho ${p.rotulo.split(".")[1]}`
+    : `${p.img || p.pdf ? "Página" : "Trecho"} ${nome(p)}`;
+  if (!$("secao").hidden) $("secao").value = [...$("secao").options].map(o => +o.value).filter(v => v <= atual).pop() ?? "";
   $("scan").classList.remove("zoom");
-  $("scan").innerHTML = p.img
-    ? `<div class="folha"><img src="${p.img}" alt="Escaneamento da página ${p.n}"></div>`
-    : `<p class="sem">Sem imagem para esta página.</p>`;
-  const img = $("scan").querySelector("img");
-  if (img) img.onclick = () => $("scan").classList.toggle("zoom");
+  folhear(p);
   $("texto").value = textoDe(p);
   duvAtual = -1; duvidas = [];
   $("selo-enviada").style.display = guarda.get(chave(p.n) + ":enviada") ? "inline-block" : "none";
   $("msg").className = "msg";
   history.replaceState(null, "", `#p=${p.n}`);
   destacar(); atualizar(); mapa();
+  if (p.pdf && !p.img) imagemPdf(p).then(() => { if (pag() === p) { folhear(p); lupa(); } });
   // pré-carrega a próxima imagem
   const seg = paginas[vizinha(1)];
   if (seg && seg.img) new Image().src = seg.img;
+  else if (seg && seg.pdf) imagemPdf(seg);
+}
+
+function folhear(p){
+  $("scan").innerHTML = p.img
+    ? `<div class="folha"><img src="${p.img}" alt="Escaneamento da página ${nome(p)}"></div>`
+    : `<p class="sem">${!p.pdf ? "Este livro ainda não tem a imagem das páginas. Corrija só o que for claramente erro de leitura." : p.semImagem ? "Não deu para abrir a imagem. Recarregue a página." : "Carregando a imagem…"}</p>`;
+  const img = $("scan").querySelector("img");
+  if (img) img.onclick = () => $("scan").classList.toggle("zoom");
+}
+
+// Livros com o PDF em outro site nosso: desenha a página no navegador (só baixa o pedaço necessário).
+const PDFJS = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/";
+let documento, vez = Promise.resolve();
+function abrirPdf(){
+  return documento ??= new Promise((ok, erro) => {
+    const s = document.createElement("script"); s.src = PDFJS + "pdf.min.js"; s.onload = ok; s.onerror = erro;
+    document.head.appendChild(s);
+  }).then(() => {
+    pdfjsLib.GlobalWorkerOptions.workerSrc = PDFJS + "pdf.worker.min.js";
+    return pdfjsLib.getDocument({ url: CFG.pdf, rangeChunkSize: 262144, disableAutoFetch: true, disableStream: true }).promise;
+  }).catch(e => { documento = undefined; throw e; });
+}
+function imagemPdf(p){
+  return p.espera ??= (vez = vez.then(async () => {
+    const pg = await (await abrirPdf()).getPage(p.pdf), v1 = pg.getViewport({ scale: 1 });
+    const viewport = pg.getViewport({ scale: 1200 / v1.width }), c = document.createElement("canvas");
+    c.width = viewport.width; c.height = viewport.height;
+    await pg.render({ canvasContext: c.getContext("2d"), viewport }).promise;
+    const b = await new Promise(ok => c.toBlob(ok, "image/png"));
+    p.img = URL.createObjectURL(b); p.semImagem = false;
+  }).catch(() => { p.semImagem = true; p.espera = undefined; }));
 }
 
 function mudou(){ return $("texto").value.trim() !== pag().texto.trim(); }
@@ -334,7 +374,7 @@ $("desfazer").onclick = () => { guarda.del(chave(pag().n)); guarda.del(chave(pag
 $("ant").onclick = () => ir(-1);
 $("prox").onclick = () => ir(1);
 $("num").onchange = () => {
-  const i = paginas.findIndex(p => p.n === +$("num").value);
+  const i = paginas.findIndex(p => String(nome(p)) === $("num").value.trim().replace(",", "."));
   mostrar(i >= 0 ? i : atual);
 };
 document.addEventListener("keydown", e => {
@@ -342,6 +382,7 @@ document.addEventListener("keydown", e => {
   if (e.key === "ArrowLeft") ir(-1);
   if (e.key === "ArrowRight") ir(1);
 });
+$("secao").onchange = () => { mudarModo("ordem"); mostrar(+$("secao").value); };
 $("nome").value = guarda.get("rev:nome") || "";
 $("nome").onchange = () => guarda.set("rev:nome", $("nome").value);
 
@@ -368,7 +409,7 @@ $("enviar").onclick = async () => {
     guarda.set(chave(p.n) + ":enviada", "1");
     $("selo-enviada").style.display = "inline-block";
     cabecalho(); mapa();
-    aviso("ok", `Obrigado! Sua correção da página ${p.n} foi enviada e entra no livro depois de aprovada.
+    aviso("ok", `Obrigado! Sua correção da página ${nome(p)} foi enviada e entra no livro depois de aprovada.
       <a href="#" id="seguir">Ir para a próxima página →</a>`);
     $("seguir").onclick = e => { e.preventDefault(); seguir(); };
     $("estado").textContent = "";
@@ -393,12 +434,18 @@ if (!CFG.worker) $("enviar").textContent = "Enviar pelo GitHub";
 fetch("paginas.json").then(r => r.json()).then(d => {
   paginas = d;
   paginas.forEach(p => p.q = localizar(p, p.texto).length);
-  $("num").max = paginas.length;
+  const secoes = paginas.flatMap((p, i) => [...p.texto.matchAll(/^# (.+)$/gm)].map(m => [i, m[1]]));
+  if (secoes.length > 1) {
+    $("secao").innerHTML = secoes.map(([i, t]) => `<option value="${i}"></option>`).join("");
+    secoes.forEach(([, t], k) => $("secao").options[k].textContent = t.length > 60 ? t.slice(0, 58) + "…" : t);
+    $("secao").hidden = false;
+  }
   const m = location.hash.match(/p=(\d+)/);
   if (CFG.confianca) {
     $("modo").hidden = $("mapa").hidden = false;
     modo = guarda.get("rev:modo") || "prioridade";
   }
+  document.body.classList.toggle("sem-scan", !paginas.some(p => p.img || p.pdf));
   ordenar();
   const i = m ? paginas.findIndex(p => p.n === +m[1]) : fila[0] ?? 0;
   mostrar(i >= 0 ? i : 0);

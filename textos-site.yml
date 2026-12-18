@@ -24,6 +24,7 @@ es:
   ajudar: ✎ Ayudar a revisar
   original: Escaneo original
   erro_revisar: "¿Encontró un error? <a href=\"revisar/\">Corríjalo aquí</a>, comparando con la página escaneada. No hace falta registrarse."
+  erro_revisar_texto: "¿Encontró un error? <a href=\"revisar/\">Corríjalo aquí</a>. No hace falta registrarse."
   erro_aviso: "¿Encontró un error de tipeo? <a href=\"{url}\">Avise aquí</a>."
   meta_livro: "{titulo}, de {autor} — edición digital gratuita de dominio público."
   colaborar_html: |
@@ -57,6 +58,7 @@ pt:
   ajudar: ✎ Ajudar a revisar
   original: Escaneamento original
   erro_revisar: "Achou um erro? <a href=\"revisar/\">Corrija aqui</a>, comparando com a página escaneada. Não precisa de cadastro."
+  erro_revisar_texto: "Achou um erro? <a href=\"revisar/\">Corrija aqui</a>. Não precisa de cadastro."
   erro_aviso: "Achou um erro de digitação? <a href=\"{url}\">Avise aqui</a>."
   meta_livro: "{titulo}, de {autor} — edição digital gratuita em domínio público."
   colaborar_html: |
@@ -90,6 +92,7 @@ en:
   ajudar: ✎ Help proofread
   original: Original scan
   erro_revisar: "Found a mistake? <a href=\"revisar/\">Fix it here</a> by comparing with the scanned page. No account needed."
+  erro_revisar_texto: "Found a mistake? <a href=\"revisar/\">Fix it here</a>. No account needed."
   erro_aviso: "Found a typo? <a href=\"{url}\">Let us know</a>."
   meta_livro: "{titulo}, by {autor} — free digital edition in the public domain."
   colaborar_html: |

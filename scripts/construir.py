@@ -16,6 +16,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).parent))
 import confianca  # noqa: E402
+import trechos  # noqa: E402
 from comum import RAIZ, config, lang_html, livros  # noqa: E402
 from limpar import limpar  # noqa: E402
 from paginas import intervalo, ler, obter_pdf, renderizar, tem_paginas  # noqa: E402
@@ -100,7 +101,8 @@ def construir_livro(pasta, meta, cfg, repo):
     if revisavel:
         # o livro é montado a partir das páginas revisadas
         texto = destino / f"{slug}.md"
-        texto.write_text(limpar(ler(pasta), meta), encoding="utf-8")
+        texto.write_text(trechos.montar(pasta, meta) if (pasta / "origem.md").exists()
+                         else limpar(ler(pasta), meta), encoding="utf-8")
         construir_revisao(pasta, meta, cfg, repo, destino)
     else:
         texto = pasta / "texto.md"
@@ -136,7 +138,8 @@ def construir_livro(pasta, meta, cfg, repo):
                  "meta_descricao": html.escape(t["meta_livro"].format(titulo=titulo, autor=autor)),
                  "baixar_epub": t["baixar_epub"], "baixar_pdf": t["baixar_pdf"],
                  "baixar_md": t["baixar_md"], "ajudar": t["ajudar"], "original": t["original"],
-                 "erro": t["erro_revisar"] if revisavel else
+                 "erro": t["erro_revisar" if meta.get("pdf_revisao") or not (pasta / "origem.md").exists()
+                           else "erro_revisar_texto"] if revisavel else
                          t["erro_aviso"].format(url=html.escape(erro_url))}
     vs = [a for k, v in variaveis.items() if v for a in ("-V", f"{k}={v}")]
     pandoc(texto, destino / "index.html", "--metadata-file", metafile, "--standalone",
@@ -164,20 +167,36 @@ def construir_revisao(pasta, meta, cfg, repo, destino):
     """Imagens das páginas (JPEG leve) + paginas.json + página do revisor."""
     rev = destino / "revisar"
     with tempfile.TemporaryDirectory() as tmp:
-        pdf = obter_pdf(pasta, meta, tmp)
+        # livro montado de outro texto: sem PDF aqui (pdf_revisao aponta para o PDF de outro site nosso)
+        origem = trechos.ler_origem(pasta)
+        pdf = None if origem else obter_pdf(pasta, meta, tmp)
+        rev.mkdir(parents=True, exist_ok=True)
         imagens = renderizar(pdf, rev / "img", meta, dpi=110, formato="jpg", largura_max=900) if pdf else []
     paginas = [{"n": n, "texto": t, "img": f"img/{n:04d}.jpg" if n <= len(imagens) else None}
                for n, t in ler(pasta)]
+    if origem:
+        # na ordem do livro; "corrigida" = diferente do texto automático
+        por_n = {p["n"]: p for p in paginas}
+        paginas = [por_n[n] for n, _, _ in origem if n in por_n]
+        autom = {n: t for n, _, t in origem}
+        for p in paginas:
+            n = p["n"]
+            if meta.get("pdf_revisao"):
+                p["pdf"] = n if n < 1000 else (n - 1000) // 10
+                p["rotulo"] = f"{p['pdf']}" + ("" if n < 1000 else "bcdefghij"[n % 10 - 1])
+            elif meta["slug"].startswith("ano-cristiano"):
+                p["rotulo"] = f"{n // 100}.{n % 100}"       # dia.trecho
     # trechos duvidosos do OCR (confianca.json): prioridade das páginas e destaques no texto
     certeza, fora = confianca.carregar(pasta), intervalo(meta.get("paginas_ignorar"))
     for p in paginas if certeza else []:
         c = certeza.get(p["n"], {"h": "", "d": []})
-        p.update(d=c["d"], corrigida=c["h"] != confianca.hash_texto(p["texto"]), fora=p["n"] in fora)
+        p.update(d=c["d"], corrigida=p["texto"].strip() != autom[p["n"]] if origem
+                 else c["h"] != confianca.hash_texto(p["texto"]), fora=p["n"] in fora)
     (rev / "paginas.json").write_text(json.dumps(paginas, ensure_ascii=False), encoding="utf-8")
     rc = cfg.get("revisao") or {}
     conf = {"slug": meta["slug"], "titulo": meta.get("titulo", meta["slug"]),
             "worker": rc.get("worker_url", ""), "turnstile": rc.get("turnstile_sitekey", ""),
-            "confianca": bool(certeza), "repo": repo, "biblioteca": TEXTOS[ui(cfg, lang_html(meta))]["nome"]}
+            "confianca": bool(certeza), "pdf": meta.get("pdf_revisao", ""), "repo": repo, "biblioteca": TEXTOS[ui(cfg, lang_html(meta))]["nome"]}
     modelo = (MODELOS / "revisar.html").read_text(encoding="utf-8")
     (rev / "index.html").write_text(
         modelo.replace("__CONFIG__", json.dumps(conf, ensure_ascii=False))

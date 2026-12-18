@@ -4,8 +4,9 @@ Uso:  python scripts/importar_ano_cristiano.py [pasta do repositório ano-cristi
       (sem a pasta, baixa o repositório do GitHub)
 
 Para cada dia usa o melhor texto que existir: fiel/MM-DD.txt (corrigido para o podcast) e, se
-ainda não houver, o OCR de fontes/. Grava livros/ano-cristiano-MM-mes/texto.md. Roda sozinho a
-cada publicação do site, então não edite esses texto.md: corrija no repositório ano-cristiano.
+ainda não houver, o OCR de fontes/. Grava livros/ano-cristiano-MM-mes/paginas/, uma por página do PDF
+(novembro e dezembro, sem PDF, são divididos por dia: 0503 = dia 5, trecho 3). Roda sozinho a cada
+publicação do site e mantém as correções feitas pelos revisores em paginas/ (ver trechos.py).
 Os títulos dos dias estão em scripts/ano-cristiano-titulos.yml.
 """
 import difflib
@@ -22,6 +23,7 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).parent))
+import trechos  # noqa: E402
 from comum import LIVROS  # noqa: E402
 
 REPO = "https://github.com/sursum-catolico/ano-cristiano"
@@ -191,12 +193,6 @@ def separar(base, m):
     return dias
 
 
-def escapar(p):
-    p = re.sub(r"([\\`*_\[\]<>$~^|{}#@])", r"\\\1", p)
-    p = re.sub(r"^(\d+|\w)([.)])(\s)", r"\1\\\2\3", p)
-    return re.sub(r"^([-+=:%])", r"\\\1", p)
-
-
 def montar_dia(m, d, corrigido, blocos):
     titulo = TITULOS[m][d]
     out = [f"# Día {d}. {titulo}"]
@@ -205,7 +201,7 @@ def montar_dia(m, d, corrigido, blocos):
     for b in blocos:
         b = re.sub(r"\s*\n\s*", " ", b).strip()
         if re.match(r"\[(Faltan? en el escaneo|Las páginas .* faltan en el escaneo)", b):
-            out.append(f"**{escapar(b)}**")
+            out.append(b)
             no_topo = False
             continue
         tit = b.startswith("# ")
@@ -233,18 +229,88 @@ def montar_dia(m, d, corrigido, blocos):
                                       - {"SAN", "SANTA", "DE", "LA", "Y"} and not t.startswith(("SAN ", "SANTA ")))):
                 continue
             if out[-1].startswith("#### "):       # título partido em várias linhas
-                out[-1] += " " + escapar(t)
+                out[-1] += " " + t
             else:
-                out.append(f"#### {escapar(t)}")
+                out.append(f"#### {t}")
         else:
             # parágrafo partido pela quebra de página
             ant = out[-1]
-            if (not corrigido and not ant.startswith(("#", "**")) and t[:1].islower()
+            if (not corrigido and not ant.startswith(("#", "[Falta")) and t[:1].islower()
                     and not re.search(r"[.!?»:;)\]]$", ant)):
-                out[-1] = ant[:-1] + escapar(t) if ant.endswith("-") else f"{ant} {escapar(t)}"
+                out[-1] = ant[:-1] + t if ant.endswith("-") else f"{ant} {t}"
             else:
-                out.append(escapar(t))
+                out.append(t)
     return out
+
+
+def palavras(texto):
+    return [(w, m.start()) for m in re.finditer(r"\S+", texto) if (w := simples(m[0]).replace(" ", ""))]
+
+
+def paginar(base, m, blocos):
+    """Divide o texto do mês pelas páginas do PDF, comparando-o com o OCR de cada página (o texto já
+    passou por correções, então a comparação é por grupos de 4 palavras). [(página, continua?, texto)]"""
+    pasta = next((base / "ocr").glob(f"{m:02d}-*"), None)
+    if not pasta:
+        out = []
+        for b in blocos:
+            dia = re.match(r"# Día (\d+)\.", b)
+            if dia:
+                out.append((int(dia[1]), []))
+            out[-1][1].append(b)
+        return [(d * 100 + k, c, t) for d, bs in out
+                for k, (c, t) in enumerate(trechos.partir("\n\n".join(bs), trechos.TAMANHO), start=1)]
+    texto = "\n\n".join(blocos)
+    ws = palavras(texto)
+    grupo = lambda lista, i: " ".join(w for w, _ in lista[i:i + 4])
+    vezes = Counter(grupo(ws, i) for i in range(len(ws) - 3))
+    onde = {g: i for i in range(len(ws) - 3) if vezes[g := grupo(ws, i)] == 1}
+    inicio = {0: "bloco"}        # palavra em que começa um bloco -> tipo
+    pos = {p: i for i, (_, p) in enumerate(ws)}
+    for x in re.finditer(r"\n\n(#+ )?(Día \d+\.)?", texto):
+        k = next((pos[q] for q in range(x.end(1) if x[1] else x.end(), x.end() + 40) if q in pos), None)
+        if x[2]:
+            k = next((pos[q] for q in range(x.start(2), x.start(2) + 5) if q in pos), k)
+        if k is not None:
+            inicio[k] = "dia" if x[2] else "bloco"
+    achadas = []
+    for f in sorted(pasta.glob("pg-*.txt")):
+        linhas = [x for x in f.read_text(encoding="utf-8").split("\n") if x.strip()]
+        if linhas and len(linhas[0]) < 45 and (re.search(r"\d", linhas[0]) or linhas[0].upper() == linhas[0]) \
+                and not re.match(r"D.?A [A-Z]{3}", linhas[0]):
+            linhas = linhas[1:]          # cabeçalho corrido
+        pag = palavras(re.sub(r"-\n", "", "\n".join(linhas)))
+        ancoras = [onde[g] - i for i in range(len(pag) - 3) if (g := grupo(pag, i)) in onde][:9]
+        if len(ancoras) < 3:
+            continue                     # estampa, página em branco, índice, página repetida
+        meio = sorted(ancoras)[len(ancoras) // 2]
+        k = max(0, next(a for a in ancoras if abs(a - meio) <= 8))
+        abre_dia = any(re.match(r"D.{0,2}A [A-Z]{3}", x) for x in linhas[:3])
+        perto = [i for i, tipo in inicio.items() if abs(i - k) <= (15 if tipo == "dia" and abre_dia else 2)]
+        if perto:
+            k = min(perto, key=lambda i: (inicio[i] != "dia" or not abre_dia, abs(i - k)))
+        achadas.append((int(f.stem[3:]), k))
+    # só a maior sequência crescente: uma página fora de ordem é um engano da comparação
+    melhor = []
+    for n, k in achadas:
+        ant = max((x for x in melhor if x[-1][1] < k), key=len, default=[])
+        melhor.append(ant + [(n, k)])
+    seq = max(melhor, key=len)
+    seq[0] = (seq[0][0], 0)
+    out = []
+    for (n, k), (_, fim) in zip(seq, seq[1:] + [(0, len(ws))]):
+        ini = ws[k][1]
+        if k in inicio:                  # inclui o "# " do título
+            ini = texto.rfind("\n\n", 0, ini + 1) + 2 if k else 0
+        out.append([n, k not in inicio, ini])
+    res = []
+    for i, (n, cont, ini) in enumerate(out):
+        t = texto[ini:out[i + 1][2] if i + 1 < len(out) else len(texto)].strip()
+        partes = trechos.partir(t, trechos.TAMANHO) if len(t) > trechos.MAXIMO else [(cont, t)]
+        # os pedaços extras levam número próprio, que não muda se outras páginas mudarem
+        res += [(n if not j else 1000 + n * 10 + j, c if j else cont, p) for j, (c, p) in enumerate(partes[:10])]
+        assert len(partes) <= 10, f"página {n} grande demais"
+    return res
 
 
 def main():
@@ -270,8 +336,10 @@ def main():
                     continue
                 n_fiel += corrigido
                 md += montar_dia(m, d, corrigido, blocos)
-            (pasta / "texto.md").write_text("\n\n".join(md) + "\n", encoding="utf-8")
-            print(f"- {pasta.name}: {len(TITULOS[m])} dias, {n_fiel} corrigidos")
+            pags = paginar(base, m, md)
+            mantidas = trechos.gravar(pasta, pags)
+            print(f"- {pasta.name}: {len(TITULOS[m])} dias, {n_fiel} corrigidos, {len(pags)} páginas, "
+                  f"{mantidas} com correção de revisor")
 
 
 if __name__ == "__main__":

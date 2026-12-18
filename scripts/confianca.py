@@ -15,6 +15,7 @@ refeito só para medir a certeza; o texto das páginas não é alterado):
 
     python scripts/confianca.py SLUG
 """
+import difflib
 import hashlib
 import json
 import re
@@ -101,6 +102,65 @@ def salvar(pasta, paginas):
 def carregar(pasta):
     f = Path(pasta) / ARQUIVO
     return {int(k): v for k, v in json.loads(f.read_text(encoding="utf-8")).items()} if f.exists() else {}
+
+
+def so_texto(pasta, textos, freq):
+    """Livro sem imagem: só as palavras estranhas, achadas pelo próprio texto (sem posição)."""
+    paginas = {}
+    for n, t in textos.items():
+        ws, d = t.split(), []
+        for i, p in enumerate(ws):
+            if estranha(p, freq):
+                d.append([p, ws[i - 1] if i else "", ws[i + 1] if i + 1 < len(ws) else "", 2, 0, 0, 0, 0])
+        paginas[n] = {"h": hash_texto(t), "c": 0, "d": d}
+    salvar(pasta, paginas)
+
+
+def de_medidas(pasta, medidas, textos, freq):
+    """Livro montado de outro texto, com PDF: medidas = {página: [[palavra, nota, x, y, l, a, linha], …]}.
+    Só entram as palavras que ainda estão no texto (muitas já foram corrigidas)."""
+    paginas = {}
+    for n, t in textos.items():
+        ws = []
+        for w in medidas.get(str(n), []):
+            if ws and ws[-1][0].endswith("-") and ws[-1][6] != w[6] and w[0][:1].islower():
+                ws[-1] = [ws[-1][0][:-1] + w[0], min(ws[-1][1], w[1]), *ws[-1][2:]]     # palavra cortada
+            else:
+                ws.append(w)
+        # casa as duas leituras palavra a palavra; a palavra estranha do texto entra mesmo que a
+        # leitura com as notas a tenha lido certo («cllos» / «ellos»)
+        alvo, d = t.split(), []
+        lidas = [w[0] for w in ws]
+        for tipo, i1, i2, j1, j2 in difflib.SequenceMatcher(None, lidas, alvo, autojunk=False).get_opcodes():
+            for j in range(j1, j2):
+                i = i1 + j - j1 if tipo == "equal" or (tipo == "replace" and i2 - i1 == j2 - j1) else None
+                m = 2 if estranha(alvo[j], freq) else 0
+                if not m and tipo == "equal":
+                    m = motivo(alvo[j], ws[i][1], freq)
+                if m:
+                    caixa = ws[i][2:6] if i is not None else [0, 0, 0, 0]
+                    d.append([alvo[j], alvo[j - 1] if j else "", alvo[j + 1] if j + 1 < len(alvo) else "", m, *caixa])
+        paginas[n] = {"h": hash_texto(t), "c": round(sum(w[1] for w in ws) / max(1, len(ws))), "d": d}
+    salvar(pasta, paginas)
+
+
+def estranha(palavra, freq):
+    """Como motivo(), mas com a contagem de palavras de muitos livros juntos: pega também as curtas."""
+    if "](" in palavra:      # nota com link
+        return False
+    if motivo(palavra, 100, Counter()) == 2:
+        return True
+    m = miolo(palavra).lower()
+    if len(m) < 2 or not m.isalpha() or palavra.endswith("-"):
+        return False
+    alvo = max(25 if len(m) > 2 else 2000, 60 * freq[m])      # «cl» por «el»
+    for a, b in TROCAS:
+        i = m.find(a)
+        while i >= 0:
+            if freq[m[:i] + b + m[i + len(a):]] >= alvo:
+                return True
+            i = m.find(a, i + 1)
+    return False
 
 
 if __name__ == "__main__":
