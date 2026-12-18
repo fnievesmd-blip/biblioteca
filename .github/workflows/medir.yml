@@ -1,18 +1,56 @@
-name: Gravar medidas do OCR (Año Cristiano)
+name: Medir novembro e dezembro; procurar o Ejercicio
 on:
   push:
     branches: [medicao-ano-cristiano]
     paths: [".github/workflows/medir.yml"]
 permissions:
   contents: write
-  actions: read
 jobs:
-  salvar:
+  procurar:
     runs-on: ubuntu-latest
     steps:
+      - run: |
+          mkdir -p /tmp/s && cd /tmp/s
+          curl -sSfL --retry 3 -G 'https://archive.org/advancedsearch.php' --data-urlencode 'q=title:(ejercicio perfeccion virtudes cristianas) AND mediatype:texts' -d 'fl[]=identifier' -d 'fl[]=title' -d 'fl[]=date' -d 'fl[]=volume' -d 'fl[]=imagecount' -d 'rows=100' -d 'output=json' > ejercicio-busca.json
+          for i in $(python3 -c "import json;[print(d['identifier']) for d in json.load(open('ejercicio-busca.json'))['response']['docs'] if 'rodrgoog' in d['identifier'] or '1861' in str(d.get('date',''))]"); do
+            echo "== $i"; curl -sL --retry 2 "https://archive.org/download/$i/${i}_djvu.txt" | head -c 60000 > "ejercicio-$i.txt"; wc -c "ejercicio-$i.txt"; done
+      - uses: actions/upload-artifact@v4
+        with: {name: n-busca, path: /tmp/s}
+  medir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {mes: 11-noviembre, arq: "11%20-%20A%C3%B1o%20Cristiano%20-%20Noviembre%20-%20Padre%20Juan%20Croisset.pdf"}
+          - {mes: 12-diciembre, arq: "12%20-%20A%C3%B1o%20Cristiano%20-%20Diciembre%20-%20Padre%20Juan%20Croisset.pdf"}
+    steps:
       - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq tesseract-ocr poppler-utils
+          mkdir -p /tmp/tess /tmp/pg /tmp/s; cp -r /usr/share/tesseract-ocr/*/tessdata/configs /tmp/tess/
+          curl -sSfL --retry 5 --retry-all-errors -o /tmp/tess/spa.traineddata https://github.com/tesseract-ocr/tessdata_best/raw/main/spa.traineddata
+          curl -sSfL --retry 5 --retry-all-errors -o /tmp/s/${{ matrix.mes }}.pdf "https://archive.org/download/7-ano-cristiano-julio-padre-juan-croisset/${{ matrix.arq }}"
+          pdfinfo /tmp/s/${{ matrix.mes }}.pdf
+          pdftoppm -r 300 -gray /tmp/s/${{ matrix.mes }}.pdf /tmp/pg/p
+          ls /tmp/pg/*.pgm | OMP_THREAD_LIMIT=1 xargs -P "$(nproc)" -I{} sh -c 'tesseract "{}" "{}" -l spa --tessdata-dir /tmp/tess --psm 3 tsv quiet'
+          python3 medir.py /tmp/s/${{ matrix.mes }}.json.gz
+      - uses: actions/upload-artifact@v4
+        with: {name: "n-${{ matrix.mes }}", path: /tmp/s}
+  salvar-busca:
+    needs: procurar
+    runs-on: ubuntu-latest
+    steps: &salvar
+      - uses: actions/checkout@v4
+        with: {ref: medicao-ano-cristiano}
       - uses: actions/download-artifact@v4
-        with: {path: medidas, pattern: "m-*", merge-multiple: true, run-id: 50376815836, github-token: "${{ github.token }}"}
+        with: {path: medidas, pattern: "n-*", merge-multiple: true}
       - run: |
           git config user.name "biblioteca-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add medidas && git commit -qm "Medidas do OCR" && git push
+          git add medidas && (git commit -qm "Medidas do OCR" || true) && git pull -q --rebase && git push
+  salvar:
+    needs: medir
+    if: always()
+    runs-on: ubuntu-latest
+    steps: *salvar
