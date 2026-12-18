@@ -47,6 +47,10 @@ jobs:
         run: |
           if [ -n "$REFAZER" ]; then python scripts/ocr.py --refazer "$REFAZER"; else python scripts/ocr.py; fi
 
+      - name: Atualizar os volumes do Año Cristiano
+        run: python scripts/importar_ano_cristiano.py
+        continue-on-error: true   # se o outro repositório não responder, fica o texto anterior
+
       - name: Guardar o texto gerado no repositório
         run: |
           git config user.name "biblioteca-bot"

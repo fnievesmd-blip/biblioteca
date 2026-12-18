@@ -57,6 +57,8 @@ def ocr_pagina(args):
 
 
 def processar(pasta, meta, refazer=False):
+    if meta.get("ocr") is False:
+        return False  # texto montado por outro script (ex.: Año Cristiano)
     if tem_paginas(pasta) and not refazer:
         return False
     with tempfile.TemporaryDirectory() as tmp:

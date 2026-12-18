@@ -1,0 +1,10 @@
+titulo: Año Cristiano — 04. Abril
+autor: P. Juan Croisset, S.J.
+autor_falecimento: 1738
+tradutor: P. José Francisco de Isla, S.J.   # † 1781
+edicao_origem: París, Librería de Rosa y Bouret, 1864, tomo IV
+idioma: spa+lat
+status: automatico
+ocr: false    # texto montado por scripts/importar_ano_cristiano.py; corrigir no repositório ano-cristiano
+descricao: Ejercicios devotos para todos los dias de abril — la vida del santo ó el misterio de cada dia, el martirologio, la epístola con reflexiones, la meditacion sobre el evangelio, jaculatorias y propósitos.
+fonte_url: https://github.com/sursum-catolico/ano-cristiano/blob/main/pdfs/04-abril.pdf
