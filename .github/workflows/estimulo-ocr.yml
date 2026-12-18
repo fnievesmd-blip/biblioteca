@@ -1,0 +1,34 @@
+name: Estímulo prático — OCR (Kraken)
+on:
+  push:
+    branches: [estimulo-pratico]
+    paths: ["ferramentas-estimulo/ocr_kraken.py", ".github/workflows/estimulo-ocr.yml"]
+permissions:
+  contents: write
+jobs:
+  ocr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils && pip install -q kraken==7.* pillow 2>&1 | tail -2
+      - run: kraken get 10.5281/zenodo.10592716
+      - run: python ferramentas-estimulo/ocr_kraken.py ${{ matrix.parte }} 10
+      - uses: actions/upload-artifact@v4
+        with: {name: "linhas-${{ matrix.parte }}", path: saida/}
+  juntar:
+    needs: ocr
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: baixado, merge-multiple: true}
+      - run: |
+          mkdir -p ferramentas-estimulo/linhas && cp -r baixado/. ferramentas-estimulo/linhas/ && rm -rf baixado
+          git config user.name "biblioteca-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ferramentas-estimulo && git commit -qm "Estímulo prático: OCR do Kraken, linha por linha" && git pull -q --rebase && git push
