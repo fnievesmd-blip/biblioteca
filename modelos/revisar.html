@@ -40,11 +40,52 @@ textarea:focus{outline:2px solid var(--ouro);outline-offset:-1px}
 .msg.ok{display:block;background:#dcebd9;color:#24502a}
 .msg.erro{display:block;background:#f6dcdc;color:#7a1f1f}
 .enviada{font:600 .72rem system-ui,sans-serif;background:#dcebd9;color:#24502a;padding:.2rem .45rem;border-radius:3px;display:none}
+/* revisão por prioridade */
+.modo{display:flex;border:1px solid var(--linha);border-radius:4px;overflow:hidden}
+.modo button{font:inherit;padding:.4rem .65rem;border:0;background:#fff;color:var(--tinta);cursor:pointer}
+.modo button[aria-pressed=true]{background:var(--acento);color:#fff}
+.nivel{font:600 .75rem system-ui,sans-serif;padding:.25rem .5rem;border-radius:3px;background:#eee8dc;color:var(--suave)}
+.nivel.alta{background:#f0c9c0;color:#6b1a12}
+.nivel.media{background:#f7e3b0;color:#5c420a}
+.nivel.feita{background:#dcebd9;color:#24502a}
+.papel{position:relative;background:#fff;border-radius:4px}
+.papel textarea,.fundo{font:17px/1.6 "Iowan Old Style",Palatino,Georgia,serif;padding:.9rem;border:1px solid var(--linha);letter-spacing:normal;white-space:pre-wrap;overflow-wrap:break-word}
+.papel textarea{position:relative;display:block;background:transparent;overflow:hidden;resize:none;margin:0}
+.fundo{position:absolute;inset:0;border-color:transparent;color:transparent;pointer-events:none;overflow:hidden}
+@supports (-webkit-touch-callout:none){.fundo{padding-left:calc(.9rem + 3px);padding-right:calc(.9rem + 3px)}}
+.fundo mark{color:transparent;background:#fbe6a2;border-radius:2px}
+.fundo mark.atual{background:#f3b27a;box-shadow:0 0 0 2px #c8641e}
+.folha{position:relative}
+.folha .caixa{position:absolute;border:2px solid #c8641e;background:rgba(243,178,122,.25);border-radius:3px;pointer-events:none}
+.scan.zoom .folha{width:180%}.scan.zoom .folha img{width:100%}
+.lupa{border:1px solid var(--linha);border-left:4px solid var(--ouro);border-radius:4px;background:#fff;padding:.75rem;display:flex;flex-direction:column;gap:.6rem}
+.lupa[hidden]{display:none}
+.lupa .linha{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.lupa .recorte{position:relative;overflow:hidden;width:100%;background:#f4f0e8;border-radius:3px}
+.lupa .recorte img{position:absolute;max-width:none}
+.lupa .recorte i{position:absolute;border-bottom:3px solid #c8641e}
+.lupa input{flex:1 1 9rem;min-width:0;font:18px "Iowan Old Style",Palatino,Georgia,serif;padding:.5rem .6rem;border:1px solid var(--linha);border-radius:4px;background:#fff;color:var(--tinta)}
+.lupa .passo{font:inherit;min-width:2.5rem;padding:.4rem .6rem;border:1px solid var(--linha);background:#fff;border-radius:4px;color:var(--tinta)}
+.lupa .conta{flex:1;color:var(--suave)}
+.mapa{border-top:1px solid var(--linha);padding:1rem;max-width:90rem;margin:0 auto;font:.85rem system-ui,sans-serif}
+.mapa summary{cursor:pointer}
+.mapa .grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.6rem,1fr));gap:.25rem;margin-top:.75rem}
+.mapa .grade button{font:inherit;padding:.4rem 0;border:1px solid transparent;border-radius:3px;background:#f1ece2;color:var(--tinta);cursor:pointer}
+.mapa .grade .alta{background:#f0c9c0;color:#6b1a12}.mapa .grade .media{background:#f7e3b0;color:#5c420a}.mapa .grade .feita{background:#dcebd9;color:#24502a}
+.mapa .grade .fora{background:none;color:#9a9087}
+.mapa .grade .aqui{border-color:var(--tinta)}
+.barra .livro{border:0;padding:0}
+@media(max-width:860px){.barra{padding:.4rem .75rem;gap:.4rem}.barra .livro{flex-basis:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.barra .livro small{display:none}.modo button,.nav button,.nav input{padding:.35rem .5rem}.nav input{width:3.6rem}.scan{max-height:34vh}#mapa,#lupa{scroll-margin-top:6rem}}
+.mapa .chave{display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0 0}
 </style>
 </head>
 <body>
 <div class="barra">
   <div class="livro"><a href="../">← __TITULO__</a><small>Revisão colaborativa · __BIBLIOTECA__</small></div>
+  <div class="modo" id="modo" hidden>
+    <button data-modo="prioridade">Mais duvidosas</button>
+    <button data-modo="ordem">Em ordem</button>
+  </div>
   <div class="nav">
     <button id="ant" aria-label="Página anterior">‹</button>
     <input id="num" type="number" min="1" inputmode="numeric" aria-label="Página">
@@ -56,11 +97,23 @@ textarea:focus{outline:2px solid var(--ouro);outline-offset:-1px}
 <div class="mesa">
   <div class="scan" id="scan"></div>
   <div class="editor">
-    <div class="acoes"><strong id="titulo-pag"></strong><span class="enviada" id="selo-enviada">correção enviada</span></div>
-    <textarea id="texto" spellcheck="true" aria-label="Texto da página"></textarea>
+    <div class="acoes"><strong id="titulo-pag"></strong><span class="nivel" id="nivel"></span><span class="enviada" id="selo-enviada">correção enviada</span></div>
+    <div class="lupa" id="lupa" hidden>
+      <div class="linha"><span class="conta" id="conta"></span>
+        <button class="passo" id="duv-ant" aria-label="Trecho anterior">‹</button>
+        <button class="passo" id="duv-prox" aria-label="Próximo trecho">›</button></div>
+      <div class="recorte" id="recorte"></div>
+      <form class="linha" id="form-duv">
+        <input id="palavra" aria-label="Como está escrito no original" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">
+        <button class="btn" id="confirmar">Está certo</button>
+      </form>
+    </div>
+    <div class="papel"><div class="fundo" id="fundo" aria-hidden="true"></div>
+    <textarea id="texto" spellcheck="true" aria-label="Texto da página"></textarea></div>
     <details class="dicas">
       <summary>Como revisar (leia antes da primeira vez)</summary>
       <ul>
+        <li>Os trechos em amarelo são os que o computador leu com menos certeza. Confira cada um no recorte da imagem: se estiver certo, confirme; se não, escreva como está no original. Pode haver erros fora deles.</li>
         <li>Compare com a imagem e corrija só o que estiver diferente do original.</li>
         <li><b>Não modernize</b> a ortografia: se o livro diz «mortificacion» ou «sôbre», deixe assim.</li>
         <li>Parágrafos são separados por uma linha em branco. Dentro do parágrafo, as quebras de linha não importam.</li>
@@ -78,45 +131,188 @@ textarea:focus{outline:2px solid var(--ouro);outline-offset:-1px}
     <div class="acoes">
       <button class="btn" id="enviar" disabled>Enviar correção</button>
       <button class="btn sec" id="desfazer" disabled>Desfazer mudanças</button>
+      <button class="btn sec" id="conferida">Conferi, nada a corrigir</button>
       <span class="estado" id="estado"></span>
     </div>
     <div class="msg" id="msg"></div>
   </div>
 </div>
 
+<details class="mapa" id="mapa" hidden><summary>Mapa do livro: <span id="resumo"></span></summary>
+  <div class="chave"><span class="nivel alta">muitas dúvidas</span><span class="nivel media">algumas</span><span class="nivel">poucas ou nenhuma</span><span class="nivel feita">já corrigida ou conferida</span></div>
+  <div class="grade" id="grade"></div>
+</details>
+
 <script>
 const CFG = __CONFIG__;
 const $ = id => document.getElementById(id);
+const memoria = {};   // reserva, se o navegador bloquear o armazenamento
 const guarda = {
-  get(k){ try { return localStorage.getItem(k); } catch(e){ return null; } },
-  set(k,v){ try { localStorage.setItem(k,v); } catch(e){} },
-  del(k){ try { localStorage.removeItem(k); } catch(e){} }
+  get(k){ try { return localStorage.getItem(k) ?? memoria[k] ?? null; } catch(e){ return memoria[k] ?? null; } },
+  set(k,v){ try { localStorage.setItem(k,v); } catch(e){ memoria[k] = v; } },
+  del(k){ delete memoria[k]; try { localStorage.removeItem(k); } catch(e){} }
 };
 let paginas = [], atual = 0, tokenCaptcha = "";
+let modo = "ordem", fila = [], duvidas = [], duvAtual = -1;
+const ALTA = 15, MEDIA = 6;   // trechos duvidosos na página
 
 function chave(n){ return `rev:${CFG.slug}:${n}`; }
 function pag(){ return paginas[atual]; }
+
+const textoDe = p => guarda.get(chave(p.n)) ?? p.texto;
+const lista = k => { try { return JSON.parse(guarda.get(k)) || []; } catch(e) { return []; } };
+
+// Acha no texto atual as palavras duvidosas do OCR. Uma palavra já corrigida não é mais achada.
+// trecho = [palavra, anterior, seguinte, motivo, x, y, largura, altura] (milésimos da página)
+function localizar(p, texto){
+  if (!p.d || !p.d.length) return [];
+  const vistos = new Set(lista(chave(p.n) + ":ok")), t = [...texto.matchAll(/\S+/g)], res = [];
+  let de = 0;
+  p.d.forEach((d, id) => {
+    for (let k = de; k < t.length; k++) {
+      if (t[k][0] !== d[0]) continue;
+      if ((k ? t[k-1][0] : "") !== d[1] && (k + 1 < t.length ? t[k+1][0] : "") !== d[2]) continue;
+      de = k + 1;
+      if (!vistos.has(id)) res.push({ id, ini: t[k].index, fim: t[k].index + d[0].length, d });
+      return;
+    }
+  });
+  return res;
+}
+function feita(p){ return p.corrigida || guarda.get(chave(p.n) + ":enviada") || guarda.get(chave(p.n) + ":conferida"); }
+function nivel(p){
+  if (p.fora) return "fora";
+  if (feita(p)) return "feita";
+  return p.q >= ALTA ? "alta" : p.q >= MEDIA ? "media" : "baixa";
+}
+// Ordem de navegação: a fila de prioridade só tem páginas do livro ainda não conferidas.
+function ordenar(){
+  fila = paginas.map((_, i) => i);
+  if (modo === "prioridade")
+    fila = fila.filter(i => paginas[i].q > 0 && !["fora", "feita"].includes(nivel(paginas[i])))
+               .sort((a, b) => paginas[b].q - paginas[a].q || a - b);
+}
+function vizinha(passo){
+  if (modo === "ordem") return atual + passo;
+  const k = fila.indexOf(atual);
+  // página fora da fila (aberta pelo número ou recém-conferida): a próxima é a mais duvidosa que resta
+  return k < 0 ? (passo > 0 ? fila[0] : undefined) : fila[k + passo];
+}
+function existe(i){ return i !== undefined && i >= 0 && i < paginas.length; }
+function ir(passo){ const i = vizinha(passo); if (existe(i)) { mostrar(i); scrollTo(0, 0); } }
+function mudarModo(m){ modo = m; guarda.set("rev:modo", m); ordenar(); }
+function cabecalho(){
+  const p = pag(), nv = nivel(p), n = duvidas.length, k = fila.indexOf(atual);
+  $("ant").disabled = !existe(vizinha(-1));
+  $("prox").disabled = !existe(vizinha(1));
+  $("total").textContent = modo === "prioridade" && k >= 0 ? `${k + 1}ª de ${fila.length}` : `de ${paginas.length}`;
+  document.querySelectorAll("#modo button").forEach(b => b.setAttribute("aria-pressed", b.dataset.modo === modo));
+  $("nivel").className = "nivel " + nv;
+  $("nivel").textContent = !p.d ? "" : nv === "fora" ? "não entra no livro" : nv === "feita" ? "já corrigida ou conferida"
+    : n ? `${n} ${n === 1 ? "trecho duvidoso" : "trechos duvidosos"}` : "sem trechos duvidosos";
+  $("conferida").hidden = !p.d || p.fora || !!feita(p) || mudou();
+}
+function mapa(){
+  if (!CFG.confianca) return;
+  const c = { alta: 0, media: 0, baixa: 0, feita: 0, fora: 0 };
+  $("grade").innerHTML = paginas.map((p, i) => { const nv = nivel(p); c[nv]++;
+    return `<button class="${nv}${i === atual ? " aqui" : ""}" data-i="${i}" title="${p.q} trechos duvidosos">${p.n}</button>`; }).join("");
+  $("resumo").textContent = `${c.alta} páginas com muitas dúvidas, ${c.media} com algumas, já vistas: ${c.feita}`;
+}
+
+// Destaques: uma cópia invisível do texto fica atrás da caixa de edição e só mostra as marcas.
+function destacar(){
+  const texto = $("texto").value, p = pag(), fundo = $("fundo");
+  const id = duvidas[duvAtual]?.id;
+  duvidas = localizar(p, texto);
+  duvAtual = duvidas.length ? Math.max(0, duvidas.findIndex(x => x.id >= (id ?? 0))) : -1;
+  fundo.textContent = "";
+  let fim = 0;
+  duvidas.forEach((x, k) => {
+    fundo.append(texto.slice(fim, x.ini));
+    const m = document.createElement("mark"); m.textContent = texto.slice(x.ini, x.fim);
+    if (k === duvAtual) m.className = "atual";
+    fundo.append(m); fim = x.fim;
+  });
+  fundo.append(texto.slice(fim) + "\n");
+  $("texto").style.height = "auto"; $("texto").style.height = $("texto").scrollHeight + 2 + "px";
+  lupa();
+}
+function lupa(){
+  const x = duvidas[duvAtual], p = pag();
+  $("scan").querySelector(".caixa")?.remove();
+  $("lupa").hidden = !x;
+  document.querySelectorAll("#fundo mark").forEach((m, k) => m.classList.toggle("atual", k === duvAtual));
+  if (!x) return;
+  const [palavra, , , motivo, X, Y, L, A] = x.d;
+  $("conta").textContent = `Trecho ${duvAtual + 1} de ${duvidas.length} · ${motivo === 2 ? "palavra estranha" : "leitura incerta"}`;
+  $("palavra").value = palavra; rotulo();
+  $("duv-ant").disabled = duvAtual === 0; $("duv-prox").disabled = duvAtual === duvidas.length - 1;
+  const folha = $("scan").querySelector(".folha");
+  if (!folha) { $("recorte").innerHTML = ""; return; }
+  const c = document.createElement("div"); c.className = "caixa";
+  c.style.cssText = `left:${X/10}%;top:${Y/10}%;width:${L/10}%;height:${A/10}%`;
+  folha.append(c);
+  // recorte ampliado da imagem, com a palavra no meio
+  const im = folha.querySelector("img"), r = $("recorte");
+  const desenhar = () => {
+    if (duvidas[duvAtual] !== x || !im.naturalWidth) return;
+    const larg = r.clientWidth, faixa = Math.min(1, Math.max(.5, L / 1000 + .2)), W = larg / faixa, H = W * im.naturalHeight / im.naturalWidth;
+    const alt = Math.min(170, Math.max(70, A / 1000 * H + 44));
+    const esq = Math.min(0, Math.max(larg - W, larg / 2 - (X + L / 2) / 1000 * W)), top = alt / 2 - (Y + A / 2) / 1000 * H;
+    r.style.height = alt + "px";
+    r.innerHTML = `<img alt="Recorte da página escaneada" src="${p.img}" style="width:${W}px;left:${esq}px;top:${top}px"><i style="left:${X/1000*W+esq}px;width:${L/1000*W}px;top:${Math.min(alt - 4, (Y+A)/1000*H+top+1)}px"></i>`;
+  };
+  if (im.complete) desenhar(); else im.addEventListener("load", desenhar, { once: true });
+  if (innerWidth > 860) $("scan").scrollTop = Math.max(0, Y / 1000 * folha.clientHeight - $("scan").clientHeight / 2);
+}
+function rotulo(){ $("confirmar").textContent = $("palavra").value.trim() === duvidas[duvAtual]?.d[0] ? "Está certo" : "Corrigir"; }
+$("palavra").oninput = rotulo;
+$("duv-ant").onclick = () => { duvAtual--; lupa(); };
+$("duv-prox").onclick = () => { duvAtual++; lupa(); };
+$("form-duv").onsubmit = e => {
+  e.preventDefault();
+  const x = duvidas[duvAtual], novo = $("palavra").value.trim(), k = chave(pag().n) + ":ok";
+  guarda.set(k, JSON.stringify([...lista(k), x.id]));
+  if (novo !== x.d[0]) {
+    const t = $("texto").value;
+    $("texto").value = t.slice(0, x.ini) + novo + t.slice(x.fim);
+    salvar();
+  }
+  destacar(); atualizar();
+  if (!duvidas.length) aviso("ok", mudou()
+    ? "Trechos conferidos. Se puder, passe os olhos pelo resto da página e clique em <b>Enviar correção</b>."
+    : "Trechos conferidos. Se o resto da página também estiver certo, clique em <b>Conferi, nada a corrigir</b>.");
+};
+$("conferida").onclick = () => { guarda.set(chave(pag().n) + ":conferida", "1"); seguir(); };
+// Depois de enviar ou conferir: vai para a seguinte, sem perder o lugar na fila.
+function seguir(){ const i = vizinha(1); ordenar(); if (existe(i)) { mostrar(i); scrollTo(0, 0); } else { cabecalho(); mapa(); aviso("ok", "Era a última página da lista. Obrigado!"); } }
+document.querySelectorAll("#modo button").forEach(b => b.onclick = () => {
+  mudarModo(b.dataset.modo);
+  if (modo === "prioridade" && fila.length && !fila.includes(atual)) mostrar(fila[0]); else cabecalho();
+});
+$("grade").onclick = e => { if (e.target.dataset.i) { mostrar(+e.target.dataset.i); scrollTo(0, 0); } };
+addEventListener("resize", () => { if (paginas.length) destacar(); });
 
 function mostrar(i){
   atual = Math.max(0, Math.min(paginas.length - 1, i));
   const p = pag();
   $("num").value = p.n;
   $("titulo-pag").textContent = `Página ${p.n}`;
-  $("ant").disabled = atual === 0;
-  $("prox").disabled = atual === paginas.length - 1;
   $("scan").classList.remove("zoom");
   $("scan").innerHTML = p.img
-    ? `<img src="${p.img}" alt="Escaneamento da página ${p.n}">`
+    ? `<div class="folha"><img src="${p.img}" alt="Escaneamento da página ${p.n}"></div>`
     : `<p class="sem">Sem imagem para esta página.</p>`;
   const img = $("scan").querySelector("img");
   if (img) img.onclick = () => $("scan").classList.toggle("zoom");
-  $("texto").value = guarda.get(chave(p.n)) ?? p.texto;
+  $("texto").value = textoDe(p);
+  duvAtual = -1; duvidas = [];
   $("selo-enviada").style.display = guarda.get(chave(p.n) + ":enviada") ? "inline-block" : "none";
   $("msg").className = "msg";
   history.replaceState(null, "", `#p=${p.n}`);
-  atualizar();
+  destacar(); atualizar(); mapa();
   // pré-carrega a próxima imagem
-  const seg = paginas[atual + 1];
+  const seg = paginas[vizinha(1)];
   if (seg && seg.img) new Image().src = seg.img;
 }
 
@@ -127,23 +323,24 @@ function atualizar(){
   $("enviar").disabled = !m || (CFG.turnstile && !tokenCaptcha);
   $("desfazer").disabled = !m;
   $("estado").textContent = m ? "Mudanças não enviadas" : "";
+  cabecalho();
 }
 
-$("texto").addEventListener("input", () => {
+function salvar(){
   if (mudou()) guarda.set(chave(pag().n), $("texto").value); else guarda.del(chave(pag().n));
-  atualizar();
-});
-$("desfazer").onclick = () => { guarda.del(chave(pag().n)); $("texto").value = pag().texto; atualizar(); };
-$("ant").onclick = () => mostrar(atual - 1);
-$("prox").onclick = () => mostrar(atual + 1);
+}
+$("texto").addEventListener("input", () => { salvar(); destacar(); atualizar(); });
+$("desfazer").onclick = () => { guarda.del(chave(pag().n)); guarda.del(chave(pag().n) + ":ok"); $("texto").value = pag().texto; destacar(); atualizar(); };
+$("ant").onclick = () => ir(-1);
+$("prox").onclick = () => ir(1);
 $("num").onchange = () => {
   const i = paginas.findIndex(p => p.n === +$("num").value);
   mostrar(i >= 0 ? i : atual);
 };
 document.addEventListener("keydown", e => {
   if (e.target.tagName === "TEXTAREA" || e.target.tagName === "INPUT") return;
-  if (e.key === "ArrowLeft") mostrar(atual - 1);
-  if (e.key === "ArrowRight") mostrar(atual + 1);
+  if (e.key === "ArrowLeft") ir(-1);
+  if (e.key === "ArrowRight") ir(1);
 });
 $("nome").value = guarda.get("rev:nome") || "";
 $("nome").onchange = () => guarda.set("rev:nome", $("nome").value);
@@ -170,9 +367,10 @@ $("enviar").onclick = async () => {
     if (!r.ok || !d.ok) throw new Error(d.erro || `Erro ${r.status}`);
     guarda.set(chave(p.n) + ":enviada", "1");
     $("selo-enviada").style.display = "inline-block";
+    cabecalho(); mapa();
     aviso("ok", `Obrigado! Sua correção da página ${p.n} foi enviada e entra no livro depois de aprovada.
       <a href="#" id="seguir">Ir para a próxima página →</a>`);
-    $("seguir").onclick = e => { e.preventDefault(); mostrar(atual + 1); };
+    $("seguir").onclick = e => { e.preventDefault(); seguir(); };
     $("estado").textContent = "";
     if (window.turnstile) { turnstile.reset(); tokenCaptcha = ""; }
   } catch (e) {
@@ -194,10 +392,15 @@ if (!CFG.worker) $("enviar").textContent = "Enviar pelo GitHub";
 
 fetch("paginas.json").then(r => r.json()).then(d => {
   paginas = d;
-  $("total").textContent = `de ${paginas.length}`;
+  paginas.forEach(p => p.q = localizar(p, p.texto).length);
   $("num").max = paginas.length;
   const m = location.hash.match(/p=(\d+)/);
-  const i = m ? paginas.findIndex(p => p.n === +m[1]) : 0;
+  if (CFG.confianca) {
+    $("modo").hidden = $("mapa").hidden = false;
+    modo = guarda.get("rev:modo") || "prioridade";
+  }
+  ordenar();
+  const i = m ? paginas.findIndex(p => p.n === +m[1]) : fila[0] ?? 0;
   mostrar(i >= 0 ? i : 0);
 });
 </script>

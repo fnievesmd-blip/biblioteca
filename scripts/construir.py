@@ -15,9 +15,10 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).parent))
+import confianca  # noqa: E402
 from comum import RAIZ, config, lang_html, livros  # noqa: E402
 from limpar import limpar  # noqa: E402
-from paginas import ler, obter_pdf, renderizar, tem_paginas  # noqa: E402
+from paginas import intervalo, ler, obter_pdf, renderizar, tem_paginas  # noqa: E402
 
 DIST = RAIZ / "dist"
 MODELOS = RAIZ / "modelos"
@@ -167,11 +168,16 @@ def construir_revisao(pasta, meta, cfg, repo, destino):
         imagens = renderizar(pdf, rev / "img", meta, dpi=110, formato="jpg", largura_max=900) if pdf else []
     paginas = [{"n": n, "texto": t, "img": f"img/{n:04d}.jpg" if n <= len(imagens) else None}
                for n, t in ler(pasta)]
+    # trechos duvidosos do OCR (confianca.json): prioridade das páginas e destaques no texto
+    certeza, fora = confianca.carregar(pasta), intervalo(meta.get("paginas_ignorar"))
+    for p in paginas if certeza else []:
+        c = certeza.get(p["n"], {"h": "", "d": []})
+        p.update(d=c["d"], corrigida=c["h"] != confianca.hash_texto(p["texto"]), fora=p["n"] in fora)
     (rev / "paginas.json").write_text(json.dumps(paginas, ensure_ascii=False), encoding="utf-8")
     rc = cfg.get("revisao") or {}
     conf = {"slug": meta["slug"], "titulo": meta.get("titulo", meta["slug"]),
             "worker": rc.get("worker_url", ""), "turnstile": rc.get("turnstile_sitekey", ""),
-            "repo": repo, "biblioteca": TEXTOS[ui(cfg, lang_html(meta))]["nome"]}
+            "confianca": bool(certeza), "repo": repo, "biblioteca": TEXTOS[ui(cfg, lang_html(meta))]["nome"]}
     modelo = (MODELOS / "revisar.html").read_text(encoding="utf-8")
     (rev / "index.html").write_text(
         modelo.replace("__CONFIG__", json.dumps(conf, ensure_ascii=False))

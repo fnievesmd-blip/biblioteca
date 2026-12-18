@@ -4,7 +4,8 @@ Para cada livro em livros/<slug>/ com fonte.pdf (ou fonte_url no meta.yml) e sem
   1. converte o PDF em imagens a 300 dpi, cortando ao meio as imagens com duas páginas
   2. roda o Tesseract em paralelo
   3. grava paginas/0001.txt, paginas/0002.txt… (o texto que se revisa, página a página)
-     e relatorio_ocr.md (as páginas em que o OCR teve menos confiança)
+     relatorio_ocr.md (as páginas em que o OCR teve menos confiança)
+     e confianca.json (as palavras duvidosas de cada página, para a página "Revisar")
 
 O livro final (site, EPUB, PDF) é montado a partir das páginas por construir.py.
 
@@ -21,6 +22,7 @@ import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
+import confianca  # noqa: E402
 from comum import livros  # noqa: E402
 from paginas import obter_pdf, renderizar, tem_paginas  # noqa: E402
 
@@ -36,24 +38,41 @@ def idioma_tesseract(meta):
 
 
 def ocr_pagina(args):
-    """Roda o Tesseract numa imagem e devolve (texto, confiança média).
+    """Roda o Tesseract numa imagem e devolve (texto, confiança média, palavras com nota e posição).
     Parágrafos separados por linha em branco, linhas por quebra simples."""
     imagem, lang = args
     tsv = subprocess.run(
         ["tesseract", str(imagem), "stdout", "-l", lang, "--psm", "3", "tsv"],
         capture_output=True, text=True, env={**os.environ, "OMP_THREAD_LIMIT": "1"}).stdout
-    paragrafos, confs = {}, []
+    paragrafos, confs, palavras, larg, alt = {}, [], [], 1, 1
     for linha in tsv.splitlines()[1:]:
         c = linha.split("\t")
+        if c[0] == "1":
+            larg, alt = int(c[8]) or 1, int(c[9]) or 1
         if len(c) < 12 or c[0] != "5" or not c[11].strip():
             continue
         paragrafos.setdefault((int(c[2]), int(c[3])), {}).setdefault(int(c[4]), []).append(c[11])
         try:
             confs.append(float(c[10]))
         except ValueError:
-            pass
+            continue
+        x, y, w, h = map(int, c[6:10])
+        palavras.append((c[11], confs[-1], *(round(1000 * v) for v in (x / larg, y / alt, w / larg, h / alt))))
     blocos = ["\n".join(" ".join(ls[n]) for n in sorted(ls)) for _, ls in sorted(paragrafos.items())]
-    return "\n\n".join(blocos), (sum(confs) / len(confs) if confs else 0.0)
+    return "\n\n".join(blocos), (sum(confs) / len(confs) if confs else 0.0), palavras
+
+
+def reconhecer(pasta, meta, tmp):
+    """OCR do livro inteiro: lista de (texto, confiança, palavras), uma por página. None se não há PDF."""
+    pdf = obter_pdf(pasta, meta, tmp)
+    if not pdf:
+        return None
+    print(f"- {pasta.name}: convertendo páginas em imagem…")
+    imagens = renderizar(pdf, Path(tmp) / "img", meta, dpi=meta.get("dpi", 300))
+    lang = idioma_tesseract(meta)
+    print(f"  OCR ({lang}) de {len(imagens)} páginas em {os.cpu_count()} núcleos…")
+    with cf.ProcessPoolExecutor() as ex:
+        return list(ex.map(ocr_pagina, [(im, lang) for im in imagens], chunksize=2))
 
 
 def processar(pasta, meta, refazer=False):
@@ -62,27 +81,23 @@ def processar(pasta, meta, refazer=False):
     if tem_paginas(pasta) and not refazer:
         return False
     with tempfile.TemporaryDirectory() as tmp:
-        pdf = obter_pdf(pasta, meta, tmp)
-        if not pdf:
-            if not (pasta / "texto.md").exists():
-                print(f"- {pasta.name}: sem fonte.pdf nem fonte_url, pulando")
-            return False  # livro importado de EPUB, sem escaneamento
-        print(f"- {pasta.name}: convertendo páginas em imagem…")
-        imagens = renderizar(pdf, Path(tmp) / "img", meta, dpi=meta.get("dpi", 300))
-        lang = idioma_tesseract(meta)
-        print(f"  OCR ({lang}) de {len(imagens)} páginas em {os.cpu_count()} núcleos…")
-        with cf.ProcessPoolExecutor() as ex:
-            resultados = list(ex.map(ocr_pagina, [(im, lang) for im in imagens], chunksize=2))
+        resultados = reconhecer(pasta, meta, tmp)
+    if resultados is None:
+        if not (pasta / "texto.md").exists():
+            print(f"- {pasta.name}: sem fonte.pdf nem fonte_url, pulando")
+        return False  # livro importado de EPUB, sem escaneamento
 
     destino = pasta / "paginas"
     if destino.exists():
         shutil.rmtree(destino)
     destino.mkdir()
     confs = []
-    for n, (texto, conf) in enumerate(resultados, start=1):
+    for n, (texto, conf, _) in enumerate(resultados, start=1):
         (destino / f"{n:04d}.txt").write_text(texto.strip() + "\n", encoding="utf-8")
         if texto.strip():
             confs.append((conf, n))
+    confianca.gravar(pasta, {n: (c, ws) for n, (_, c, ws) in enumerate(resultados, start=1)},
+                     {n: t for n, (t, _, _) in enumerate(resultados, start=1)})
     for velho in ("ocr_bruto.txt", "texto.md"):
         (pasta / velho).unlink(missing_ok=True)
 
