@@ -1,0 +1,9 @@
+titulo: Año Cristiano — 12. Diciembre
+autor: P. Juan Croisset, S.J.
+autor_falecimento: 1738
+tradutor: P. José Francisco de Isla, S.J.   # † 1781
+edicao_origem: París, Librería de Rosa y Bouret, 1864, tomo XII
+idioma: spa+lat
+status: automatico
+ocr: false    # texto montado por scripts/importar_ano_cristiano.py; corrigir no repositório ano-cristiano
+descricao: Ejercicios devotos para todos los dias de diciembre — la vida del santo ó el misterio de cada dia, el martirologio, la epístola con reflexiones, la meditacion sobre el evangelio, jaculatorias y propósitos.

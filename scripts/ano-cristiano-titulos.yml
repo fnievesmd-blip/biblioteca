@@ -1,0 +1,379 @@
+# Título de cada día del Año Cristiano (P. Croisset, trad. Isla, París 1864), con la ortografía
+# del libro. Corregido a mano: el OCR estropea muchos títulos. Lo usa importar_ano_cristiano.py.
+1:
+  1: La Circuncision de nuestro Señor Jesucristo
+  2: San Macario de Alejandría
+  3: Santa Genoveva, vírgen
+  4: San Simeon Estilita
+  5: La vigilia de la Epifanía
+  6: La Epifanía, por otro nombre, los Reyes
+  7: Del bautismo de nuestro Señor Jesucristo
+  8: Del primer milagro que hizo Cristo en las bodas de Caná
+  9: La dominica infraoctava de la Epifanía
+  10: San Guillelmo, arzobispo de Bourges
+  11: San Higinio, papa y mártir
+  12: San Benito Biscop, confesor
+  13: San Hilario, obispo y confesor
+  14: Del sacrosanto nombre de Jesus
+  15: San Pablo, primer ermitaño
+  16: San Marcelo, papa y mártir
+  17: San Antonio, abad
+  18: La cátedra de san Pedro en Roma
+  19: San Canuto, rey de Dinamarca, y mártir
+  20: San Sebastian y san Fabian, mártires
+  21: Santa Inés, vírgen y mártir
+  22: San Vicente y san Anastasio, mártires
+  23: San Raimundo de Peñafort
+  24: San Timoteo, obispo de Éfeso y mártir
+  25: La conversion de san Pablo
+  26: San Policarpo, obispo de Esmirna y mártir
+  27: San Juan Crisóstomo, obispo y confesor
+  28: La conmemoracion de los fieles difuntos
+  29: San Francisco de Sales, obispo y confesor
+  30: Santa Martina, vírgen y mártir
+  31: San Pedro Nolasco, confesor
+2:
+  1: San Ignacio, obispo de Antioquía y mártir
+  2: La Purificacion de nuestra Señora, vulgarmente llamada la Candelaria
+  3: San Blas, obispo de Sebaste y mártir
+  4: San Andrés Corsino, obispo de Fiésoli y confesor
+  5: Santa Agueda, vírgen y mártir
+  6: Santa Dorotéa, vírgen y mártir
+  7: San Romualdo, abad, fundador del órden de los Camaldulenses
+  8: San Juan de Mata, fundador del órden de la Santísima Trinidad
+  9: Santa Polonia, vírgen y mártir
+  10: Santa Escolástica, vírgen
+  11: La conmemoracion de los fieles difuntos
+  12: Santa Eulalia de Barcelona, vírgen y mártir
+  13: Los santos mártires del Japon Pablo Miki, Juan de Goto y Diego Kisai
+  14: San Valentin, presbítero y mártir
+  15: San Faustino y san Jovita, hermanos, mártires
+  16: Santa Juliana, vírgen y mártir
+  17: San Silvino, obispo
+  18: San Simeon, obispo de Jerusalen y mártir
+  19: San Gabino, presbítero y mártir
+  20: San Euquerio, obispo
+  21: San Dositéo, confesor
+  22: La cátedra de san Pedro en Antioquía
+  23: Santa Margarita de Cortona, de la órden tercera de san Francisco
+  24: San Matías, apóstol
+  25: San Tarasio, patriarca de Constantinopla
+  26: San Porfirio, obispo de Gaza en Palestina
+  27: El beato Juan, abad de Gorza en Lorena
+  28: San Romano, fundador de los monasterios del Monte-Jura
+3:
+  1: Santa Eudocia, penitente y mártir
+  2: San Simplicio, papa
+  3: Santa Cunegundis, emperatriz, viuda y vírgen
+  4: San Casimiro, hijo del rey de Polonia, confesor
+  5: De los ejercicios de piedad en honor de san Francisco Javier
+  6: La beata Coleta, vírgen
+  7: Santo Tomás de Aquino, confesor
+  8: San Juan de Dios
+  9: Santa Francisca, viuda
+  10: Los cuarenta mártires de Sebaste
+  11: Santa Perpetua y santa Felicitas, mártires
+  12: San Gregorio, papa y confesor
+  13: Santa Eufrasia, vírgen
+  14: San Lubin, obispo y confesor
+  15: La conmemoracion de los fieles difuntos
+  16: San Abrahan, solitario
+  17: San Patricio, confesor, obispo y apóstol de Irlanda
+  18: San Eduardo, rey de Inglaterra
+  19: San José, esposo de la santísima Vírgen
+  20: San Joaquin, padre de la santísima Vírgen
+  21: San Benito, abad y patriarca de las religiones monacales de Occidente
+  22: El beato Nicolás de Flue, ó de la Roca, suizo
+  23: San Liberato, médico, y sus compañeros, mártires
+  24: Santa Catalina de Suecia, vírgen
+  25: La Anunciacion de la santísima Vírgen
+  26: San Ludgerio, primer obispo de Munster
+  27: San Juan, ermitaño
+  28: San Sixto, papa
+  29: San Eustasio, abad de Luxeuil
+  30: San Juan Clímaco, abad
+  31: El beato Amadeo, duque de Saboya
+4:
+  1: El patrocinio de san José
+  2: San Francisco de Paula, confesor
+  3: Santa María Egipciaca, penitente
+  4: San Platon, abad
+  5: San Vicente Ferrer, confesor
+  6: San Guillermo, canónigo regular de Santa Genoveva
+  7: El beato Herman, llamado José, del órden premonstratense
+  8: San Dionisio, obispo
+  9: Santa Vautrudis, vulgarmente llamada santa Vaudru, viuda
+  10: San Macario, arzobispo de Antioquía
+  11: San Leon, papa, llamado el Magno
+  12: San Sábas, mártir
+  13: San Hermenegildo, mártir
+  14: San Tiburcio, Valeriano y Máximo, mártires
+  15: San Benito el mozo, llamado comunmente san Benitico, confesor
+  16: El beato Joaquin, confesor, del órden de los Servitas
+  17: San Aniceto, papa y mártir
+  18: San Apolono, senador de Roma, y mártir
+  19: San Leon, nono de este nombre, papa
+  20: Santa Inés de Monte-Policiano, del órden de santo Domingo
+  21: San Anselmo, arzobispo de Cantuaria ó Cantorbery
+  22: San Sotero y san Cayo, papas y mártires
+  23: San Jorge, mártir
+  24: Santa Beuva y santa Doda, vírgenes
+  25: San Marcos, evangelista
+  26: San Cleto y san Marcelino, papas y mártires
+  27: Santa Cita, vírgen
+  28: San Vidal, mártir
+  29: San Pedro, mártir
+  30: Santa Catalina de Sena, vírgen
+5:
+  1: Los santos apóstoles san Felipe y Santiago
+  2: San Atanasio, patriarca de Alejandría
+  3: La Invencion de la santa Cruz
+  4: Santa Mónica, madre de san Agustin
+  5: San Pio V, papa y confesor
+  6: La fiesta de san Juan ante Portam Latinam
+  7: San Estanislao, obispo y mártir
+  8: La aparicion de san Miguel arcángel
+  9: San Gregorio Nazianceno, obispo
+  10: San Antonino, obispo
+  11: San Mayol, abad de Cluni
+  12: Los santos Nereo y Aquileo, santa Domitila y san Pancracio, mártires
+  13: San Juan Silenciario, obispo y confesor
+  14: San Bonifacio, mártir
+  15: San Isidro, labrador
+  16: San Ubaldo, obispo
+  17: San Pacomio, abad y confesor
+  18: San Félix de Cantalicio, capuchino
+  19: San Pedro Celestino, papa y confesor
+  20: San Bernardino de Sena, del órden de san Francisco
+  21: San Hospicio, ó san Sospis, recluso de Provenza, confesor
+  22: Santa Julia, vírgen y mártir
+  23: San Juan Damasceno, confesor
+  24: San Juan Francisco Regis, de la Compañía de Jesus
+  25: Santa María Magdalena de Pazzis, carmelita de la regular observancia
+  26: San Felipe Neri, confesor
+  27: San Juan, papa y mártir
+  28: San German, obispo y confesor
+  29: San Maximino, obispo de Tréveris
+  30: San Fernando, rey de Castilla y de Leon
+  31: Santa Petronila, vírgen
+6:
+  1: San Panfilo, presbítero, y sus compañeros, mártires
+  2: Los santos Marcelino, Pedro y Erasmo, llamado vulgarmente san Elmo, mártires
+  3: San Potino, santa Blandina y los otros cuarenta y seis mártires de Leon
+  4: La conmemoracion de los fieles difuntos
+  5: San Bonifacio, obispo y mártir
+  6: San Norberto, arzobispo y confesor
+  7: San Pablo, obispo y mártir
+  8: San Medardo, obispo
+  9: San Primo y Feliciano, hermanos, mártires
+  10: Santa Margarita, reina de Escocia
+  11: San Bernabé, apóstol
+  12: San Basilides, Cirino, Nabor y Nazario, mártires
+  13: San Antonio de Padua, confesor
+  14: San Basilio, obispo y doctor de la Iglesia
+  15: San Vito, Modesto y santa Crescencia, mártires
+  16: San Quirico y santa Julita, mártires
+  17: San Avy, abad de Micy, confesor
+  18: San Marco y Marceliano, hermanos, mártires
+  19: San Gervasio y Protasio, mártires
+  20: San Silverio, papa y mártir
+  21: San Luis Gonzaga, de la Compañía de Jesus
+  22: San Paulino, obispo
+  23: San Simeon Stylita, el Menor
+  24: La Natividad de san Juan Bautista
+  25: Santa Febronia, vírgen y mártir
+  26: San Juan y san Pablo, hermanos, mártires
+  27: San Ladislao, rey de Hungría
+  28: San Leon, papa y confesor
+  29: San Pedro, príncipe de los apóstoles
+  30: San Pablo, apóstol
+7:
+  1: San Simeon el Simple
+  2: La Visitacion de nuestra Señora
+  3: San Heliodoro, obispo
+  4: San Ulrico, obispo de Ausburgo
+  5: El beato Pedro de Luxemburgo, confesor
+  6: San Goar, presbítero y solitario
+  7: San Guillebaldo, obispo
+  8: Santa Isabel, viuda, reina de Portugal
+  9: San Cirilo, obispo y mártir
+  10: Santa Felícitas y sus siete hijos, mártires
+  11: San Pio, papa y mártir
+  12: San Juan Gualberto, fundador del órden de Valle-Umbrosa
+  13: San Anacleto, papa y mártir
+  14: San Buenaventura, cardenal, obispo y confesor
+  15: San Enrique, emperador
+  16: La fiesta de nuestra Señora del Cármen, ó del santo Escapulario
+  17: San Alejo, confesor
+  18: Santa Sinforosa y sus siete hijos, mártires
+  19: San Arsenio, solitario
+  20: Santa Margarita, vírgen y mártir
+  21: San Víctor, mártir
+  22: Santa María Magdalena
+  23: San Apolinar, ó Apolinario, obispo y mártir
+  24: Santa Cristina, vírgen y mártir
+  25: Santiago, apóstol, llamado el Mayor
+  26: Santa Ana, madre de la santísima Vírgen
+  27: San Pantaleon, mártir
+  28: Los santos Nazario, Celso y Víctor, mártires
+  29: Santa Marta, vírgen
+  30: San Abdon y Senen, mártires
+  31: San Ignacio, confesor, fundador de la Compañía de Jesus
+8:
+  1: San Pedro ad Vincula
+  2: San Estéban, papa y mártir
+  3: La invencion del cuerpo de san Estéban, protomártir
+  4: Santo Domingo, confesor, fundador de la órden de Predicadores
+  5: Fiesta de nuestra Señora de las Nieves
+  6: La Transfiguracion de nuestro Señor Jesucristo
+  7: San Cayetano, fundador de los clérigos reglares teatinos
+  8: San Ciriaco, Largo y Smaragdo, mártires
+  9: San Roman, soldado y mártir
+  10: San Lorenzo, mártir
+  11: San Tiburcio y santa Susana, mártires
+  12: Santa Clara, vírgen
+  13: Santa Radegundis, reina de Francia
+  14: La vigilia de la Asuncion de la santísima Vírgen
+  15: La Asuncion de la santísima Vírgen
+  16: San Jacinto, del órden de Predicadores
+  17: San Roque, confesor
+  18: Santa Clara de Monte Falco, vírgen
+  19: San Luis, obispo y confesor
+  20: San Bernardo, confesor
+  21: San German, patriarca de Constantinopla
+  22: San Felipe Benicio, confesor
+  23: La conmemoracion de los fieles difuntos
+  24: San Bartolomé, apóstol
+  25: San Luis, rey de Francia
+  26: San Zeferino, papa y mártir
+  27: San Cesareo, obispo de Arlés
+  28: San Agustin, obispo y doctor de la Iglesia
+  29: La degollacion de san Juan Bautista
+  30: San Fiacro, confesor
+  31: San Ramon Nonato, confesor
+9:
+  1: San Gil, abad
+  2: San Estéban I, rey de Hungría
+  3: Santa Serapia, vírgen, y santa Sabina, viuda, mártires
+  4: La conmemoracion de los fieles difuntos
+  5: San Julian, obispo de Cuenca
+  6: San Bertin, abad de Sithieu
+  7: Santa Regina, vírgen y mártir
+  8: La Natividad de nuestra Señora
+  9: La fiesta del santo nombre de María
+  10: San Nicolás de Tolentino, confesor
+  11: San Paciente, arzobispo de Leon
+  12: San Guido ó Guidon, confesor
+  13: San Maurilio, obispo de Angers
+  14: La Exaltacion de la santa Cruz
+  15: San Aichardo, abad de Jumieges
+  16: San Cornelio, papa, y san Cipriano, obispo, mártires
+  17: La milagrosa impresion de las llagas de san Francisco
+  18: Santo Tomás de Villanueva, arzobispo de Valencia
+  19: San Jenaro ó Januario, obispo y mártir, y sus compañeros
+  20: San Eustaquio y sus compañeros, mártires
+  21: San Mateo, apóstol y evangelista
+  22: San Mauricio y sus compañeros, mártires
+  23: San Lino, papa y mártir
+  24: La fiesta de nuestra Señora de la Merced
+  25: San Fermin, obispo y mártir
+  26: San Cipriano y santa Justina, vírgen, mártires
+  27: San Cosme y san Damian, mártires
+  28: San Wenceslao, duque de Bohemia, mártir
+  29: La fiesta de san Miguel arcángel
+  30: San Jerónimo, doctor de la Iglesia
+10:
+  1: San Remigio, arzobispo de Reims
+  2: La fiesta de los santos Ángeles de la Guarda
+  3: San Gerardo, abad de Broña
+  4: San Francisco de Asis, confesor
+  5: San Plácido y sus compañeros, mártires
+  6: San Bruno, confesor
+  7: La fiesta de nuestra Señora de la Victoria, por otro nombre la fiesta del Rosario
+  8: Santa Brígida, viuda
+  9: San Dionisio y sus compañeros, mártires
+  10: San Francisco de Borja, de la Compañía de Jesus
+  11: San Taraco, Probo y Andrónico, mártires
+  12: San Wilfrido, obispo de York, confesor
+  13: San Eduardo, rey de Inglaterra, confesor
+  14: San Calixto, papa y mártir
+  15: Santa Teresa de Jesus, vírgen
+  16: San Galo, abad
+  17: Santa Hedwigis, viuda
+  18: San Lucas, evangelista
+  19: San Pedro de Alcántara, confesor
+  20: La conmemoracion de los fieles difuntos
+  21: Santa Úrsula y sus compañeras, vírgenes y mártires
+  22: San Hilarion, abad
+  23: San Juan Capistrano, confesor
+  24: San Pedro Pascual, obispo y mártir
+  25: San Crisanto y santa Daría, mártires
+  26: San Evaristo, papa y mártir
+  27: Santa Anastasia, vírgen, y san Cirilo, mártires
+  28: San Simon y Judas, apóstoles
+  29: San Narciso, obispo
+  30: Santa Pelagia, penitente
+  31: San Quintin, mártir
+11:
+  1: La fiesta de Todos los Santos
+  2: La conmemoracion de los fieles difuntos
+  3: San Malaquías, obispo y confesor
+  4: San Carlos Borromeo, cardenal y arzobispo de Milan
+  5: San Galacion y santa Epistema, mártires
+  6: San Leonardo, solitario y confesor
+  7: San Florencio, obispo y confesor
+  8: San Godefrido, obispo de Amiens
+  9: La dedicacion de la iglesia del Salvador, llamada comunmente San Juan de Letran
+  10: Santa Teotiste, vírgen y solitaria
+  11: San Martin, obispo de Tours y confesor
+  12: San Martin, papa y mártir
+  13: San Estanislao de Kostka, novicio de la Compañía de Jesus
+  14: San Diego, confesor, religioso de la órden de san Francisco
+  15: San Maló, obispo y confesor
+  16: San Edmundo, arzobispo de Cantorbery
+  17: San Gregorio Taumaturgo, obispo de Neocesaréa
+  18: La dedicacion de la basílica de los santos apóstoles san Pedro y san Pablo
+  19: Santa Isabel, reina de Hungría, viuda
+  20: San Félix de Valois
+  21: La Presentacion de la santísima Vírgen
+  22: Santa Cecilia, vírgen y mártir
+  23: San Clemente, papa y mártir
+  24: San Crisógono, mártir
+  25: Santa Catalina, vírgen y mártir
+  26: San Pedro, patriarca de Alejandría y mártir
+  27: San Máximo, obispo de Riez en la Provenza
+  28: San Estéban el Mozo, solitario y mártir
+  29: San Saturnino, obispo y mártir
+  30: San Andrés, apóstol
+12:
+  1: San Eloy, obispo de Noyon
+  2: Santa Bibiana, vírgen y mártir
+  3: San Francisco Javier, de la Compañía de Jesus, apóstol de las Indias
+  4: Santa Bárbara, vírgen y mártir
+  5: San Sábas, abad
+  6: San Nicolás, obispo
+  7: San Ambrosio, obispo y doctor de la Iglesia
+  8: La Inmaculada Concepcion de la santísima Vírgen
+  9: Santa Leocadia, vírgen y mártir
+  10: Santa Eulalia de Mérida, vírgen y mártir
+  11: San Dámaso, papa
+  12: San Espiridion, obispo
+  13: Santa Lucía, vírgen y mártir
+  14: San Juan de la Cruz
+  15: La octava de la Inmaculada Concepcion de la santísima Vírgen
+  16: San Adon, arzobispo de Viena
+  17: San Lázaro, obispo y mártir
+  18: La Expectacion del parto de la santísima Vírgen, ó la fiesta de la O
+  19: San Timoteo y santa Maura su mujer, mártires
+  20: La conmemoracion de los difuntos
+  21: Santo Tomás, apóstol
+  22: San Flaviano, mártir
+  23: Santa Victoria, vírgen y mártir
+  24: La vigilia de Navidad
+  25: La Natividad de nuestro Señor Jesucristo
+  26: San Estéban, protomártir
+  27: San Juan, apóstol y evangelista
+  28: Los santos Inocentes
+  29: Santo Tomás Cantuariense, arzobispo y mártir
+  30: San Sabino, obispo, y compañeros, mártires
+  31: San Silvestre, papa

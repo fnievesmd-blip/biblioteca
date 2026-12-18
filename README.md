@@ -41,6 +41,13 @@ A correção chega como *pull request*, e você aprova com **Merge** (veja `work
   ou `revisado`.
 - Livros importados de um EPUB já pronto (sem escaneamento) usam um `texto.md` único, que se edita direto.
 
+## Año Cristiano
+
+Os 12 volumes (`livros/ano-cristiano-*`) são montados por `scripts/importar_ano_cristiano.py` com os textos do
+repositório [ano-cristiano](https://github.com/sursum-catolico/ano-cristiano), a cada publicação do site: o texto
+corrigido (`fiel/`) quando existe, senão o OCR. Corrija sempre lá; o `texto.md` daqui é refeito.
+Os títulos dos dias ficam em `scripts/ano-cristiano-titulos.yml`.
+
 ## Refazer o OCR de um livro
 
 Vá em **Actions → Biblioteca → Run workflow** e escreva o nome da pasta do livro. Isso **apaga as páginas revisadas** e refaz tudo do zero,
