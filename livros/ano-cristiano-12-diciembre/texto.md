@@ -94,6 +94,8 @@ Fratres: Omnis pontifex ex hominibus assumplus, pro hominibus conslituilur in ii
 
 Hermanos: Todo pontífice elegido entre los hombres es constituido en beneficio de los mismos hombres, en órden á aquellas cosas que miran á Dios, para que ofrezca dones y sacrificios por los pecados; el cual puede tener compasion de los ignorantes y errados, como que él mismo estárodeado de debilidad; y por esto á fin de expiar' los pecados, debe ofrecer sacrificios por sí mismo, así como ofrece por el pueblo, Ni tal honor se le toma cualquiera por sí, sino el que es llamado por Dios, como Aaron.
 
+### Nota
+
 «San Pablo ensalza aqui las calidades del sacerdocio de Jesucristo, y hace ver en qué cosas es conforme al de Aaron, y.en qué cosas se diferencia;
 
 » mostrando que las diferencias que hay entre estos» dos sacerdocios todas prueban la preeminencia del» de Jesucristo,»
@@ -128,6 +130,8 @@ Considera como la ceguedad va á los «wances á esta suerte de apostasias, y co
 
 Señor, haced que yo pierda antes la vida que la devocion. Vos me habeis hecho el favor de llamarme á vuestro servicio; concededme la gracia de que persevere en él. ¿Qué seria de mi si despues de todas estas reflexiones, si despues de haber meditado estas verdades viniese á ser yo mismo triste ejemplo de un tan horrible castigo?
 
+### Jaculatorias
+
 Perfice gressus meos in semitis tuis ul non moveantur vestigia mea. Salm. 16.
 
 Afirmad mis piés en el camino que lleva á vos, para que no me desvie jamás de él.
@@ -137,6 +141,8 @@ Confirma hoc, Deus, quod operatus es in nobis Salm. 67. \|
 Ya que me habeis hecho el favor de llamarme 4.
 
 vuestro servicio, haced que persevere en él hasta - la muerte.
+
+### Propósitos
 
 1\. ¿Qué prueba puede haber mayor de un espiritu apocado y de un corazon mal nacido, que una mudanza tan irreligiosa y tan irracional? la depravacion de las costumbres ¿fué jamás señal de un talento superior? Una lijereza igual, una inconstancia tan odiosa en materia de costumbres, es una de las mayores pruebas de la falta as talento. Abandonar a Dios despues de haber gustado de él, es impiedad; mas zumbarse y bufonearse de haber sido aplicado á sus obligaciones, de haber sido devoto, es insensatez, ¿Por ventura la virtud es menos estimahle, menos respetable, es menos virtud desde que este cobarde cristiano ha dejado de ser devoto? ¿el Señor merece ser menos servido? sus fieles servidores ¿son menos cuerdos:despues que ese jóven libertino se salió de su servicio? Las verdades terribles que le aterraron tantas veces, ¿han perdido su fuerza? Las máximas de Jesucristo, sobre las cuales arregló tanto tiempo su conducta, ¿son menos santas despues que él se pervirtió? él mismo ¿se ha hecho mas cuerdo, mas prudente desde que se hizo observador menos religioso de la ley? El ser él mismo tan circunspecto como era en sus palabras, tan modesto en la lglesia, de tanta edificacion en su conducta, y tan cristiano en todas partes, ¿era flaqueza de espiritu, era necedad? Mé aquí las reflexiones que debes hacer tú mismo cuando sabes que un hombre se ha relajado en el servicio de Dios, y que una mujer ya no es devota. Debes hacer estas reflexiones en presencia de tus hijos para prevenirlos contra los malos ejemplos; y nada temas tanto como relajarte en la devocion.
 
@@ -196,6 +202,8 @@ Domine Deus meus, exaltasti super lerram habitationem meam, et pro morte defluen
 
 Señor Dios mio, ensálzaste mi habitacion sobre la tierra; y yote rogué por la muerte que todo lo destruye. Invoqué al Señor, Padre de mi Señor. «para queno me deje sin socorro en el día de mi tribulacion, y en el tiempo que dominan los soberbios. Alabaré continuamente tu nombre, y le eelebraré con hacimiento de gra“cias porque mi oracion fué oida y y me libraste de la perdicion, y me salvaste del Liempo inicuo, Por todo esto.te daré gracias, tibi, Domine Deus noster, — + dirétus alabanzas, y bendeciré el nombre del Señor.
 
+### Nota
+
 «El capítulo 51 del Eclesiástico, de donde se ha tomado esta epistola, es una oracion de Jesus, hije: de Sirach, autor de este libro, en la cual da gracias á Dios por haberle librado de muchos y grandes peligros: lo que la Iglesia aplica á las santas vírgenes y mártires,»
 
 ### Reflexiones
@@ -222,9 +230,13 @@ Considera que somos criados para conocer 4 Dios, para amarle y servirle en esta 
 
 Considera que la felicidad que se nos ha prometido es incomprensible, Pero ¿por ventura es menos dificil. de comprender la indiferencia con que la mayor parte de los cristianos miran esta eterna felicidad? Habiendo sido criados para gozar eternamente de la fuente de todos los bienes, nacidos para el cielo, llamados a la eterna bienaventuranza, ciudadanos de la patria celestial, ¡cual debiera ser el objeto de su santa ambicion! ¡qué deseos, qué ansias no debieran mostrar por esta ciudad de los santos, por esta patria celestial! Desterrados sobre la tierra, ¿cómo pueden estimar sus falsos bienes, y gustar de sus engañosas dulzuras? ¿cómo pueden amar una region tan llena de amargura? ¿no debieran desmayar continuamente y consumirse en esta patria de llanto, y suspirar sin cesar por su libertad? ¿qué envidia no debieran tener a los que ven terminar su destierro? ¿deberian mirar las adversidades de la vida como desgracias? ¿no debieran mirar las enfermedades como un término de su prision; la pobreza como una disminucion de sus lazos, y la muerte como su perfecta libertad? Asi pensaron, asi obraron, asi discurrieron todos los santos; ¿se discurre, se obra, se piensa asi el dia de hoy? ¡Buen Dios, qué desconcierto, qué desórden el del corazon humano! Se multiplican todos los dias los cordeles que nos atan con la tierra: el mundo, per mas lugralo que sea, por mas injusto, por mas tirano, ve crecer todos los dias el número de sus esclavos; no se aprecia, no se ama, no se busca sino lo que nos aleja del cielo; no se gusta sino de los bienes criados, aunque están llenos de amarguras. La muerte espanta, el solo pensamiento de la muerte da miedo. ¡Oh religion! ¡oh razon! ¿qué uso se haca hoy de vuestras luces? Los cristianos ¿no son tan ingratos, tan insensatos, tan criminales como aquellos israelitas, que no hacian caso de aquella dichosa tierra que se les habia destinado, y que era tan digná desus deseos? Ef pro nihilo habuerunt terram desiderabilem. Si se tiene ambicion, si se desea con ansia hacer fortuna, ¿qué objeto, buen Dios, mas digno de una alma grande, y mas capaz de saciar el corazon que el cielo? ¿qué otra fortuna mas véntajosa que esta? Ninguna, Señor; y desde este momento os protesto que no quiero ya suspirar sino porel cielo: haced, por vuestra gracia, que no me haga indigno de él.
 
+### Jaculatorias
+
 Unam petit a Domino, hanc requiram; ut inhabitem in domo Domini omnibus diebus vit mer. Salm. 26. Sola una cosa pido al Señor, y se la pediré mientras viva; y es, que me saque de mi destierro, para habitar con él eternamente en su casa.
 
 Heu mihi! quia incolatus meus prolongatus est. Salm. ¡Ay de mi! que mi destierro va muy largo: ¿cuándo gozaré, Señor, de vuestra divina presencia?
+
+### Propósitos
 
 1\. El cielo es nuestra verdadera patria: luego no estamos sobre la tierra sino como extranjeros, como caminantes, como peregrinos. Á un caminante se le da poco por lo que se hace en el camino: placeres, reales sitios, campañas agradables, edificios soperbios, objetos deliciosos, praderías risueñas, arboledas floridas, paseos, jardines, verjeles, nada le deliene, solo toma lo necesario; la memoria y el deseo de su patria le ocupa enteramente: mira lo que se le presenta al paso; pero si es cuerdo, continúa su viaje sin poner su corazon en nada: á un caminante siempre le parece mas de su gusto lo que hay en su pais, que todo lo que ve en los paises por donde pasa; la esperanza de llegar presto á su casa le hace: soportar todas las incomodidades de los climas en que está, todo lo adverso y todo lo desagradable que hay en ellos. Hé aqui la imágen de un cristiano; esto mismo debes hacer tú en tu carrera. Al punto que te sucediere algun accidente adverso, de los que esta Vida es un manantial abundante, piensa que la patria \* celestial está exenta de ellos; todo lo que el mundo puede presentarte de agradable y lisoniero, no te debe engañar ni deslumbrar. Cuando te halles en medio de esas fiestas, en esos empleos visibles, entre esas alegrias mundanas, cuando todo suceda á medida de tu deseo, piensa que todo esto pasa, y que tú vas pasando tambien: ningun pensamiento mas útil que este, el cual hará que mires todo esto como extraño y con indiferencia.
 
@@ -320,6 +332,8 @@ Hermanos: Con el corazon se cree para la justicia, y con la boca se hace la conf
 
 porque Isaias dice: Señor, ¿quién creyó á lo que oyó de nosotros? Luego ta fe (proviene) del oido, el vido por la palabra de Cristo; pero yo digo: ¿Por ventura no han cido? Ala verdad por toda la tierra se esparció el sonido de ellos, y sus palabras hasta las extremidades de la tierra,
 
+### Nota
+
 ¡«Toda esta carta de san Pablo á los Romanos está dividida naturalmente en dos partes: los once primeros capitulos tratan del dogma: los cinco últimos contienen diferentes preceptos de moral, y varias reglas de conducta,»
 
 ### Reflexiones
@@ -346,6 +360,8 @@ Considera que el verdadero zelo es una pasion viva y ardiente de la salvacion de
 
 Considera que el zelo hace en parte el carácter de todos los que aman á Dios. No hay uno que no deba tener zelo de la salvacion de sus hermanos; como tampoco hay uno que no pueda trabajar eficaz: mente en la salvacion de su prójimo. ¿Qué bien no puede y no debe hacer un grande, respecto de sus súbditos; un superior, respecto de sus inferiores ¿un padre de familias, respecto de sus hijos y sirvientes; un amo, respecto de aquellos sobre quienes tiene alguna autoridad; y hasta un particular, respecto de todos, por la regularidad de sus costumbres, por sus buenas conversaciones, por sus buenos ejemplos? Cada uno puede ser obrero apostólico sin salir de su “estado: ¡qué dureza, qué barbarie la de aquellos que ven con indiferencia perderse tantas almas! Pero cuidemos que la pasion no tome la máscara y el nombre del verdadero zelo. El zelo de Jesucristo debe ser el modelo del nuestro. ¡Qué sabiduría, qué dulzura, qué paciencia en el zelo de Jesucristo! Ese zclo ardiente, y demasiado duro, que deseca y devora todo lo que encuentra, y que derrama por todas pares la acedia y la amargura, prueba cuan facil es engañarse en punto de caridad. Un zelo flojo y demasiado indulgente es un zelo falso. Se debe hacer la guerra al pecado sin usar de misericordia con él; pero el verdadero zelo se compadece siempre del pecador. La severidad no siempre incomoda á los que predican: indulgentes muchas veces consigo mismos, hasta perdonarse los defectos mas groseros, piden á los otros una regularidad escrupulosa y extremada. Este zelo amargo prorumpe de ordinario en quejas y murmuraciones, ¡Buen Dios! ¿se encontró jamás la caridad en un corazon adusto y amargo? Si hay abusos que corregir, ó errores que destruir, dejemos al padre de familias el cuidado de su viña,. la que el soberano dueño no nos ha encargado. Él sabrá separar á su tiempo la cizaña del buen grano, y hacer que sus administradores le den cuentas del depósito que les ha confiado. ¡Qué ilusion tan ridítula la de gritar eternamente contra la licencia y la relajacion del otro, y no trabajar j jamás en su propia reforma! Si tenemos zelo, ¿porqué no le hemos de emplear jamás sino con los extraños? ¿No tenemos bastante que hacer en desmontar y purgar nuestro propio campo, sin inquietarnos tanto por las espinas que nacen en el campo de los otros? Que el zelo que tenemos de nuestra salvacion sea un poco duro, es tolerable; mas que el zelo que tenemos por la salvacion de los otros sea amargo, poco compasivo, demasiado aspero, está reprobado por el espiritu de Jesucristo. Dadme, Señor, este zelo puro, caritativo «verdadero, así por lo que mira á mi salvacion, ¿omo á la de los otros, para que ganando ¿á mis hermanos para vos, asegure con vuestra gracia mi eterna bienaventuranza.
 
+### Jaculatorias
+
 Ure igne Sancti Spiritus renes nostros, et cor nostrum, Domine: ut tibi casto corpore serviamus, et mundo corde placeamus. Eccles.
 
 Abrasadme, Señor, con el fuego del Espiritu Santo, para que os sirva con un cuerpo casto, y os agrade por la pureza de mi corazon.
@@ -353,6 +369,8 @@ Abrasadme, Señor, con el fuego del Espiritu Santo, para que os sirva con un cue
 Prevaricantes reputavi omnes peccatores terre: ideo dilexi testimonia tua. Salm. 148.
 
 le mirado siempre á los pecadores como á unos injustos prevaricadores; y por este motivo observaré vuestra ley, y se inflamara mi zelo contra los que la quebrantan.
+
+### Propósitos
 
 4\. El verdadero. zelo no es turbulento ni impetuoso; antes bien es moderado y discreto:6abe buscar ocasion para insinuarse con suavidad; es tierno y compasivo. No son los grandes discursos los medios de que se vale para producir los grandes efectos; ordinariamente hace los mayores progresos por medio de conversaciones familiares, y de servicios hechos a tiempo; tal vez usando prudentemente de la autoridad que tiene sobre los otros, y de la confianza que los otros tienen en él; pero sobre todo, el buen ejemplo es el medio mas eficaz para la conversion de las almas. Ten este género de zelo, y no necesitas ser sabio, ni discreto, ni muy elocuente para ganar á los otros; basta para esto:que seas verdaderamente cristiano y ejemplar. Advierte que los que tienen zelo se dan á conocer fácilmente; mira si te sientes inflamado de este fuego, que solo busca cómo alumbrar, calentar é inflamar á todo el mundo con el mismo ardor. ¿Sientes vivamente la desgracia de los que se pierden? ¿has llorado alguna vez la ceguedad de los malos cristianos? ¿llevas con pená el que Dios sea tan poco conocido, y tan poco amado de los hombres? ¡sientes una secreta alegría cuando: le ves honrado? ¿miras con estimación y con ternura á las personas devotas? Estas son. las. señales del verdadero zelo: procura tener un zelo tar cristiano como este, 2. Tenemos hermanos segun el espíritu, y tal vez tambien segun la carne; ¿cuántos se pierden todos los dias á nuestros ojos? Procura hacer todos los dias alguna oracion, primero por tu conversion, y despues por la de todos los pecadores, especialmente porta de los herejes, procurando llorar su-infelicidad, Vela principalmente sobre tus hijos, sobre tus: inferiores, y sobre todos los de tu casa vela: sobre su conducta; si frecuentan los sacramentos,:si hacen sus oraciones regulares por la mañana y por la tarde, si tienen una vida inocente y cristiana; dales á.menudo lecciones saludables;,no todos son predicadores; mas todos pueden ser apóstoles y misioneros en su comunidad y en su familia. Ten de hoy en adelante este oficio, y ejerce sus funciones,
 
@@ -420,6 +438,8 @@ Confitebor tibi, Domine Rex, et collaudabo te Deum Salvatorem meunt. Confitebor 
 
 Yo te daré gracias, Señor Rey, y te alabaré, ó Dios y Salvador mio, porque has sido mi ayuda y mi protector. Glorificaré tu nombre, porque libraste mi cuerpo de la perdicion, del. lazo de la lengua injusta, y de los labios de los forjadores de mentiras, y has sido mi defensor contra mis acusadores. Y melibraste, segun la muchedumbre de la misericordia de tu nombre, de los leones rugientes dispuestos á devorarme, de las manos de los que querian quitarme la vida, y de todas las tribulacienes que me cercaron por todas partes; de la voracidad de la llama que me rodeaba, y en medio del fuego no senti el calor; de la profundidad de las entrañas del infierno, de la lengua impura, y de las palabras de mentira; de un rey injusto y de las lenguas maldicientes: mi alma alabará hasta la muerte al Señor, porque tú, ó Señor Díos nuestro, libras á f los que esperan en ti, y los sal- \| vas de las manos de las gentes. \|
 
+### Nota
+
 «En el último capítulo del Eclesiástico, de donde se ha tomado esta epistola, Jesus, hijo de Sirach, autor de este libro, da gracias á Dios por haberle libertado de muchos y grandes riesgos. Este santo hombre fué acusado ante Antíoco Epifanes, rey de Siria, que mandaba entonces en la Judea; y quizá fué en esta ocasion cuando pasó á Egipto, en donde parece haber residido los últimos años de su vida, como se colige de haber encontrado su hijo sus escritos en Egipto.»
 
 ### Reflexiones
@@ -448,9 +468,13 @@ Consicrera que Orar sin velar es presumir de la gracia, y lisonjearse de una esp
 
 Dignaos, Señor, hacer que estas reflexiones me sean saludables y provechosas; no me negueis la gracia que os pido de velar y orar incesantemente.
 
+### Jaculatorias
+
 Confige timore tuo carnes meas. Salm. 48. Penetrad mi carne de vuestro temor para que me vea en estado de evitar vuestros terribles juicios. ádjuva me, el salvus ero: et meditabor in justificationibus tuis semper, Ibid.
 
 Ayudadme, Dios mio, y me salvaré: y meditaré sio cesar vuestros preceptos.
+
+### Propósitos
 
 4\. Se pasan los dias de la mayor parte de los cristianos en un continuo esparcimiento hácia afuera, en una espantosa disipación de espíritu y de corazon: se derraman hácia toda suerte de objetos, y se prometen una suerte feliz y dichosa. Corrige desde hoy este error; y despues de haber considerado la necesidad que tienes de orar y de velar sin cesar, haz una firme resolucion de poner en práctica todo lo que conocieres serte necesario. No te contentes con Lus oraciones ordinarias: en tus oraciones acuérdate de pedir á Dios la victoria de tus pasiones y de tus tentaciones: acostúmbrate tambien á hacer continuamente por el dia, y cuando despertares por la noche, estas oraciones jaculatorias (0 aspiraciones devotas: Yo os amo, Dios mio; antes morir, Señor, que ofenderos: Señor mio y Dios mio. Deus, in adjutorium meum intende: Domine, ad adjuvandum me festina: Tened cuidado, Dios mio, de ayudarme; daos priesa, Señor, en venir a asistirme, etc.
 
@@ -514,6 +538,8 @@ Dilectus Deo, et hominibus, cujus memoria in benedictione est. Similem illam fec
 
 Fué amado de Dios y de los hombres, y su memoria es en bendicion. Dióle una gloria semejante 4 la de los santos, y le engrandeció para que le temiesen los enemigos, y amansó los monstruos por medios de sus palabras, Ensalzóle en presencia de los reyes; le dió sus órdenes delante de su pueblo, y le manifestó su gloria. Le santificó en su fe y en su mansedumbre, y le escogió de entre todos los hombres. Porque oyó y escuchó la voz de Dios, y le introdujo en la nube, Y le dió en público sus preceptos, y la ley de vida y de ciencia.
 
+### Nota
+
 «Jesus, hijo de Sirach, leyendo con una profunda veneracion la ley y los profetas, se hizo capaz de escribir un libro, cuyos pensamientos y expresiones son todos del Espíritu Santo. Así nos lo enseña la Iglesia, poniéndole en el número de los libros inspirados y canónicos.»
 
 ### Reflexiones
@@ -540,6 +566,8 @@ Considera que para llegar á ser santos y perfectos en el esít:lo en que Dices 
 
 Si por cierto; mas cuesta el ser malo, que el ser santo. Por mas que el mundo y los imperfectos griten y digan contra una verdad que les parece una paradoja, la experiencia confunde las falsas preocupaciones de los mundanos, Haced, Señor, por vuestra gracia que yo haga en mí mismo esta dichosa experiencia; ya estoy firmemente resuelto á no hacer cosa que no contribuya á hacerme aspirar á la perfeccion de mi estado,
 
+### Jaculatorias
+
 Quám magna multitudo dulcedinis tu, Domine, quem abscondisti timentibus te \| Salm. 30.
 
 Qué abundancia de consuelos no derramais, Dios - mio, en el alma de los que os aman!
@@ -547,6 +575,8 @@ Qué abundancia de consuelos no derramais, Dios - mio, en el alma de los que os 
 Beatus vir, qui timet Dominum. Salm. 3.
 
 Dichoso una y mil veces el que teme á Dios, y guarda sus mandamientos,
+
+### Propósitos
 
 4\. Entre todos los ardides del demonio quizá no hay uno mas peligroso, ó a lo menos que le salga mas bien que la opinion general que ha introducido en el mundo, y aun en el claustro, de que sin un horrible trabajo no se puede ser santo; pero aunque esta opinion fuese tan verdadera como es falsa, ¿deberíamos ahorrar gastos para llegar á ser santos, y para adquirir la virtud que nos es necesaria en el estado a que Dios nos ha llamado? Está alerta contra este error que reina el dia de hoy, y que hace desmayar a tantas almas cobardes; aplicate seriamente á adquirir las virtudes propias de tu estado, y á ¿umplir con todas tus obligaciones; no omitas una, y procura corregir cada dia algun defecto, y tener mas devocion. Esta práctica parece demasiado dificil á quien no tiene vivos deseos de obrar su salvacion; vero ¿deja de ser indispensable á cualquiera que na se quiera perder?
 
@@ -610,6 +640,8 @@ Fratres: Memenlole prepositorum vestrorum, quí vobis locuti sunt verbum Dei: qu
 
 Hermanos: Acordaos de vuestros prelados, los cuales os anunciaron la palabra de Dios; de los que habeis de imitar la fe, poniendo los ojos en el fin de su vida. Jesucristo ayer, y hoy: y el mismo los siglas, No os dejeis llevar de doctrinas varias y peregrinas. Porque es cosa excelente confortar el corazon por medio de la gracia, no por medio de aquellas comidas que nada aprovecharon á los que practicaron su observancia. Tenemos un altar del cual no tienen derecho á participar los que sirven al tabernáculo. Porque los cuerpos de aquellos animales, cuya sangre es llevada por el pontífice al sancta sanciorum por el pecas do, son quemados fuera de poblado. Por lo cual tambien Jesus, para santificar el pueblo con su sangre, padeció fuera de la puerta. Salgamos, pues, á él fuera de poblado, llevando su improperio. Porque agui no tenemos ciudad estable, sino que buscamos la futura. Ofrezcamos, pues, siempre por él á Dios hostia de alabanza, esto es, el fruto de los labios que confiesan su nombre. Y na querais Olvidaros de la benelicencia, ni de la comunion de caridad, por cuanto con Semejantes víctimas se gana á Dios, Obedeced á vuestros prelados, y estad sujetos á ellos, porque ellos velan, como quienes han co: dar cuenla de vuestras almas.
 
+### Nota
+
 «En este capitulo 13 de la carta á los judios convertidos, dispersos por todo el mundo, el Apóstol exhorta a todos los fieles á la caridad, á la hospitalidad, á la honestidad y á la práctica de las demás virtudes, y sobre todo, á imitar á los apóstoles, á evitar las doctrinas peregrinas y las novedades,»
 
 ### Reflexiones
@@ -632,6 +664,8 @@ Considera que entre todas las enfermedades del alma no hay una, al parecer, mas 
 
 Pero, Dios mio, ¿de qué servirá todo esto á una: alma tibia, á no ser que vos, por un milagro de. vuestra misericordia, le hagais conocer su infeligi-- dad? A lo menos haced este milagro en mi favor, y no permitais que me sean inútiles reflexiones.
 
+### Jaculatorias
+
 Inclina cor meum in testimonia lua, tiam, Salm. 148. estas saludables et non in avari-
 
 Inflamad, Señor, mi corazon cn el amor de vuestra santa ley, y haced que os sirva con desinterés y con fervor.
@@ -639,6 +673,8 @@ Inflamad, Señor, mi corazon cn el amor de vuestra santa ley, y haced que os sir
 Ure renes meos, el cor meum, Domine. Salm. 95. Abrasad, Señor, mi corazon, y llenadle de un santo.
 
 fervor en vuestro servicio.
+
+### Propósitos
 
 1\. Por mas arreglada que sea tu vida, por mas: santo que sea tu estado, por mas exacto que seas-en tus santos ejercicios, teme la tibieza: es esta una e1-- fermedad epidémica y contagiosa, y así no débes. omitir cosa alguna para preservarte de ella. Solas las almas tibias no temen estar enla tibieza; para no caer: en ella, ejercitate con frecuencia en las prácticas siguientes, Primera: cumple con una puntualidad escrupulosa con todos tus ejercicios de piedad. Segunda: no te contentes con no omitirlos jamás; ten \_ un cuidado particular de hacerlos siempre el mismo dia y á la misma hora, Tercera: haz cada uno de ellos cada vez, como si esta fuera la última que los hicieras en toda tu vida. Cuarta: practica estos avisos, con especialidad respecto de la confesion y cOmunion: esta práctica es de las mas excelentes. Quinta: luego que hubieres caido en algun defecto, aunque sea el mas leve, castigate el mismo dia con alguna penitencia. Sexta: pide á Dios todos los dias el fervor, y no sirvas jamás al Señor con pereza, ociosidad y negligencia, 2. Procura en todas las fiestas principales renovar tu fervor, celebrarlas con una nueva devocion: COmienza por la festividad de la inmaculada Concepcion que viene luego. Acúsate en las confesiones de la tibieza con que sirves á Dios. Está alerta contra las distracciones voluntarias, especialmente en tus oraciones vocales. Jamás te descuides de Orar y rezar con respeto. Evita las posturas descompuestas y poco decentes. Vela singularmente sobre tus sentidos, y haz alguna mortificacion; porque el amor propio y la falta de mortificacion son siempre el orígen funesto de la tibieza. Finalmente, ten un extremo. horror á esta enfermedad espiritual, de la que casi nunca se Cura.
 
@@ -710,6 +746,8 @@ He peleado bien, he consumado mi carrera, y he guardado la fe.
 
 Por lo demás, tengo reservada la corona de justicia que me dará el Señor en aquel dia, el justo juez: y no solo á mí, sino tambien á todos los que aman su venida.
 
+### Nota
+
 «San Timoteo, discípulo muy amado de san Pablo, era de Licaonia, y segun parece, de la ciudad de Listras. Origenes creyó que era pariente de este apóstol; á lo menos fué el compañero inseparable de sus viajes y de sus trabajos, como lo escribe san Pablo á los Romanos, quien leimpuso las manos, y le consagró obispo.»
 
 ### Reflexiones
@@ -738,6 +776,8 @@ Considera que hay pocas fiestas entre año que nos deban interesar mas, y que no
 
 Alcanzadme, ó Virgen santisima, esta tierna devocion, para que os dé pruebas de mi amor, de mi respeto, de mi zelo y de mi veneracion: desde hoy en adelante procuraré disponerme como es razon para esta grande festividad; haced por vuestra intercesion que sea eficaz esta preparacion.
 
+### Jaculatorias
+
 Monstra te esse matrem, sumat per te preces, qui pro nobis natus, tulit esse tus, Eccles.
 
 Hacedme yer en este dia, Virgen santísima, que sois mi madre; alcanzadme de vuestro Hijo que oiga las súplicas que le hago.
@@ -745,6 +785,8 @@ Hacedme yer en este dia, Virgen santísima, que sois mi madre; alcanzadme de vue
 Exquisivit te facies mea: faciem tuam, Domine, requiram. Salm, 26.
 
 No ceso, Señor, de implorar vuestra misericordia, ni cesaré de pediros que me mireis con rostro propicio, especialmente en este dia,
+
+### Propósitos
 
 4\. Puesto que el fruto que podemos esperar de las mayores solemnidades depende de las disposiciones con que las celebramos, procura prepararte desde este día para la fiesta de la inmaculada Concepcion de la santísima Virgen. Se viene á los ojos que la primera disposicion necesaria es un corazon puro: aplicate, pues, desde hoy á tener esta pureza por medio de una confesion mas exacta y mas perfecta que las regulares. Hermosea tu alma, por decirlo asi, con algunas buenas obras, con alguna limosna, que darás con intencion de prepararte para la fiesta de mañana; y como empieza desde las primeras visperas de esta tarde, procura asistir á ellas; y si no puedes, suple este defecto con el recogimiento interior, el que puedes observar en medio del tumulto de tus empleos; pero haz cuanto puedas por pasar algun rato en oracion esta tarde en la iglesia.
 
@@ -838,6 +880,8 @@ Dominus possedit me in inilio viarum suarum, antequam quidquam faveret á princi
 
 El Señor me tuvo consigo al comenzar sus obras desde el principio, antes de hacer cosa ninguna. Desde la eternidad tuve yo el principado, y desde lo antiguo antes de que fuese la tierra. No existian aun los abismos, y ya estaba yo concedida. Ni habian brotado las fuentes de las aguas, ni los montes estaban sentados sobre su pesada mole: antes que los collados estaba yo parida: todavía no habia hecho él la tierra» ni los rios, ni los quicios del mundo. Cuando disponia los cielos estaba yo presente: cuando cercaba los abismos con cierta ley en sus confines: cuando formaba allá arriba los aires, y suspendia las fuentes de las aguas: cuando fijaba al mar sus confines, é imponía ley á las aguas, para que no traspasasensus limites: cuando echaba los fundamentos de la tierra, estaba yo con el disponiendo todas las cosas: y me deleitaba todoslos dias jugando delante de él continuamente, jugando en cl universo: y mis delicias (son) el estar con los hijos de los hombres. Ahora, pues, ó hijos, oidme: bienaventurados los que andan mis caminos. Oid mi doctrina, y sed sabios, y no querais despreciarla. Bienaventurado el hombre que me escucha, y que — vela todos los dias á la puerta de mi casa, y aguarda á los umbrales de mi puerta: el que me hallare, hallará la vida, y recibirá del Señor la salud.
 
+### Nota
+
 «Esta epistola se ha tomado del libro de los Proverbios de Salomon. Todo este libro es verdaderamente inspirado; su estilo es parabólico y figurado. Salomon habla en él, con especialidad en este capitulo, de la sabiduría de que habia sido dotado; pero el Espíritu Santo encerró en él muchos sentidos misticos bajo de sus figuras; y la Iglesia, gobernada siempre é ilustrada por el Espíritu Santo, descubre en ellas el verdadero retrato de la santísima Virgen, la que fué el objeto principal de los designios eternos de Dios, como que era la primera y mas privilegiada de las puras criaturas.»
 
 ### Reflexiones
@@ -867,6 +911,8 @@ Virgen santa, Virgen inmaculada, yo creo firmemente que Dios te poseyó desde el
 Tota pulchra es, el macula non est in te. Cant. 4. Eres toda hermosa, amada madre mia; y no hay mancha alguna en ti.
 
 Sentiant omnes tuum juvamen, quicumque celebrant tuam sanctam conceptionem. Eccl, Todos los que celebran, ó Virgen santa, ta inmaculada concepcion, experimenten los efectos de tu proteccion.
+
+### Propósitos
 
 4\. Como no hay misterio de la santisima Virgen, ni fiesta establecida en honra suya que le sea mas agradable que la de su inmaculada concepcion, se puede decir que tampoco hay otra en que la santisima Virgen sea mas liberal para con los que la celebran con fervor, y tienen una particular devocion á este misterio. Sé tú de este número: ten toda tu vida una singular devoción á esta inmaculada concepcion; quiero decir que no se te pase dia alguno sin honrar á la Virgen santísima concebida sin pecado. Da gracias á Dios todos los dias por este privilegio singular, por esta gracia única que hizo á su madre. Ten en tu oratorio ó en tu cuarto la imágen de la inmaculada concepcion de Maria. Salúdala muchas veces entre dia con esta corta oracion jaculatoria: Ave, Maria, sine labe originali concepta: Dios te salve, María, concebida sin pecado original. Inspira esta santa devocion á tus hijos, á tus criados, á tus amigos y á todo el mundo. Celebra esta fiesta con mas solemnidad que las otras. Reza todos los dias el oficio Parvo de la inmaculada concepcion, cl que puedes rezar cómodamente mientras oyes misa. Se ha notado de muchos siglos á esta parte, que no hay santo ni verdadero devoto de la Virgen, que no tenga una particular devoción á su inmaculada concepcion.
 
@@ -966,6 +1012,8 @@ Señor, os pedimos que seamos ayudados por los ruegos y méritos de la bienavent
 
 La epístola es del cap. 54 del libro de la Sabiduria, y la misma que el día 11, pág. 33.
 
+### Nota
+
 «Aunque el libro del Eclesiástico haya sido comv puesto despues de todos los libros sagrados del viejo Testamento, no es menos obra del Espíritu Santo, ni menos canónico que todos los otros, pues como tal le reconoce la Iglesia.»
 
 ### Reflexiones
@@ -988,7 +1036,11 @@ Considera qué fruto no puedes sacar de la lectura de las vidas de los santos, s
 
 Ya conozco, Señor, lo mucho que he perdido, menospreciando un medio tan fácil y tan a propósito para ser virtuoso. Haced, Dios mio, que desde hoy no me sea inútil un socorro tan poderoso, del cual propongo servirme en adelante,
 
+### Jaculatorias
+
 Quám dulcia faucibus meis eloquia tua, super mel orí meo! Salm. 118, Yo, Señor, de hoy en adelante tendré mas gusto en “leer vuestras instrucciones, que en probar la mas dulce miel, In meditatione mea exardescet ignis, Salm, 38. Espero, Dios mio, que las reflexiones que haré leyendo los libros de piedad, abrasarán mi corazon enel fuego de vuestro amor,
+
+### Propósitos
 
 4\. Nada es mas útil que la lectura espiritual; pero para que sea provechosá es menester leerla, no de corrida, y como quien lee una cosa por pura diversion, sino despacio y con suma aplicacion. Las lluvias de tempestad nunca son útiles: las que fertilizan la tierra son las lluvias apacibles y continuadas. Lee con reflexion; y cuando alguna cosa te dé golpe, vuélvela á leer mas de una vez. La reflexion debe acompañar siempre á la lectura. Guando leas, no tanto has de buscar el aprender las cosas de Dios, cuanto el gustar de ellas. Lee poco, pero bien; quiero decir, procura penetrar lo que el Espiritu Santo te dice por medio de la lectura. No hagas estudio de la lectura: tómala como una leccion que Dios te da.
 
@@ -1006,6 +1058,8 @@ Queriendo Calfurniano hacer un grande obsequio al los emperadores y al tirano Da
 
 Estas dos jóvenes heroínas cristianas anduvieron toda la noche por caminos extraviados, tan llenos de espinas y pedregosos, que la jóven Eulalia llegó con los piés desollados y chorreando sangre; pero ni esto, ni el horror de las tinieblas de la noche la acobardaron, ni impidieron el que, despues de haber caminado asi mas de diez leguas, llegase por la mañana 4 la ciudad, Se metió desde luego con Julia en el palacio del prefecto, y apenas se abrió la audiencia, se presentó animosa al tribunal del juez. Lo mismo fué comparecer Calfurniano en su dosel, que Eulalia (dejándose llevar del mismo espíritu que le habia hecho dar estos primeros pasos) echarle en cara con valentía la impiedad del culto que él y los demás idólatras daban al demonio, ofreciendo incienso á los idolos de madera y de piedra. Sorprendido el juez al ver la intrepidez de una doncellita, que en su aire y en sus modales parecia ser mujer de calidad, le preguntó quién era, y por qué hablaba con tanta osadía. Soy cristiana, respondió Eulalia, y el Dios verdadero, todopoderoso, eterno y único que adoro, me inspira el horror que tengo á vuestra impiedad. Pero ¿sabes tú, hija mia, replicó Calfurniano, sabes con quién hablas, y ante quién estás? Si, replicó Eulalia; sé que tengo la honra de hablar con el subdelegado del gobernador, y por eso mismo me tomo la libertad de representarle la impiedad que comete en querer obligar á los cristianos á ofrecer sacrificios á unos dioses de madera ó de piedra. Calfurniano, movido todavia á compasion de una doncellita tan jóven, procuró ganarla, ya fuese con promesas, ya con amenazas; mas viendo que todo era inútil, y que persistia siempre en decir que era cristiana, y que nada deseaba tanto como dar su sangre y su vida por Jesucristo, mandó el tirano á dos - verdugos que la cogieran y le hicieran sufrir las torturas y tormentos destinados para los mas delincuentes, Comenzaron descargando sobre su tierno y delicado fuerpo una tempestad de golpes con látigos armados de plomo, los que bién pronto hicieron una llaga de todo él. Corriendo la sangre á arroyos por todas parRes, echaron sobre las heridas aceite hirviendo. El gozo y el aliento con que sufrió estas primeras pruebas, hicieron conocer fácilmente que aquel, por cuya causa padecia, le comunicaba unas fuerzas sobrenaturales; y quedaron enteramente convencidos de ser asi, cuando de este tormento se pasó a otros suplicios, y le aplicaron hachas encendidas á los costados y sobre el estómago. De parte de nuestra santa todo era bendiciones, alabanzas y acciones de gracias á Dios. Su constancia en medio de tan crueles suplicios irritó tanto la inhumanidad del juez y de los verdugos, que, despues de haberle dislocado todos los miembros con una cruel tortura, le rasgaron todo el cuerpo hasta los huesos con uñas de hierro muy puntiagudas. Durante este horrible tormento, no cesaba la santa de dar gracias á Jesucristo porque le daba alguna parte en sus sufrimientos. Hasta aquí habia tenido los ojos levantados al cielo: ahora, mirando todo su cuerpo rasgado y como grabado á buril con las puntas de hierro, que no habian dejado en su cuerpo paraje alguno sin su herida, exclamó: Ved aquí, divino Salvador mio, unos Caractéres que me hacen un resúmen de tu pasion, y que dicen que soy al presente esposa tuya; acaba, por tu misericordia, de hacer mi alma menos indigna de tal esposo. Viendo los verdugos que ninguna cosa podia alterar su gozo y su tranquilidad, ni debilitar su constancia, tomaron la bárbara resolucion de quemarla viva. Encendieron para ello una grande hoguera al rededor de la santa. La llama prendió desde luego en sus cabellos, que estaban tendidos por su cuello y espaldas. El poeta Prudencio, que vivia á fines del mismo siglo, y que escribió en verso su martirio, dice que esta generosa virgen tenia tan gran deseo de morir por Jesucristo, que mientras duró el martirio estuvo con la boca abierta; de suerte que la lama la sufocó, consumando así su glorioso martirio el día 10 de diciembre del año 303 ó 304. El mismo historiador añade que, al momento que espiró, se vió salir de su boca una paloma de una blancura extraordinaria, que fué vista de todo el mundo, y tomó el vuelo hácia el cielo. Los verdugos y los soldados paganos que asistieron á la ejecucion, fueron tambien testigos de este prodigio; y nadie dudó que fuese figura ó simbolo del alma de la bienaventurada mártir, que iba a recibir en el cielo la corona debida a su inocencia y á sus combates. Cuando se apagaron las llamas, se encontró el cuerpo todo entero, no habiendo padecido lesion alguna con el fuego: luego cayó una abundante nieve que le cubrió, y facilitó alos cristianos el medio de enterrarle cerca del sitio de su martirio. Apenas la Iglesia logró la paz que le procuró el gran Constantino, lo que sucedió pocos años despues del martirio de esta santa, se edificó una magnífica iglesia sobre su sepulcro, el que Dios hizo glorioso con un prodigioso número de milagros. San Gregorio de Tours dice que en su tiempo se veian tres árboles delante del altar de sus reliquias, los cuales producian, el día de su fiesta, en el mes de diciembre, flores de un olor maravilloso, que curaban todo género de enfermedades. El cuerpo de esta santa fué llevado de Mérida á Oviedo, en el siglo octavo, para librarle de los insultos de los sarracenos, en donde se conserva en laiglesia catedral en el altar particular dedicado á su nombre. Hay en España mucha devocion á esta santa, tomando su nombre muchas mujeres, especialmente en los reinos de Andalucía y de Toledo, Tambien se sabe que el rey don Pelayo, restaurador de la España, se mandó enterrar en una iglesia de esta santa, llamada Santa Olalla de Yelania, por haberla Hamado en su favor en una batalla con los Moros, y vencidolos. Asimismo, teniendo Teodorico, rey de los Godos, cercada á Merida, la socorrió santa Eulalia, y la libró de que fuese asolada, mandando en sueños al rey que levantase el sitio, el cual hizo lo que le mandó la santa, Santa Julia, su querida compañera, fué igualmente presa y condenada a cortarle la cabeza; lo que se ejecutó despues de la muerte de santa Eulalia, verificandose su prediccion de que moriria la primera, aunque llegase la última,
 
+### Nota del traductor
+
 «El autor dice que santa Eulalia murió despues que su compañera santa Julia, y en consecuencia de ello pone en boca de esta la profecía con que manifestó a santa Eulalia que moriria la primera, \>» aunque llegase la última a casa del gobernador; pero como todos nuestros autores y santorales digan lo contrario, se ha puesto asi en la traduc» cion.»
 
 La misa es en honor de la santa, y la oracion la que Sigue,
@@ -1019,6 +1073,8 @@ La epistola es del cap. 10 de la primera carta del apóstol san Pablo á los Cor
 “Fratres + Que immolant gentes, demoniis immolant, et non Deo. Nolo aulem vos socios fieri demoniorum: non potestis calicem Domini bibere, et calicem demoniorum. Non - potestis mense Domini participes esse, el mense demopiorum. An emulamur Dominum? numquid fortiores illo sumus? omnia mihi licent, sed non omnia expediunt. Omnia mihi licent, sed non omnia
 
 Hermanos: Lo que sacrifican los paganos, lo sacrifican á los demonios, y no a Dios. No quiero que vosotros os hagais compañeros de los demonios: no podeis beber el cáliz del Señor, y el cáliz de los demonios: nopodeis ser participantes de la mesa del Señor y de la mesa de los demonios. ¿Por ventura provocamos á emulacion al Señor? ¿acaso somos mas fuertes que Él? Todo me es lícito, pero no todas las cosas me convienen.
+
+### Nota del traductor
 
 «En el misal de España la epistola que se dice en la misa de esta santa es del capitulo 51 del Eclesiastico, que empieza: Confitebor tibi, Domine, Algunos cristianos de Corinto creian poder asistir á los espectáculos profanos, con tal que asistiesen álas asambleas de los fieles á su tiempo. San Pablo declama fuertemente contra este abuso en todo este capitulo.»
 
@@ -1042,9 +1098,13 @@ Considera cuán groseramente se engañan los hombres en buscar la libertad apart
 
 Considera que no hay parte alguna en el mundo en que pueda encontrarse aquella libertad que se lisonjean gozar los mundanos apartándose de Dios. Wo se encuentra en la corte ni en casa de los grandes: en ninguna parte se está con mas violencia, con mas opresión, con mayor estrechez, con mas esclavitud. No está tampoco en los empleos y Cargos mas vistosos: NO hay cosa que dé mas sujeción: el que los ocupa esresponsable de sus acciones á todo el mundo: no es suyo, es del público, el cual pretende que le debe hasta su tiempo y sus viligias, Esta libertad no esta en la vida particular: ¡qué tropel de negocios, todos los mas fatigosos, qué esclavitud no impone una familia, el cuidado de una casa! El mundo es una asamblea de esclavos, que no se consuelan de su esclavitud sino por la generalidad de la condicion, y por el hábito que han contraido de su servicio. Hijos del siglo, ¡qué lastima causais, lisónjeándoos de una libertad que no teneis, y que no se puede encontrar en el mundo! Gritad cuanto querais libertad: haced ostentación de una cualidad que solo os corviene como a un cómico el nombre y la cualidad de rey ó de emperador. Desengañaos, que no hay otra verdadera libertad que la libertad de los hijos de Dios. El que está unido con Dios, posee su espiritu; y la libertad está siempre donde está el espiritu de Dios, Dios se complace en hacer la voluntad de los que le temen, dice el Profeta. Es verdad que en el servicio de Dios hay leyes que guardar; pero ¿quién no sabe que estas leyes son mas dulces y mas deliciosas que la miel mas exquisita; y que la paz y la tranquilidad son inseparables de este dulce servicio? La vida de los que sirven á Dios es arreglada, uniforme, apacible; pero cabalmente en esta regla y en esta uniformidad de conducta es donde se encuentra una verdadera libertad. No hay cosa mas desasosegada que una vida sin órden. Hagamos juicio de la dulzura de la vida de las gentes de bien por su gozo inalterable, el cual hace uno de los mas bellos rasgos de su retrato: hagamos juicio por aquella igualdad de humor que muestra cuán contenta está el alma; al paso que los que están en el servicio del mundo viven en el tumulto, en la inquietud, y no tienen ni aun libertad de quejarse de sus pesadumbres y tedios, ¡Oh, Señor! ya conozco la diferencia que hay entre los que sirven al mundo, y los que os sirven á vos: haced por vuestra gracia que me aproveche de este conocimiento.
 
+### Jaculatorias
+
 Melior es dies una in atriis tuis super millialSalm.83. ¡Cuánto mas dulce es un dia pasado en el servicio de Dios, que mil pasados en el servicio del mundo' Quám magna multitudo dulcedinis tue, quam abscon. disti timentibus te! Salm. 30.
 
 ¡Qué dulzuras no reservais, Dios mio, para los que os temen!
+
+### Propósitos
 
 4\. Pondérense cuanto se quiera las insipidas y superficiales dulzuras del mundo: lisonjéense los mundanos de una libertad que no gozan; siempre será cierto que no hay ni puede haber verdadera libertad sino en el servicio de Dios. Probad esta dulce verdad sirviendo á Dios con una fidelidad que sea a prueba de todos los falsos raciocinios del mundo, No mires jamás como una sujecion, Como una esclavitud la exacta puntualidad y la observancia escrupulosa de tus ejercicios de piedad y de tus reglas. A todos los que hablan la jerigonza del mundo, y dicen que las gentes de bien viven demasiado sujetas, diles que los mundanos son mucho mas esclavos, y gimen mas bajo de la tirania en solos ocho dias que los devotos en toda su vida. ¿Quieres no sentir la sujecion? sé. cada dia mas exacto y mas regular.
 
@@ -1134,7 +1194,11 @@ San Juan evangelista, en el capitulo primero de su evangelio, refiriendo el mist
 
 Debes, pues, ó cristiano, sostener y mantener la dignidad de hijo de Dios con las acciones y virtudes propias de tal dignidad. En el mundo vemos que los hombres sensatos tienen presente en sus acciones el honor de sus antepasados, y muchas veces basta esta consideracion para contenerlos de caer en una accion vil, ó de cometer un delito. Si esto hacen los hombres por no desdecir de ser hijos de otro hombre, ni manchar la memoria de un padre mortal y perecedero, ¿qué no deberás hacer por no desmentir el concepto de hijo de Dios, y mantener en toda su dignidad y grandeza este honor incomparable? Pero aun esto es poco: debemos levantarnos sobre nosotros mismos, y afectar en nuestras acciones que somos de una naturaleza superior á la humana. Y cómo, diras, podrá lograrse eso? Facilmente, levantandote sobre todas tus pasiones, haciéndote superior á todas tus flaquezas y enfermedades, contrastando todos los vicios, y alcanzando de ellos y de los enemigos del alma una completa victoria, Lo último y mas doloroso a que se sujetó el Hijo de Dios por la encarnación, fué la mortalidad; y realmente, todos los trabajos de su vida juntos no tienen comparacion con los que padeció para haberse de separar su santísima alma de su inocente cuerpo. Con aquellas agonías terribles que llegaron á bañar su rostro, sus ropas, y aun el suelo con sudores de sangre, nos mereció la inmortalidad. Desde el pecado del primer hombre reinó la muerte en nosotros; pero con la gracia de Jesucristo reina la vida. Unidos como miembros á nuestra cabeza gloriosa, á Jesucristo resucitado con una eterna inmortalidad, debemos ya ser participantes de todos los privilegios de su gloria; pero al mismo tiempo se ha de tener presente que no puede ser miembro de un cuerpo virginal y puro el carnal y deshonesto; de un cuerpo mortificado y atormentado hasta lo sumo el voluptuoso y regalado; y últimamente, de un cuerpo santo de todas maneras el que de ninguna lo es, sino instrumento de todos los vicios,
 
+### Jaculatorias
+
 Eramus natura fil ire. Ad Ephes. cap. 2. Eramos, Señor, por nuestra naturaleza hijos de ira y de venganza, abismados en todas las enfermedades y miserias contraidas por el primer pecado. O inestimabilis dilectio charitatis! ut servum redimeres filium Tradidisti, Gregor. lib, 3, Moral. ¡O inestimable caridad, ó amor intensisimo, para redimir á vuestros siervos de las miserias a que estaban condenados y sujetos, entregaste a tu mismo Hijo para que se hiciese hombre, y libertase al hombre de la muerte, ensalzándole basta el grado de asemejarse á ti mismo!
+
+### Propósitos
 
 Sí Diosno amara a los pecadores, dice el gran padre san Agustin (1), no hubiera bajado del cielo á la tierra ¡por causa suya. Y en el libro de Continentia, cap. 12, el Salvador tomó sobre sí todas las miserias y flaquezas del hombre, resuelto á salvar y redimir á todo el hombre. En estas sentencias de este santo padre encuentra el NS alma del cristiano tales motivos de consideracion,! que es preciso ser insensible para 10 prorumpir en rendidas gracias y encarecidos afectos de alegría, viendo la dignacion de la divina misericordia. No hay tribulacion en esta vida que sea comparable con aquellas tribulaciones que se originan de motivos espirituales, Cuando llega un cristiano á dejarse arrastrar enteramente de la fuerza de sus pasiones; cuando una vida corrompida le hace mirar con sustos y sobresaltos la hora de la muerte que se le acerca; cuando su conciencia, que es el fiscal mas inexorable y severo, no le anuncia por todas partes otra cosa que la indignacion divina y el justo castigo de la venganza eterna; cuando finalmente, colocado el hombre, entre sus mismos delitos, apenas ve camino abierto para otra cosa que para la desesperacion, parece que calma todas sus angustias, todos sus temores y rezelos con sola la sentencia de san Agustin, ton solo decir: Si Dios no amara ú los pecadores, no hubiera bajado del cielo á hacerse hombre por ellos. Es verdad que ciego y desatinado me entregué á todos los deseos de mi corazon: es verdad que quebranté las leyes eternas, y que ingrato á la bondad divina desconoci sus paternales beneficios y sus misericordias. Pero por eso ¿me he constituido en un grado mas abominable que el de pecador? No; pues si Dios no amara á los pecadores, no hubiera bajado del cielo á la tierra por ellos. Asílo dijo el mismo Jesucristo, que no habia venido á llamar á los justos, sino á los pecadores; que los enfermos necesitaban medicina, no los sanos y robustos, Por tanto, en la encarnacion del Verbo divino tenemos un manantial inagotable de misericordias y consolaciones; pera guárdate al mismo tiempo, ó cristiano, de convertir en tu daño y en verdadero veneno, lo que se ha instituido para tu provecho y medicina, Es un daño muy grave la desesperacion; pero tampoco es de ninguna utilidad demasiada confianza. El entregarse a los vicios y á una vida relajada en la confianza de que el Hijo de Dios se hizo hombre para redimir á los pecadores y salvarlos, y que no ha de querer que se pierda el precio desu sangre, es una verdadera temeridad, es una impiedad sacrilega, es el abuso mas criminal que se puede hacer de los divinos dones. Estos excitan á todo hombre racional y sensato á dar gracias rendidas á la majestad divina, á adorar sus sacratísimas obras, y a confundirse viendo en un Dios omnipotente y eterno tanta dignacion para con unas viles criaturas; y últimamente, inducen una obliga: cion a averiguar con cuidado la volundad, las leyes y preceptos de su bienhechor, para cumplirlos con tas exactitud, que merezcan su amor y su confianza, A esto deben reducirse todos tus afectos y propósitos en la festividad de este dia. -
 
@@ -1204,6 +1268,8 @@ Fratres: Plures facti sunt sacerdotes secundum legem, idcirco quod morte prohibe
 
 Hermanos: Tuyo la ley antigua muchos sacerdotes suce=: -sivamente; porque eran mortales y no podian permanecer, Mas como Jesus permanece eternamente, posce-un sacerdocio eterno. De aquí proviene que él puede para siempre salvar á los que por su mediación se acercan á Dios; como que siempre está vivo para inlerceder por nosotros. Convenia, pues, que nosotros tuviésemos un pontífice como este, saplo, inocente, inmaculado, separado de los pecadores, y mas elevado que los cielos: que no tuviese necesidad, como los otros pontífices, de ofrecer todos los dias victimas, primero por sus propios pecados, y despues por los del pueblo, que es lo que hizo una vez Jesucristo nuestro Señor ofreciéndose a sí mismo,
 
+### Nota
+
 «En este capítulo séptimo de la carta á los Hebreos expone san Pablo las prerogativas del sacerdocio de Melquisedec, y con mas razon las de Jesucristo sobre el de Aaron; y muestra las cualidades de Jesucristo solo pontífice eterno, y cuál es la sobreeminencia de su sacerdocio,»
 
 ### Reflexiones
@@ -1230,6 +1296,8 @@ Considera que no hay tentacion mas peligrosa que la de las malas compañias. Bie
 
 Divino Salvador mio, inspiradme un tan grande horror á la conversacion de los imperfectos y de los libertinos, que jamás me halle en su compañía.
 
+### Jaculatorias
+
 Eripe me, Domine, ab homine malo: á viro inigou eripe me, Salm. 439.
 
 Libradme, Señor, de las malas compañias, donde siempre reinan la malicia y la iniquidad. " Protexisti me 4 conventu malignantium, á multitudine operantium iniguitatem. Salm. 63.
@@ -1237,6 +1305,8 @@ Libradme, Señor, de las malas compañias, donde siempre reinan la malicia y la 
 Señor, hasta aquí me habeis protegido contra la malignidad de las asambleas de los libertinos:
 
 continuad en hacerme el mismo favor hasta el fin de mi vida.
+
+### Propósitos
 
 4\. Las malas compañías son la escuela de todos los vicios. No hay un libertino que no enseñe todo lo malo que sabe, no hay uno de los que le escuchan que no salga mas malo de su conversacion. Una junta de - demonios no seria tanto de temer; á lo menos se tendria horror á sus máximas y á sus ejemplos, al paso que en las malas compañias de nada se rezela. El vicio se aprende riyendo; el espíritu se corrompe; por decirlo así, por honor, y el corazon por compla» cencia. En las malas compañías todo es contagio, todo es veneno: las almas mas inocentes se familiarizan con el vicio. Si hay alguna cosa en el mundo 4 que se deba tener horror, ¿por ventura no es a las malas compañias? Tenles este horror toda tu vida: inspirale á tus hijos y á tus inferiores; y huye de ella como de los pecados mas enormes, 2. ¡Cosa extraña! si hay un hombre imperfecto, si en una comunidad hay una persona poco arreglada, esta es de ordinario con quien los jóvenes especial mente se introducen desde luego, sea porque estos imperfectos tienen mas maña para ganarlos, sea porque-su conversacion los sujeta menos, y los divierte mas. Por lo que á tí toca, no hagas amistad ni tengas trato sino con los mas perfectos. Escoge siempre los que son mas arreglados y mas santos, y no trates sino lo preciso con los otros.
 
@@ -1270,6 +1340,8 @@ Hermanos: Sin fe es imposible agradar á Dios. Porque el que se llega á Dios, e
 
 condenó al mundo, y fué instituido heredero de la justicia que proviene de la fe,
 
+### Nota
+
 «En este capítulo da el santo Apóstol una idea grande de la fe, por lo que hicieron los santos patriarcas desde el principio del mundo hasta el tiempo de David, Abel, Henoc, Noé, Abrahan, etc.; haciendo ver que fueron justificados porque creyeron lo que no veian.»
 
 ### Reflexiones
@@ -1292,9 +1364,13 @@ Considera con qué soligitud, econ qué zelo, con qué atencion protege Dios á 
 
 “Yo, Señor, quiero morir y vivir en vuestro servicio: haced que experimente tambien vuestra prótección, Y que no me haga jargés indigno de ella.
 
+### Jaculatorias
+
 Beatus homo, quem tu erudieris, Domine: et de legs tua docueris eum. Salm. 93,, Dichoso, Señor, el hombre á quien vos os dignais instruir y enseñar la ciencia de vuestra ley. Sub umbra alarum tuarum protege me: d facie impiorum quí me afflixerunt. Salm. 16.
 
 Ctubridme, Señor, con vuestras alas á la vista de tantos enemigos que quieren perderme,
+
+### Propósitos
 
 4\. Nada debe mover mas á un buen corazon que este cuidado particular que tiene Dios de los que le -sirven; y nada es mas á propósito para excitar el fervor en su servicio, que esta providencia singular con que mira Dios á sus siervos. Sá tú de este número, y lo experimentarás; pero advierte que para sentir sus efectos es necesario servir á Dios con generosidad y con franqueza. Esos siervos tímidos, cobardes, esclavos del respeto humano, y que no sirven a Dios sino á escondidas; esos siervos asalariados que no le sirven sino por el interés, y que le niegan una parte de lo que les pide; que no hacen sino lo que les gusta; en una palabra, esas almas tibias no experimentan.los dulces efectos de aquella singular providencia que no es sino para los fervorosos. Resuélvete desde hoy á servir á Dios con fervor, sin division y sin reserva, Esos servicios á medias ahogan nuestra confianza. Se siente y se sabe que no hay derecho para esperar dé Dios una bondad singular, porque se le sirve mal. —.
 
@@ -1366,6 +1442,8 @@ Considera que en el instante en que te declares por devoto de María, y comience
 
 La depravacion humana ha llegado á tal punto de exceso, principalmente en los tristes días en que vivimos, que no ha dejado piedra ninguna por mover para retraer á los fieles de los caminos de la salvacion. Como los que hacen las veces del comun enemigo, y le sirven de instrumento en sus operaciones, participan de una astucia propiamente diabólica, han conocido muy bien que el camino mas oportuno para lograr sus depravadas intenciones, y retraer á los cristianos de los ejercicios piadosos, era hacérselos mirar con desconfianza. Para este efecto se han valido de todas las astucias imaginables, y hasta a la misma piedad y sabiduría les han hecho tomar parte,! h pesar suyo, en tan criminales intentos. Con una tiencia aparentemente religiosa, pero verdaderamente carnal é impía, se han puesto á escudriñar los actos de devoción que se practican con la virgen María. Han llamado en su socorro una piedad severa, rigurosa, inexorable, bien diferente de la que adopta - la religion instituida por Jesucristo. Han establecido unas reglas crueles, formadas á su antojo y capricho; y segun ellas, han fallado que á María santísima se la mira por los fieles y se la adora, no como á una criatura muy santa, sino comosi fuese la misma divinidad; que los fieles, embriagados con esta preocupacion, no han dudado, ni dudan, darle nombres magníficos que de ninguna manera le convienen, cuales son los de Mediadora nuestra, Reparadora y Corfedentora de los hombres, Últimamente, fallan que se le atribuyen privilegios por una autoridad humana, popular y mal entendida, que ni en los concilios, ml en la tradicion, ni en las Escrituras le atribuye el Espirita Santo. Asi combate la impiedad á la sólidá devocion; pero tú, ó cristiano, mantente firme et ella, bien instruido de que el culto que se le da á María santísima, no es otro que el que le conviene: Quisieran los incrédulos y desapiadados que no se le tributase ninguno, porque les duele intimamente el ver que los cristianos se enfervorizan y conciben grande termura reverenciando á tan piadosa Madre; pero debiera contenerlos en sus sacrilegas quejas el ver que hasta ahora no ha' habido cristiano, 6 tab ignorante ó tan supersticioso, que ofreciese á María sacrificios. Por lo demás, el ver que los santos padres, considerando la alta dignidad que reside en Maria por ser madre de Dios, no hallan voces á propósito con que explicarla, debe calmar todos sus rezelos, No dudes llamar a la Virgen santísima reparadora del género humamo, y mediadora entre Dios y los hombres, como la llama san Bernardo, supuesto que no dudas llamarla madre de Dios, como te lo manda la fe. Desprecia, pues, con animo valeroso los injustos clamores de los impios: reconoce en la Madre de Dios un titulo justo para atribuirle todos los privilegios, por grandes que sean; y bajo de estos: rincipios, consérvale una devocion tierna como á tu protectora, como á tu abogada, y lo que es mas, como á madre tuya.
 
+### Jaculatorias
+
 O Domine, quía ego servus tuus, et filius ancille tue.
 
 Salm. 145.
@@ -1377,6 +1455,8 @@ Salvum fac filium ancille tur: fac mecum signum bonum, ut videant qui oderunt me
 Salm. 85.
 
 Salvad, Señor, al hijo de vuestra sierva: haced conmigo un milagro de vuestra gracia que resulte en mi ventura, para que lo vean los que me aborrecen, y Se confundan al ver en vos tanta misericordia.
+
+### Propósitos
 
 Has visto, ó cristiano, en la historia de la aparition de María santisima al venturoso indio Juan Diego el amor maternal con que esta Señora ha mirado siempre 4 los Españoles, haciéndose protectora no menos de sus conquistas espirituales que de las temporales, que acrecentaban su poder y gloria. Has visto tambien en las meditaciones que debes pagar á esta Señora los esfuerzos de su amor con una devocion sólida y arreglada álas máximas del Evangelio, De consiguiente, nada te resta sino deducir de todo unas saludables consecuencias, que ilustren y aseguren tu fe, y esparzan luz sobre los caminos por donde andas para llegar á la patria celestial. Hay pocas cosas en la Iglesia católica que traigan tanto provecho al cristiano como una verdadera devocion a la Madre de Dios: las repetidas decisiones con que han declarado los concilios cuanto concernia á la dignidad, santidad y grandeza de esta feliz criatura: el ejemplo mismo de la Jglesia, que no se cansa jamás de dedicarle cultos y festividades, celebrando no solamente sus misterios, sino sus apariciones y particulares beneficios; y últimamente, el ejemplo de todos los santos y padres de la Iglesia, que tenian toda su consolacion en la devocion de María, prueban que esta es una práctica saludable de un precio y utilidad casi infinita. Pero para lograr todo cl provecho que contiene, te has de fijar en aquellos fundamentos sólidos y verdaderos que te enseña la religion. Has de considerar la grande excelencia de la Madre de Dios por solo este glorioso titulo: has de considerar las perfectísimas acciones de toda su vida, con las cuales se hizo acreedora á que toda la beatisima Trinidad se empeñase en dispensarle sus gracias. Y últimamente, has de fijar tu consideracion en sus ejemplos, los cuales, si llegas a imitarlos con perfeccion, bastan para asegurarte una felicidad eterna. De todas estas consideraciones resultará una veneración y un culto racional con que reverenciaras su sagrada persona como sublimada sobre los coros de los angeles, y levantada porsu Hijo al honroso grado de Reina de los cielos y de la tierra: buscarás con ansia todos ¿os medios y modos de propagar su culto, ya persuadiendo á los fieles su provecho con ejemplos y con razones, ya desterrando de los menos cautos aquella tibieza criminal que causaron en ellos las quejas de los impíos. Tendrás en su misericordia una confianza saludable, conociendo que la que es madre de Dios, y padeció juntamente con su hijo Jesueristo tantos y tan penosos trabajos para sacarte del cautiverio de Satanas, ningun otro interés puede tener que el de tu misma salvacion. Últimamente, pondrás todos tus esfuerzos en imitar sus virtudes, sin cuyo preciso requisito todo culto le es desagradable, y no puede menos de mirar con indignacion á los que presumen honrarla de otra manera. Pero, ¡0h gran Dios, cuántos engaños, cuánta preocupacion se ve en los fieles sobre una materia tan interesante y delicada! Se juzga neciamente que consiste la devoción en unas meras exterioridades, y se pretende alucinar a María, y aun al mismo Dios, pensando que han de calificar nuestro corazon, y las secretas intenciones de nuestras almas, por una obra exterior que es efecto de la costumbre, El traer un hábito de una religion, ó alguna de sus particulares insignias; el mandarse sentar por hermano de una cofradía ó hermandad dedicada á la Reina de los ángeles; el rezarle sin atencion par ticular, antes bien con una total distraccion, el rosario, el escapulario ó la correa, se tiene vulgarmente por una verdadera devoción a María. Hay muchas personas que llevan tan adelante esta preocupacion, que, confiadas en ella, no temen vivir una vida escandalosa, alimentando al mismo tiempo la necia esperanza de ser gratos a la Virgen santisima, Esto es un error, es un engaño, es una temeridad, y aun se pudier a decir, es una pretension sacrilega. Desengáñate,, Ó cristiano;
 

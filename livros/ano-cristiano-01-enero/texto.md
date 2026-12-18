@@ -140,13 +140,15 @@ No hay cosa mas opuesta a la majestad y á la santidad divina, que la humillacio
 
 ### Punto segundo
 
-\[Las páginas 16 y 17 faltan en el escaneo de la edición de París, 1864; este pasaje, hasta «la víspera de la Circuncision», se tomó de la misma traducción en la edición de Madrid, Gaspar y Roig, 1852.\]
+**\[Las páginas 16 y 17 faltan en el escaneo de la edición de París, 1864; este pasaje, hasta «la víspera de la Circuncision», se tomó de la misma traducción en la edición de Madrid, Gaspar y Roig, 1852.\]**
 
 Considera que es cierto que el Hijo de Dios vino al mundo para salvar á los hombres. Esto es así: ¿pero no es de temer, á vista de nuestras costumbres, que tambien haya venido para perder y para condenar á muchos? ¿No es cosa admirable que, costando tanto á Jesucristo el ser nuestro Salvador, queramos que nada nos cueste á nosotros el salvarnos? A él, solo el nombre de Salvador le cuesta efusion de sangre. ¿Y cuántas lágrimas nos ha costado á nosotros el nombre y la realidad de pecadores? La apariencia, la sombra sola del pecado bastó para que el Padre Eterno no perdonase al Santo de los santos. Y estando nosotros manchados con tantas culpas, ¿vivimos como si no tuviéramos que temer? Aunque Jesucristo fué invariablemente el objeto de las complacencias de su Padre, con todo eso, luego que consintió en parecer pecador, ¿con qué rigor le trató? ¿y á qué vida tan trabajosa no se condenó él mismo? ¡Cosa extraña! Nosotros somos verdaderamente pecadores, y en medio de eso queremos vivir entregados á la delicadeza y al regalo. ¿Cuándo ha de llegar el tiempo en que nuestra penitencia corresponda á nuestras culpas?
 
 No quiso salvarnos nuestro Salvador sino derramando sangre. Pues desengañémonos, que tampoco nos salvaremos jamás sino haciendo penitencia. Formémonos el sistema de conciencia que se nos antoje: nuestra religion nunca tendrá mas que una moral y una misma regla. Los santos no tuvieron otro evangelio que nosotros: ¿y seguimos nosotros las mismas máximas que siguieron ellos? Convienen todos en que la diferencia es enorme: ¿pues qué razon habrá para esperar la misma recompensa? ¿Por caminos tan opuestos se llegará jamás á un mismo término? ¡Error enorme! querer salvarse por medio de una vida que deshonra y persigue al Salvador.
 
 ¡Ah, mi buen Jesus! Es mucho lo que yo os he costado para que me dejeis perder. Conozco, Señor, mis descaminos, y vos mismo veis con qué dolor los detesto. Vos me ofreceis en este dia las primicias de vuestra sangre, y yo no puedo ofreceros sino un corazon usado ya, y desgastado por el amor de las criaturas; pero vos podeis hacer de él un corazon nuevo con vuestra gracia, y un corazon abrasado con el fuego de vuestro amor. Hoy doy principio al año nuevo, y hoy tambien estoy resuelto á dar principio á una nueva vida. Pues vos sois Salvador mio, haced que desde este instante me dedique á trabajar eficazmente en el negocio de mi salvacion.
+
+### Jaculatorias
 
 Ego autem in Domino gaudebo, et exaltabo in Deo Jesu meo. Habac. 3.
 
@@ -160,11 +162,7 @@ Jesus, sed para mí Jesus, y salvadme.
 
 1\. Es muy puesto en razon emplear todo este primer dia del año en el servicio de Dios. Débensele sin duda las primicias del año nuevo. No dejes de confesarte y de comulgar con particular fervor en un dia tan solemne. Asiste á los divinos oficios; visita á Jesucristo en los hospitales, y no dejes de dar tus estrenas ó tu aguinaldo á los pobres. Escoge hoy un santo que sea tu especial protector por todo el año, determinando alguna oracion ó algun obsequio que le hagas cada dia; y pasa lo que restare del presente en ejercicios de piedad y en buenas obras.
 
-2\. Muchas almas devotas practican la utilísima devocion de consagrar á Dios la última y la primera hora de cada año, estando en oracion desde las once hasta la una de la noche en la víspera de la Circuncision.
-
-**\[Faltan en el escaneo las páginas 16 y 17 de la edición impresa.\]**
-
-Allí podemos repasar, como lo aconseja el profeta Isaías, todos los años pasados, y perdidos, en la amargura de nuestro corazon, suplicando fervorosamente al Señor que nos dé gracia para aprovecharnos mejor del que comienza. Este fin y este principio del año empleado tan santamente, no puede menos de producirnos mil bendiciones del cielo.
+2\. Muchas almas devotas practican la utilísima devocion de consagrar á Dios la última y la primera hora de cada año, estando en oracion desde las once hasta la una de la noche en la víspera de la Circuncision. Allí podemos repasar, como lo aconseja el profeta Isaías, todos los años pasados, y perdidos, en la amargura de nuestro corazon, suplicando fervorosamente al Señor que nos dé gracia para aprovecharnos mejor del que comienza. Este fin y este principio del año empleado tan santamente, no puede menos de producirnos mil bendiciones del cielo.
 
 3\. Aquellas personas que no pudieren vacar á estos piadosos ejercicios por la noche, podrán madrugar mas de lo ordinario por la mañana, adelantándose á bendecir al Señor desde que comienza á rayar el dia, que todo debe consagrársele con particular fervor. Rezarán tambien la letanía de la Virgen, por la mañana al fin de la misa, y por la tarde cuando hagan Ja estacion y visita del Sacramento. En levantándose, rezarán el salmo 62 : Deus, Deus metus, ad te de luce vigilo; y es admirable devocion rezarle todas las mañanas al tiempo de vestirse, por ser muy oportuno para aquel tiempo.
 
@@ -293,6 +291,8 @@ Jerusalen, Jerusalen, ¿cuántas veces quise yo congregar tus hijos, como la gal
 ¿Cuántos años te concedi, dice el Señor, para que trabajases en el negocio de tu salvacion? ¿Cuantas veces, durante el largo curso de estos años, quise convertirte, quise ponerte al abrigo contra el rigor de mi justicia, y no quisiste tú? Et noluisti, ¿Quántas veces te solicité, y aun te estreché en estas mismas meditaciones, para que reformases tus costumbres, para que abrazases el partido de la devocion , para que mudases de vida? Esas secretas inspiraciones, esos espantos interiores, esos vivos remordimientos de una conciencia justamente sobresaltada , voces mias eran, tu no les quisiste dar oidos; El moluisti\_ Pues ecce selinguetur domas vestra deserts : Ye aquí que esa tu casa, ese cuerpo que la servido de habitacion á esa ingrata alma, quedara desierto : Ecce sto ad ustium, ef pulso : Diez años, veinte años, treinta años ha que estoy llamando inútilmente a la puerta de tu corazon, y no bas querido abrirme; pues ve aquí que meretiro, y que estásen visperas de perderte para siempre.
 
 Y qué, Señor, ¿será posible que la gracia que me haceis de concederme todavía algunos dias, solo ha de servir para hacer mayor mi desdicha por mi perseveralicia en mis maldades, y que todavía he de dilatar mi conversion para otro año? No, mi Dios, no quiero yo hacer mas resistencia á vuestra gracia; vos me concedeis este año Unicamente para que me convierta; pues yo me quiero convertir sin dilacion, sin reserva. Acabad, Padre de las misericordias, la obra que habeis comenzado. No quiero diferir un momento el entregarme a vos enteramente.
+
+### Jaculatorias
 
 Dizi, nune cepi : hec mutatio dextere Excelsi. Salm. 76. Esto es hecho; ya yo lo heprometido; ahora comienzo, y reconozco que esta gran mudanza es obra del Todopoderoso, Recogitabo tibi omnes anños meos in amaritudine anime mee. Isai. 38.
 
@@ -442,6 +442,8 @@ Ay! ¡y qué dolor en la hora de la muerte cuando llegue a pensar que yo fuí aq
 
 Muérame, Señor, ahora en vuestro amor, sí he de vivir algun tiempo sin amaros. Vos me amais, y todo me convence de vuestra ternura. Esto es hecho; desde este mismo instante comienzo nueva vida, con esperanza de que todo os ha de acreditar mi cterno amor, mi perfecta conversion perpetuamente.
 
+### Jaculatorias
+
 Diz, nunc cepi : hec mulatio dextere Excelsi. Psalm. 6.
 
 Yo comencé tarde á amaros, Señor ; mas ya doy principio, y confieso ser obra de vuestro excelso brazo esta mi conversion.
@@ -569,6 +571,8 @@ Considera que hay circunstancias favorables, hay ciertos modos felices en órden
 ¡Qué ocasion mas favorable para la conversion de Herodes, qué momento mas feliz que el arribo de los Magos! ¡Qué dicha la de este rey , si de buena fe hubiera querido buscar á su Dios y a su Salvador, querle advirtió de su venida, y Jeconvidó para que fuese á visitarle! Tuvo Herodes pensamiento de hacerlo; no cesó Ja gracia de solicitarle interiormente : este es el momento critico de la salvacion. ¿Y esta misma meditacion no sera acaso para alguno este critico mo: mento? Resistió Herodes á la gracia ; despertósele el temor, la ambicion, los vanos zelos de estado ; revolviéronsete todas las pasiones ; ¡ y en qué excesos de impiedad, de furor y crueldad no precipitaron a este tirano! ¡Oqué desdicha eshacer a la gracia resistencia!
 
 Demasiado tiempo ha, Señor, que yo resisto a las que vos: me dispensais benignamente ; eternamente sea bendita vuestra misericordia, porque habeis querido aguardarme lasta este dia. Conozco que tengo necesidad de reformar mis costumbres , de vencer mis pasiones, de arreglar mi vida segun vuestras máximas. Sea siempre, Señor, vuestra gracia mas abundante, porque pretendo no dilatar mi conver sion ni un solo dia.
+
+### Jaculatorias
 
 Paratum cor meum, Deus, paratum cor meum. Psalmo 56. Mi corazon está preparado, Dios mio, mi corazon está preparado a hacer vuestra divina voluntad:
 
@@ -698,6 +702,8 @@ Pues empléense santamente las vigilias, Si estos son “ dias de penitencia y d
 
 Dios mio! uno y otro lo espero de vuestra misericordia ; y pues me habeis hecho la gracia de darme 4 conocer y detestar el error en que he vivido hasta aquí, descuidado de una preparacion tan necesaria ; disponed que al cuidado que desde hoy en adelante he de aplicar para celebrar con devocion las fiestas de la Iglesia, corresponda el solemnizarlas segun el espíritu de vuestra divina intencion, logrando de esa manera que estos dias grandes sean para mí dias de bendicion y de salud. —
 
+### Jaculatorias
+
 Hodig scietis quia ventet Dominus , et mane videbitis gloriam ejus. Exod. 16.
 
 Hoy sabrás que ha de venir el Scñor, y mañana te manifestará su gloria.
@@ -784,6 +790,8 @@ Levántate, Jerusalen, recibe laluz; porque ha venido tuluz, y la gloria del Se�
 
 « Isaías fué hijo Ce Améús, de sangre real, y el primero en el órden de los profetas. Comenzó á profetizar en tiempo de Osias, rey de Judá , hácia el año de la creacion del mundo 3279 , setecientos U ochocientos años antes del nacimiento de Jesucristo, cuyo retrato y cuya historia profética refiere con clari- » dad y con precision. Continuó en profetizar hasta el » reinado de Manasés , que, no pudiendo sufrirlas jus- » tas reprensiones de este santo profeta, le mandó » serrar en dos partes con una sierra de madera. » Murió de edad de 430 años, pocos meses menos, » segun la opinion mas comun. »
 
+### Reflexiones
+
 Muy ciego está el que no ve en la mitad del dia. Tal esla suerte de todos los que estan fuera del gremio de la santa Iglesia. Que se viese con escasez, Ó que nada se viese antes de descubrirse el divino sol de jus- . ticia, no era maravilla; pero despues que amaneció el mas claro dia; despues que la luz de la fe ilaminó todo el universo, despues que brilla en el mundo la gloria del Salvador, proseguir en un profundo sueño, en un fatal letargo, no abrir los ojos al golpe de tanta claridad, ó tenerlos medio abiertos, no dejarse persuadir de unas verdades tan grandes, no levan-= tarse jamás del polvo, arrastrar siempre por la tierra: ¡que estado mas lamentable, ni mas digno de temerse!
 
 Fuera de la iglesia católica todo es error. ¡Que dicha nacer y morir dentro del seno de Ja santa Iglesia! ¡Mi Dios, cuanto acreditan la verdad de nuestra reli= g10n, cuanto ensalzan vuestra gloria, tantas naciones barbaras y fieras hamilladas á los piés de Jesucristo, tantosmonarcasrendidos á los abatimientos dela cruz! ¿Pero que impresion hace en riosotros un motivo tan poderoso de credibilidad? ¿Corresponden nuestras costumbres á lo que creemos por la fe?
@@ -827,6 +835,8 @@ Pero ¿con que favores, con que dones sobrenaturales enriqueció el Salvador el 
 Tambien fueron objeto de su veneracion la santisima Virgen y san José. Ninguno puede henrar al hijo, que ho tenga amor y devocion á la madre. ¡Mi Dios! ¡y que gran dicha es hallaros! ¡Con que felicidades se encuentra el alma que sinceramente os busca! No hay ya que admirarse de que no hubiese hecho fuerza a los Magos para dejar de reconocer por Dios al que veian en tan humilde figura, ni la oscuridad del lugar, ni la pobreza de las personas, porque la fe lo suplia todo. ¿Y qué es sino falta de fe nuestra insensibilidad a vista de nuestros mas sagrados misterios?
 
 ¡Ah mi dulce Salvador, que lecciones tan importantes, que ejemplos tan eficaces encuentro en vuestros primeros adoradores! ¡Es posible que, porque yo os puedo encontrar a menos costa, os busque con menos cuidado, os adore con menos respeto, y 0s rinda mi veneracion mas raras veces! Esto es lo que hasta aqui he practicado, y esto es lo que desde ahora comienzo á detestar intimamente, resuelto á daros mas culto en adelante, con mayor frecuencia, y a adoraros en espíritu y en verdad lo restante de mis dias. -
+
+### Jaculatorias
 
 Omnis terra adoret te, el psallat tibi. Salm. 65. Adórete, Señor, y bendigate por siempre jamás toda la tierra.
 
@@ -934,6 +944,8 @@ Adoremos los abatimientos de nuestro divino Salvador; pero avergoncémonos , cor
 
 ¡ Ah Señor, y qué vanidad tan necia esla mia! He pecado, y no quiero parecer pecador, Testigo scis de mi arrepentimiento; haced que con el socorro de vuestra divina gracía sca sincero. Muchas veces be sido humillado sin ser humilde. Ayudadme, Señor, para que sea humilde siempre que fuere humillado,
 
+### Jaculatorias
+
 Magnus Dominus, et laudabilis nimis. Salm. 43. Grande e el Señor, y digno de ser infinitamente alabado. Ty es ipse Rex meus et Deus meus. Salm. 43. Vos , Señor, sois mi Rey, y sois mi Dios.
 
 ### Propósitos
@@ -1010,6 +1022,8 @@ En Metz, san Paciente , obispo.
 
 En Alemania, hacia los confines de la Baviera, de la Carintia y del Austria, san Severino, abad, que predicó el Evangelio a los pueblos de esta comarca , conocida otro tiempo con el nombre de Nórica, y fué llamado su apóstol. Su cuerpo milagrosamente llevado a Luculano, cerca de Nápoles, fué de aili trasladado al monasterio que lleva su nombre.
 
+### Reflexiones
+
 Cubriráase la tierra de tinieblas , y los preblos de una densa oscuridad. Demasiadamente se habia cumplido esta funesta profecía en las espesas tinieblas de la idolatria, que cubrian casi todo el universo cuando. nació el Salvador. Este Sol de justicia disipó aquellas horribles tinieblas y aquella noche oscura por medio desu claridad, Pero ¿con cuánta razon se podrá decir, no ya de los gentiles, sino de los cristianos de nues- . tros tiempos, que muchos, y aun los mas, han apagado las luces de la fe, metiéndose voluntariemente en las tinieblas del espiritu y del corazon, por el desórden, por la corrupcion del uno y del otro? Des- . terráronse las supersticiones del paganismo ; pero ¿qué importa, si ocuparon su lugar las perniciosas máximas del mundo? A la corrupcion de las costumbres presto se sigue la falta de religion. Un corazon desarreglado llena el alma de espesisimas tinieblas, Toda herejía, todo cisma tuvo principio en algun desórden, en algun vicio, ¿ Y no se podrá decir que las alegrías mundanas, las profanas diversiones se han hecho el dia de hoy como el ídolo de la mayor parte de los cristianos? Casi todos sus votos se consagran a esta especie de divinidad, No hay gusto, no hay inclinacion sino 4 sus fiestas, 4 sus sacrificios.
 
 Ya no son las diver siones del mundo entretenimientos de la decencia y de la razon. Son ejercicios de fatiga, en que las pasiones se burlan de nosotros, persuadiendonos á su antojo todo cuanto las lisonjea. Ya no se busca la diversion para desahogo del ánimo; búscase para entretener la ociosidad , búscase como por ocupacion principal, segun las inclinaciones de un corazon inconstante , con el cual se juegan las mismas diversiones. Si no sigamos, con la consideracion, la vida lastimosa de la mayor parte de los mundanos, y veamos lo que nos representa.
@@ -1034,7 +1048,7 @@ Haz reflexion á lo que pasó con los Magos. Buscan á Dios, y le buscan de buen
 
 ### Punto segundo
 
-\[Las páginas 124 y 125 faltan en el escaneo de la edición de París, 1864; este pasaje, hasta «¿será menester otro motivo?», se tomó de la misma traducción en la edición de Madrid, Gaspar y Roig, 1852.\]
+**\[Las páginas 124 y 125 faltan en el escaneo de la edición de París, 1864; este pasaje, hasta «¿será menester otro motivo?», se tomó de la misma traducción en la edición de Madrid, Gaspar y Roig, 1852.\]**
 
 Considera con qué bondad provee el Señor las netesidades de todos los que le sirven. ¡Qué maravillas no hizo en favor de su pueblo á la salida de Egipto! Todas fueron figuras de lo que está haciendo cada dia con sus fieles siervos. Pocos hay que en el discurso de su vida no hayan experimentado cien pequeños milagros de la divina Providencia. Seamos nosotros pueblo suyo, y experimentaremos que él es nuestro Dios.
 
@@ -1043,6 +1057,8 @@ Considera con qué bondad provee el Señor las netesidades de todos los que le s
 Nuestros arbitrios humanos, nuestras medidas, nuestra aparente prudencia, muchísimas veces solo sirven para desconcertar la economía de la Providencia, y son obstáculos á los designios de Dios. Otros sirvientes menos dóciles quizá hubieran pensado que no era buen medio para tener vino llenar las vasijas de agua. Amemos á Dios; obedezcámosle; tengamos una tierna devocion con la santísima Vírgen, y siempre será eficaz nuestra confianza.
 
 ¡Oh mi Dios, y qué lástima se debe tener de los que os sirven mal y os aman poco! El dolor que siento de haberos servido tan mal hasta aquí, sea, mi buen Jesus, sea fiador del deseo que tengo de amaros en adelante sin reserva. Vos, Señor, conoceis todas mis necesidades. Vírgen santa, dulcísima Madre mia, mejor que yo sabeis lo que mas he menester. Ya me parece que mi confianza me está asegurando el socorro.
+
+### Jaculatorias
 
 Dominus protector vitæ meæ, á quo trepidabo? Salm. 26.
 
@@ -1055,8 +1071,6 @@ El Señor me gobierna, y nada me faltará.
 ### Propósitos
 
 1\. Infórmate si en tu parroquia hay alguna familia honrada que esté en necesidad, ó algun pobre enfermo, y no dejes de socorrer sus necesidades espirituales y temporales, visitándole, consolándole con tus palabras, y aliviándole con tus limosnas. Para alentarte á cumplir con tu obligacion en este punto, ten presente la caridad de Jesucristo al tiempo de ejercitar la tuya. Acuérdate que, cuando socorres al pobre, al mismo Cristo socorres. De verdad os digo, que siempre que hiciéreis todas estas cosas con estos pequeñuelos que veis aquí, conmigo mismo las haceis. ¿Qué cosa mas clara ni mas precisa? Es decir que, hablando en todo rigor, cuando socorres á esa familia honrada, cuando visitas á ese pobre enfermo, no es el enfermo ni la familia, sino el mismo Cristo, á quien das esa limosna, á quien haces ese servicio. ¡Y es posible que á vista de esto haya pobres entre los cristianos! ¡Es posible que haya personas abandonadas, olvidadas en sus necesidades, viviendo en medio de los fieles! Hé aquí una cosa que apenas es fácil comprenderla. Jesucristo te pide esa limosna, y te la pide para sí mismo; ¿será menester otro motivo?
-
-**\[Faltan en el escaneo las páginas 124 y 125 de la edición impresa.\]**
 
 2\. Examina si cuidas como debes de tus criados y de tu familia, si velas sobre sus costumbres y sobre su salvacion, y siles das tiempo y lugar para que ellos tambien atiendan á ella. ¿Tienes cuidado de que sirvañ bien a Dios los que te sirven á ti? Si quieres que Dios te provea á ti en tus necesidades, provee tú en las suyas á los que te sirven; págalos exactamente sus salarios, y liaz lo mismo con todos los oficiales que trabajan para ti. No dejes pasar el dia sin haber cumplido con esta indispensable obligacion.
 
@@ -1196,6 +1210,8 @@ No hay sombra de razon que pueda jamás autorizar tan indigna preferencia. ¿Qu�
 
 Señor, Señor, y ¡ qué ingratos que somos! ¡Pero cuánta es vuestra infinita bondad en sufrir mi iniquidad y mi malicia ! Mil veces os he pospuesto álas cria: turas; millares de veces yo mismo me he preferido 4 YOS. Confieso mi maldad, detéstola, abominola. De hoy en adelante ninguna cosa os disputará el lugar. en mi corazon ; no os haré el agravio de admitir otra concurrencia. Penas, ternuras, pérdida de bienes, complacencias, intereses , todo lo sacrificaré a vuestra voluntad, hasta mi propia vida. Vos sois el Dios de mi corazon, y mi corazon sera desde este punto segun el corazon de Dios. Amen.
 
+### Jaculatorias
+
 Omnia ossa mea dicent : Domine; a quis similis tib?: Salm. 34. Mi corazon , mi espíritu, mi alma, hasta mis mismos huesos, de hoy en adelante dirán en su lenguaje: ¡ Ah Señor! ¿y quién es semejante á Vos?
 
 ¿Quid mihi est in celo, et d te quid volui super terrom? ¿Qué puedo yo desear en el cielo ni enla tierra fuer de vos , Dios mio?
@@ -1329,6 +1345,8 @@ tiempo tendremos para emprender esta jornada con menos incomodidad ; la estrella
 Encubrióseles la estrella por algun tiempo; mas no por eso quedaron sin auxilios y socorros. Siempre hay libros espirituales y devotos, nunca falta la luz de los directores prudentes y zelosos. En medio del tamulto, del bullicio del mundo, son poco frecuentes, son muy raras las gracias extraordinarias y sensibles; debilitanse mucho cuando nos paramos dentro de él; pero en saliendo del bullicio y del tumulto, vuelve a descubrirse la estrella, y con ella el consuelo y la alegría. ¡Dichosa el alma que es constantemente fiel á la gracia! ¡Qué consuelo haber sido mas fiel que otros en seguir la estrella cuando se logra la dicha de haber encontrado aJesucristo! Esta es la suerte de todos los que le buscan con valor, con constancia y con fidelidad. :
 
 No mireis, Señor, a mis pasadas ingratitudes; brille de nuevo la luz de vuestra gracia, que determinado estoy á no ser mas infiel a ella. Mandadme , Señor, cuanto fuere de vuestro agrado, que pronto estoy con el socorro de vuestra gracia á cumplir exactamente todo cuanto me mandareis.
+
+### Jaculatorias
 
 Loquere , Domine , quia audit servus tuus. 1 Reg. Hablad, Señor, que vuestro siervo oye.
 
@@ -1468,6 +1486,8 @@ Caminad, dice el Salvador, mientras os alumbra la luz, no sea que despues os coj
 
 Señor, no os enojeis, no os retireis de mi por mis continuas infidelidades. Efecto es de vuestra divina gracia el vivo arrepentimiento que ya siento. Aumentad esta gracia, que en vuestra misericordia espero no ha de hallar mas resistencia, y que ya no me ha de solicitar en vano como hasta aqui.
 
+### Jaculatorias
+
 Surgam , et ibo ad Patrem meum. Luc. cap. 14. cspertaró en fin de este profundo letargo : levantareme, y volaré á vos, Dios mio, que sois mi padre.
 
 \_Vocabis me, et ego respondebo tibi. Job, cap. 14.
@@ -1581,6 +1601,8 @@ Gran motivo tenian los Magos para volver por el mismo camino en virtud de las in
 Muchos se contentan con ir á ver al niño recien nacido, y á ofrecer sus obsequios á Maria; pero todo se reduce a cumplimientos y á buenas palabras. ¿Cuántas veces nos portamos de esta manera con el mismo Jesucristo? Presentamonos á él en la misa , en la comunion: ¿ y á qué se reducen nuestras oraciones? A palabras , y no mas, ¿Hay muchos que al venir de confesar y de comulgar vuelvan por otro camino? Cuando los ejercicios espirituales, cuando la frecuencia de sacramentos, cuando la misma devocion no nos hace mejores; mala señal, mala señal.
 
 No permitais, Señor, que haga yo inútilmente estas reflexiones. Demasiado he abusado hasta aquí de vuestra gracia; bendito seais para siempre por la que ahora me haceis. Resuelto estoy á mudar de camino, mudando de vida. Haced que sea fruto de esta medifacion mi conversion verdadera.
+
+### Jaculatorias
 
 Tias tuas , Domine, demonstra mihi : et semitas fuas edoce me. Salm. 24. Mostradme, Señor, tus sendas y tus caminos, que de hoy en mas no quiero seguir otras,
 
@@ -1746,6 +1768,8 @@ Si Baal es vuestro dios, dice el profeta , ¿qué haceis? ¿en qué os detencis?
 
 ¡Oh! ¡qué reprensiones tan sangrientas me estan ahora dando mi razon y mi fe! Yo os reconocia por mi Dios y por mi Señor, ¡ó dulce Jesus mio! ¿pues cómo he podido ser tan ciego, tan ingrato, tan indócil? En este momento cesa mi indocilidad, ¡ó mi divino Salvador! No seréis solamente el Dios de mi espíritu por una fe especulativa y estéril; de hoy en adelante convencerán mis acciones que sois verdaderamente el bios de mi corazon.
 
+### Jaculatorias
+
 Deus cordis mei, et pars mea Deus in eternum. Salmo 79. Vos sois el Dios de mi corazon, y eternamente seréis mi tesoro y mi rica herencia,
 
 Nos credidimus , el coqnovimus, quia tu es Christus, Pilius Dei vivi. Juan 6.
@@ -1851,6 +1875,8 @@ Propitiaberis peccato meo ; multum est enim.
 ¡O mi Dios, y cuánta verdad es que mi poca confanza prueba con evidencia mi poca fe \* ¿Pues porqué he de extrañar yo el verme cercadu de tantos trabajos, el que sean poco oidas mis oraciones y el que viva tanto tiempo en tanta necesidad? Saldre, saldré de esta miseria por vuestra misericordia, ¡ó Señor mio! ¡ó Salvador mio! ¡ ó amoroso Padre mio! Toda mi confianza la pondré en Vos; y fuera de Vos, ¿en quién podré yo colocarla ? Aunque sea tan indigno de vuestra gracia, aunque me presente tan lleno de culpas a vuestros divinos ojos, vuestro dulce, vuestro sagrado Nombre me alienta y me asegura.
 
 Pecador soy, yo lo confieso; pero vos, mi Jesus, vos " sois mi Salvador, vos sois mi Dios.
+
+### Jaculatorias
 
 In te, Domine, speravi, non confundar in eternum. Salm. 30. Toda mi confianza la he puesto en Jesucristo; seguro estoy de que jamás me engañara mi confianza.
 
@@ -1996,6 +2022,8 @@ Pregunto : ¿ochenta años vividos en el servicio del mundo causarán en la hora
 
 No quiero yo aumentar el número de los desdichados. Convencido estoy, Señor, de que solo en vuestro servicio puede encontrarse la verdadera felicidad. Así no quiero otro señor niotro amo ; de hoy en adelante todo mi gusto, todo mi placer será serviros,
 
+### Jaculatorias
+
 Quam magna multitudo dulcedinis tue , Domine, quam abscondisti timentibus te! Salm. 30. ¡ O Señor, y cuanta dulzura haceis gustar á los que os sirven y os temen! Melior est dies una in atriis tuis super millia. Sam. 83,
 
 Un solo dia pasado en el servicio de Dios es mejor que mil años entre los gustos del mundo.
@@ -2124,9 +2152,13 @@ El rico avariento es sepultado en el infierno, el mendigo, el leproso Lazaro pas
 
 ¡Divino Salvador mio, mucho te he costado yo para que me dejes perder ! Confieso con un vivo dolor que lo tengo bien merecido , y que mi perdida será acaso inevitable si desde este mismo punto no trabajo en el negocio de mi salvacion mejor que lo que he trabajado hasta aqui. Pero esto es hecho, Señor; tomado esta mi partido. Desde este momento sera mi salvacion el objelo de todos mis cuidados, de todos mis deseos, de toda mi aplicacion. Este es mi único negocio : no quiero aplicarme á otro de hoy en adelante; porque, hablando propiamente, tampoco tengo otro negocio que masme importe ; y asi estesolo ha de llevar todes mis desvelos. Porro unum est necessarium,
 
+### Jaculatorias
+
 Quid prodest homini, sí mundum universum lucretur , anime vero sue detrimentum patiatur? Matth. 16. ¿De qué me aprovechara ganar todo el mundo, si yo me pierdo?
 
 Quam dabit homo commutationem pro anima sua? Matth. 16. ¿Qué equivalente puede haber que valga la salvacion de mialma?
+
+### Propósitos
 
 1\. Renueva cada dia al levantarte de la cama esta jaculatoria, y cuando vas á emplearte en lo que corresponde a tu ministerio, cuando comienzas alguna accion, cuando das principio á alguna obra, repite muchas veces: Quid prodest homini, si mundum universum lucretur , anime vero sue detrimentum patiatur? ¿De qué me servira todo esto si no trabajo para mi salvacion? Este es un ejercicio utilisimo y muy conveniente á todo género de personas.
 
@@ -2207,6 +2239,8 @@ Considera que para corresponder á las inspiraciones con que Dios te llama , es 
 Por el Contrario, cuando puedes contar seguramente con los. designios de la bondad de Dios para salvarte : cuando reflexionas que tu Dios te amó desde la eternidad; que te ama ahora , y que atiende á todas tus necesidades; que te mira con la mayor ternura, que te da sus brazos, te llama, te busca, te previene, te manifiesta todos sus caminos, y te ofrece sinceramente todos los medios de salvarte, ¿no sientes dentro de tí mismo un ánimo, un vigor fuerte para emprenderlo todo, para ejecutarlo todo por su amor? ¿Podras entonces dejar de amar á un Dios que te ha amado desde el principio, que te ama todavía y quiere amarte para siempre? Redoblarás entonces tus esfuerzos , porque sabes que no han de ser infructuosos; aumentarás tus virtudes y tus merecimientos, porque sabes que sirves a un Señor que todo te lo ha de premiar con abundancia. Regularmente ama el hombre cuando conoce bien que es amado. Si llegas á conocer hasta qué punto te ama Dios, tú le amarás a proporcion : si le amas, cumples con toda su ley santa; y si la cumples, tienes infaliblemente asegurada tu salud eterna.
 
 Sin embargo, has de advertir que te manda el após- tol que obres tu salud con miedo y con temor. Es verdad ; pero debes temblar de ti mismo; debes desconfiar, no de Dios,sino de tí mismo; debes temer , no las disposiciones de Dios,sino las tuyas. Dios es la misma bondad, y si le experimentas severo é irritado contra tí, es porque tú le pones las armas en las manos, porque te dejas vencer de las pasiones, porque fomentas dentro de ti mismo esa rebelion continua que hace la carne contra el espíritu, porque quieres conciliar á Dios con Belial, por eso te falta muchas veces Ja fuerza necesaria para resistir y ven- 'cer. Debes portarte contigo mismo como con un enemigo que tuvieras siempre á tu lado, y que no pensase " jamás sino en-os medios de perderte. ¡Con cuánto recelo vivirias! ¡ qué diligencias no harias para precaverte! Pues no ereas que conservaras largo tiempo la gracia, mientras no aprendas á aborrecerte, y combatir contra ti mismo. Por eso te dice Jesucristo que el que aborrece su propia alma en esta vida, la salvará para la eterna. ¡O mi Dios! ¿será posible que empeñándoos por mi bien, como si en esto consistiese vuestra gloria, haya de ser yo tan ingrato que no vaya tras Vos y siga vuestras pisadas? No permitais , Señor , que yo me haga sordo á vuestras divinas voces. Suene vuestra voz en mis oidos, y llenad mi alma de vuestra fortaleza, para que jamás resista á vuestros llamamientos.
+
+### Jaculatorias
 
 Ecce ego, quia vocasti me. 1. Neg. 3. Vedme aquí, Señor ; pues me habeis llamado.
 
@@ -2336,6 +2370,8 @@ solaba alos que lloraban porque le perdian, Muere con tanto consuelo, -que la al
 
 Dulcisimo Jesus mio, preservadme de esta desgra- “cia. No, Señor; no habeis dilatado tanto tiempo vuestra venida sino para darine lugar á que me disponga, á que me prevenga para recibiros. Bendita sea eternamente vuestra piedad, Padre de las misericordias. No, no abusaré ya mas de esta singularisima gracia; desde hoy en adelante quiero vivir como siervo que en todas las horas os aguarda.
 
+### Jaculatorias
+
 Stulte, hac nocte animam tuam repetunt áte: que autem perasti, cujus erunt ? Luc. 12.
 
 ¡ Gran locura el no pensar en la muerte! Esta noche , este día puede ser el último de mi vida, y todo lo que con tanto afan he amontonado ¿de quién será despues?
@@ -2447,6 +2483,8 @@ La fe es una luz sobrenatural, y solamente los que estan ¡luminados de ella exc
 Una fe viva no está largo tiempo sin recompensa. Bienaventurado eres , Simon , hijo de Jona, porque no te lo reveló la carne y la sangre. El Padre celestial es el que comunica esta luz sobrenatural con abundancia; ¿ pero hará mucha impresion en una alma arrastrada de los apetitos de la carne, enun corazon esclavo de las pasiones y en un espíritu-mandado por los senti dos? La confesión que hizo san Pedro le mereció la augusta cualidad de vicario de Jesucristo. Nuestra poca fe nos hace siervos mútiles. Tengamos una viva y generosa, y haremos milagros con ella.
 
 Confieso , Salvador mio Jesucristo , que vos sois mi Salvador y mi Dios, De aquí adelante será mi conducta la fiadora de mi fe. Poco os he amado ; mal os he servido, porque hasta aquí solo he tenido una fe lánguida. Dadme una fe llena y generosa, y aumentad cada dia esta mi fe.
+
+### Jaculatorias
 
 Tu es Christus , filius Dei vivi, Matth, 46. Tú eres Cristo, hijo de Dios vivo,
 
@@ -2565,6 +2603,8 @@ Compon estas ideas de inocencia , de modestia , de perfeccion cristiana , compó
 Rey era san Canuto, y no creyó que por serlo estaba dispensado de las máximas de Jesucristo, Tan mortificada , tan penitente fué su vida en la elevacion del trono como pudiera ser la de un anacoreta en la os- - curidad del desierto. Los ayunos y la maceracion dél cuerpo se acabaron cuando se acabó la vida. ¿Si pensaria el santo que hacia demasiado en lo que hacia? ¿Y si habra alguno tan atrevido que le tenga por imprudente en lo que hizo? Caminó por el camino por donde fué Jesucristo. ¿Por ventura se nos ha descubierto á los demás otro sendero? Ciertamente no nos atreveremos a decir que vamos por donde fueron los santos. ¡ Pues qué error, qué locura es pensar arribar al mismo término por caminos tan opuestos! ¿Cuándo discurriremos en punto de religion y en el negocio de nuestra salvacion eterná como discurri imos en todos los demás negocios?
 
 Desde este instante. Dios mio, desde este instante, penetrado de tan terribles verdades , siento un vivisimo dolor de haber vivido descaminado por tanto tiempo : sí, divino Salvador mio; sí, persuadido estoy a que es menester evitar estas fiestas mundanas, estas falsas alegrías. Convengo en que la vida del cristiano debe ser una vida de mortificacion y de cruz. Bien sé que ni mis ideas ni mis errores mudarán jamás este sistema. Ni yo quiero seguir otro, confiado en vuestra divina gracia, y esperándolo todo de vuestra infinita bondad,
+
+### Jaculatorias
 
 Qui sunt Christi , carnem suam crucifierunt cum vitiis , el concupiscentiis. Ad Gal. 5 Los que son de Jesucristo, ¿cómo pueden vivir sin crucificar su carne con todas sus pasiones y con todos sus desordenados deseos?
 
@@ -2698,6 +2738,8 @@ San Sebastian era caballero; habiale hecho capitan de sus guardias el emperador;
 
 No permitais , Señor, que estas reflexiones que por vuestra misericordia hago hoy para convertirme; sirvan algun dia para mi mayor condenacion. Vuestras máximas son santas, son verdaderas; y yo os prometo no seguir otras jamás. De hoy en adelante seran la regla de mi conducta, así como son-c! objeto de mi fe,
 
+### Jaculatorias
+
 Si quid patimini propter justitiam, beali. Petri 3. Seréis bienaventurados, si padeceis alguna cosa a por la justicia,
 
 Que autem eonventio Christi ad Belial: Aut que societas Jueis ad tencbras? UT. Ad Corinth. 6. ¿Qué semejanza hay entre Cristo y Belial? 0 ¿qué union puede haber entre1a luz y las tinieblas?
@@ -2816,11 +2858,15 @@ Las virgenes necias no por eso dejaban de ser virgenes; y si fueron condenadas, 
 
 Señor, aunque estoy persuadido, aunque estoy convencido de lo que debo hacer, nada puedo sin vuestra divina gracia. Yo os la pido, ; ¡6 dulce Jesus mio! resuelto á dar principio desde este mismo momento al estudio de la sabiduria cristiana, que consiste en trabajar eficazmente y sin tardanza en el negocio de mi eterna salvacion.
 
+### Jaculatorias
+
 Da mihi, Domine, sedium tuarum assistricem sapientiam. Sapient..9.
 
 Dame, Señor, aquella verdadera sabiduria que desciende de vos; aquella que os hace perpétua compañía en vuestro trono,
 
 Plenitudo sapientice-est timere Deum. Eccl. 4. Toda la sabiduría consiste en temer y en servir á Dios,
+
+### Propósitos
 
 4\. Forma un concepto cabal de la verdadera sabi-. duría, y está plenamente convencido á que solo son verdaderamente sahios los que saben salvarse. Para esto de aqui adelante no fe has de gobernar por otro principio; y cuando te hayas de empenar en alguna cosa, cuando hayas de emprender algun negocio serio, cuando hayas de parecer hombre prudente en el mundo, nunca dejes de preguntarte a tí mismo : Y bien, ¿qué parte tiene en esto mi salvacion? ¿qué interesa la Religion en esta empresa, en este negocio, en este empeño?
 
@@ -2923,6 +2969,8 @@ Diráas acaso que no tienes ánimo para resolverte á causa de tu mucha flaqueza
 Dí, si, que eres flaco , débil y miserable ; pero dílo con espiritu de compuncion , de humildad y de oracion. Asi lo dijeron y debieron decirlo todos los santos; mas no por eso creyeron que debian dejar de trabajar incesantemente en la obra de su salud. No contaria hoy la Iglesia entre sus hijos á los martires, si estos no hubieran contado sino con sus fuerzas para serlo. ¿Qué cosa mas horrible que la muerte acompañada de hogueras , garfios, ruedas \> hores y cuchillos? ¿ Tendrias tu valor, no solo para presentarte intrépido á morir en medio de los mas crueles suplicios, sino para burlarte de ellos, para alegrarte padeciéndolos, y entonar himnos de alabanza á vista de los horrores de la muerte? ¿ Y eran por ventura de otra naturaleza que tú, mil débiles ancianos, mil tiernas y delicadas doncellas, que dieron generalmente la vida en defensa de las mismas verdades que te precias de creer? La gracia de Jesucristo es la que ha obrado tantas maravillas : esta no te faltaria si procurases pedirla y cultivarla con iguales disposiciones.
 
 ¡ Mi buen Dios, de cuantas gracias vuestras me he privado por mi poca resolucion y mucha cobardía en serviros \| ¡ qué progresos no pudiera yo haber hecho en el camino de mi salvacion si hubiera confiado mas en vuestro auxilio y desconfiado menos de mis fuerzas! Dueño dulcisimo de ni alma, pues la habeis redimido para que fuese vuestra eternamente, dadme una gracia poderosa, eficaz, omnipotente, que triunfe de toda mi tibieza y me llene de la fuerza de vuestro espíritu.
+
+### Jaculatorias
 
 Inclina cor meum, Deus , in testimonia tua. Salm. 148. Inclinad, Señor, por vuestra gracia mi corazon ála observancia de vuestros mandamientos.
 
@@ -3027,6 +3075,8 @@ Las desgracias, las persecuciones, las enferme: tdades, la pobreza, hasta la ini
 Pocos santos hay que no deban, por decirlo así, á las persecuciones, á las adversidades, a los trabajos, algun grado por lo meños de su elevacion en el cielo. ¿Qué no debieron los mártires á los suplicios? Vuestros parientes; vuestros amigos , dice el Salvador, os perseguirám, más Ro por cso seréis menos dichosos; porque toda la malicia y toda la rabia de los tiranos no podrá arrancaros un solo cabello de la cabeza. Quien está en gracia de Dios, el que es querido de Dios, ¿qué tiene que temer? Grande error reputar el odio del mundo como mal, -cuando todo el odio del mundo es porque se quiere amar y servir á Dios. ¿Cuantos favores, cuántos ventajosos partidos ofreció el mundo á san Vicente para pervertirle? ¿qué crueles tormentos no padeció , porque despreció sus engañosas promesas? ¿con qué valor se burló este insigne santo así de los tormentos como de los halagos del tirano? Antes bien los mayores halagos fueron para él los mas intolerables tormentos. Perdió la vida por no perder la amistad de Dios. ¿Cuándo ha de llegar el tiempo de que nosotros pensemos de la misma manera? ¿cuándo hemos de dis- . currir sobre los mismos principios? ¿Tiénese el dia de hoy al pecado por el mayor mal de todos los males? ¿tiénenle siquiera por mal aquellos y aquellas que hacen vanidad de cometerle? Llamanse malesuna perdida de intereses, una afliccion, una persecucion , una desgracia , que suelen ser principio de mil bendiciones, segun los amorosos designios de la divina providencia. ¿Pero se considera al pecado como gran mal cuando se discurre que puede ser medio conducente para hacer fortuna?
 
 ¡En qué ceguedad he vivido yo hasta aquí, Dios mio! Perdonadme, Señor, y oidbenigno mi humilde súplica. Haced que padezca todos los tormentos, hacedme sufrir todos los males de esta vida antes que cometer jamás un solo pecado.
+
+### Jaculatorias
 
 Ye vobis, viri impit, qui dercliquistis legem Domini. Eccl, 4 ¡Ay de vosotros, hombres ¡ imbios, que abandonasteis la ley de vuestro Dios y Señor !
 
@@ -3236,6 +3286,8 @@ Desengáñate , pues, y cree firmemente que lavirtud, la honestidad y la decenci
 
 ¡ Cuándo haré, Dios mio, el aprecio que debo del . verdadero mérito, de Ja santa libertad de hijo vuestro que me mereció mi Redentor , y despreciaré altamente estas ilusiones de vanidad con que el mundo me deslumbra! ¡Cuando lograré revestirme de la estola de justicia que haga á mi alma vistosa y agradable á vuestros ojos, y me desnudaré del hombre viejo que todo es corrupcion y vanidar!
 
+### Jaculatorias
+
 Averte oculos meos, ne videant vanitatem. Salm. 118, Apartad , Señor, mis ojos de la vanidad del mundo.
 
 Tu scis quod abominer signum superdie el glorie mee, quod est super caput meum. Esth. 44. Sabeis, Señor, que ahomino esta señal de soberbia y de vanidad que llevo sobre mi cabeza.
@@ -3355,6 +3407,8 @@ Considera en qué grosero, en qué pernicioso error incurriria una persona que o
 \$1 se coteja nuestra conducía con la de los santo: mártires, ¿quién no dira que tuvieron otro Evangelio? Digámoslo mejor : el Evangelio es el mismo; y por lo mismo que io es, no puede haber mayor extravagancia que lisonjearnos de ser discípulos de un mismo Macstro, y de seguir la misma doctrina cuando las costumbres son tan diferentes, Si paso los dias en las diversiones y en los entretenimientos; si solo ando tras lo que lisonjea los sentidos y halaga la concupiscencia; si fomento las pasiones y me dejo arrastrar de ellas; si toda mi ocupacion es satisfacer el amor propio; ¿podré é decir que sirvo áun mismo Señor, y que obedezco a utia misma ley que los santos mártires? ¿Y quérazontendrépara esperar la misma recompensa? Una mujer que vive entre la delicadeza y cntre el regalo, ¿togrará la misma bienaventuranza que santa Inés? Un hombre que solo ama sus gustos y sus placeres, ¿podrá racionalmente esperar la misma gloria que san Timotéo?
 
 Vos , Señor, me mándais que me aborrezca. Y con efecto, ¿tengo yo mayor enemigo de mi verdadero bicn que á mí mismo? ¿Pues qué odio mas justo? ¿No es amarme verdaderamente el aborrecerme de esta manera? Dadme, Señor, este santo odia de la carne y sangre, este odio saludable de mi mismo. No permitais olvide jamás que no es digno de Vos aquel que amaá otra cosa que á Vos.
+
+### Jaculatorias
 
 Sponsus sanguinum tu mihi es. Exod. 4. Señor, no podré amaros ni serviros, si no me abrazo, si no me desposo con vuestra cruz, si no me aborrezco por amaros á Vos solo.
 
@@ -3482,6 +3536,8 @@ AE: s ¿ practicar todas las virtudes cristianas. Conversion ociosa , conversion
 
 Reconozco, Dios mio, y confieso con el mas vivo dolor de mi corazon, que hasta ahora no me he convertido por mas que vos me habeis solicitado tanto para que me convirtiese ; pero al presente, que por, vuestra gracia estoy sinceramente resuelto á mi conversion, quiero desde luego daros pruebas verdaderas de que es efectiva y sincera, siendo fiel en serviros, fervoroso en amaros, regular y exacto en todo lo que sea obedeceros.
 
+### Jaculatorias
+
 Loquere, Domine , quia audit servus tuus, 1. Reg. 3, Hablad , Señor, que vuestro siervo oye.
 
 Domine, ¿ quid me vis facere? Act. 9. Señor, ¿qué quereis que haga?
@@ -3598,6 +3654,8 @@ Considera que las penas del infierno no solamente son universales; excesivas, in
 
 Supongamos que un pecador está condenado á arder en el infierno hasta que una hormiga traslade al mar toda la arena que hay en la orilla, viniendo una sola vez de mil en mil años, y conduciendo cada vez un solo grano : ¡santo Dios! desde que Cain está en el infierno no hubiera llevado mas que seis 0 siete granos este animalillo : ¿y qué seria si aquel infeliz hubiése de padecer hasta que esta hormiga trasportase , no solo tada la arena del mar, sino toda la tierra del mundo; hasta que hubiese desgastado todas las peñas, todas las rocas, todas las montañas de la tierra, no pasando mas que una vez cada mil años? El juicio se pierde , laimaginacion se confunde en este abismo de tiempo. Pues, al cabo habrá de llegar tiempo en que, Si.te hubieras condenado, podrás decir con verdad : Despues de mi muerte, desde que estoy rabiando en medio de este fuego, aquella hormiga hubiera trasportado ya toda la arena y toda la tierra del universo ; hubiera ya desgastado todas las montañas, todas las rocas; hubiera ya cavado y penetrado hasta el centro del mismo mundo ; toda esta prodigiosa duracion de tiempo se ha pasado en estos terribles tormentos, y todavía me queda que sufrir una eternidad toda entera. ; Hay infierno; hay u na desdichada eternidad en este infierno ; hay cristianos que lo creen : y hay cristianos que pecan! Hé aquí una cosa tan incomprensible como la misma et ernidad. ¡Y qué! Señor, ¿no me habréis dado tiempo para pensar en las penas eternas del infierno, sino para aumentar por pura malicia mia el rabioso dolor que tendré de haberme condenado despues de haber pensado en estas eternas penas? ¡Qué dolor , qué de sesperacion no sera algun dia para mi, si despues de haber hecho esta meditacion no mudo de vida; si no me aplico á trabajar con el auxilio de vuestra divina gracia en el negocio de mi salvacion! Desprended . Padre eterno, desprended hacia este miserable pecador un rayo piadoso de vuestros benignos ojos : mirad que todavía estoy teñido con la sangre de mi Señor Jesucristo ; y en virtud de esta sangre os pido misericordia ; os pido me hagais la gracia de que os ame por todo el tiempo de mi vida y durante toda la eternidad.
 
+### Jaculatorias
+
 Quis poterit habitare cumigne devorante ? quis habitabit cum ardoribus sempiternis ? Isai. 33. ¡Ah, Señor! ¿quién podrá hahitar en medio del fuego devorador? ¿quién podra vivir entre las llamas eternas?
 
 Hic ure, hic seca, hic non parcas, utin eternum parcas. August. Señor, aquí abrasa, aqui corta, aquí no perdones, con tanto que en la eternidad me perdones.
@@ -3709,6 +3767,8 @@ Considera que no se puede amar de veras lo que no se tiene bien conocido. Ningun
 No hay camino mas fácil para la irreligion y el ateismo, y aun para todo género de vicios, que la ignorancia de la Religion, Examinense los progresos que han hecho en muchas naciones que antes eran católicas, las sectas y herejías de Mahoma, de Lutero, Calvino y demás novadores, y se verá que no han tenido apoyo mas fuerte ni mas oportuno para sus designios, que la credulidad de los pueblos y su ignorancia en los divinos misterios. El pueblo instruido y convencido intimamente y por principios de la verdad de su creencia, seria el mayor estorbo que pudiese hallar la incredulidad, y miraria con horror y con desprecio al que intentase seducirle. Aun dentro del mismo cristianismo, pero á la sombra de la comun ignorancia, se han escrito infinitos libros que han corrompido enteramente la sana moral del Evangelio. Esta es la llaga mas profunda que tiene que sentir la Religion, y que parece casi incurable, La supersticion, el fanatismo, las falsas devociones y ciertas exterioridades de religion, en que se hace consistir la verdadera piedad con desprecio de los mas severos y terminantes preceptos del Evangelio , no han tenido otro origen que la superficial idea que se tiene de la Religion. Cuando no se conoce bien todo el horror y las funestas consecuencias que trae coneigo el vicio, se debilita muchísimo el temor de cometerle. Cuando se llega a creer que la Religion no nos pide otra cosa que ciertas prácticas exteriores, que en nada se oponen 4 nuestro amor propio y no luchan con nuestras inclinaciones, se tiene por un justo el que no es mas que un hipócrita.
 
 Haced, Dios mio, por. Vuestra misericordia , que no pierda jamás de vista unas verdades que os-habeis dignado manifestarme, y de las que pende únicamente mi eterna felicidad. Imprimid en mi corazon un amor santo á vuestra ley, para que sea en todas mis operaciones el norte seguro que me guie siempre á amaros y conoceros como debo.
+
+### Jaculatorias
 
 In justificationibus tuis meditabor; non obliviscar sermones tuos. Salm. 118. Meditaré siempre vuestros mandamientos, y no los olvidaré jamás.
 
@@ -3866,6 +3926,8 @@ Pero si por nuestra desgracia nos faltan buenos ejemplos en los que tenemos dela
 
 Mi dolor, Señor, mi dolor declara bien el sentimiento con que yo las hago; espero con el auxilio de vuestra divina gracia, que mi porte declarara tambien el fruto que han producido en mi. Hasta ahora no he dado mas que malos ejemplos; desde hoy en adelante comenzaré a reparar el daño que he hecho con mis escándalos. ¡O mi Dios, y cuándo podré decir con vuestro apóstol : Imitalores mei eslote, sicut el ego Christi : Imitadme á mí, como yo imito a Jesucristo !
 
+### Jaculatorias
+
 Beati immaculati in via , qui ambulant in lege Domini. Salm. 148. Bienaventurados los que estan en el camino de la inocencia, y andan fielmente en la ley del Señor.
 
 Bonum emulamini in bono semper. Ad Galat. 4. Tened una santa emulacion de todo lo bueno, conrecta intencion de hacer siempre bien.
@@ -3968,6 +4030,8 @@ A la verdad, el alma mas santa tiene justo motivo para temer á vista de sus pec
 
 No permitais, Señor, que estas reflexiones mesirvan de nueva materia de dolor en aquella última hora; y que cuando yo estoy pidiendo por aquellas almas que estan padeciendo penas tan terribles por faltas tan lijeras, deje de hacer esta penitencia saludable, que, aunque tan corta, puede por vuestra misericordia librarme de tan crueles tormentos.
 
+### Jaculatorias
+
 Beati qui in Domino moriuntur. Apoc. 14. Bienaventurados aquellos que mueren en el Señor.
 
 Moriatur anima mea morte justorum, et fiant novissima mea horum-similia. Num. 23. Tenga yo, Señor, la dicha de morir como mueren los justos , y sea mi fin semejante al suyo,
@@ -4055,6 +4119,8 @@ Considera que la misericordia con los pobres no solo es prenda que asegura los b
 hácense grandes gastos para dar al mundo unas escenas teatrales, que deslumbran, que engañan, que divierten por algun tiempo, y al cabo ordinariamente se terminan en confusion , eri desprecio, y en mucha burla del mismo que las dió. Por el contrario, ¿cuánto honor haria á todos los hombres ricos una liberalidad verdaderamente cristiana? ¿Qué accion mas noble, que sacar de la miseria, y arrancar como de los brazos de la muerte á un número sin número de infe- lices? Y aun en máximas del mundo , ¿qué obra mas heróica ni mas magnífica, que ser por tu liberalidad como un glorioso redehtor de muchas familias honradas á quienes una secreta, muda y vergonzosa miseria iba á precipitar en la desesperacion, y tú las restituiste á la salvacion y á la vida? ¿No es mas glorioso dar el pan a Jesucristo en la personá de los pobres, que mantener una docena de holgazanes, solicitos en Vivir á costa ajena, para ser mas disolutos? Atribúyese la inconstancia de las prosperidades 4 mil accidentes, mil acasos, que ciertamente no tuvieron parte en ella. La causa mas frecuenté de esos trastornos, de esas revoluciones de fortuna, es la dureza de los ricos con los pobres, Niéganse a Dios los intereses , y así no hay que estrañar que te haga perder el principal. No le das el fruto, yv quitate el fondo : alits locavit agricolis, Si se cierra el canal por donde ha de correr el agua, ¿qué mucho que se divierta á otra parte? ¿Quieres fijar la rueda de esa préspera fortuna? ¿quieres que las rentas y las posesiones sean por largos siglos hereditarias en tu familia? ¿quieres que pase la abundancia 4 una dilatada serie de descendientes tuyos? pues sé rico en misericordias; sé liberal, sé magnánimo , sé pródigo en limosnas, El mayor título para las prosperidades es la subsistencia de los pobres; el bien que se hace 4 ellos interesa al mismo Dios ; todo cuanto se les da , se pone á lucro.
 
 No esperes que tu habilidad, ni tus precauciones hayan de asegurar a tus hijos esa rica hacienda. Mas virtud, mas fuerza tiene la limosna, que todas las escrituras y todos los contratos. ¿Dónde hay gloria mas brillante ni mas sólida, que la que produce la misericordia con los desdichados? Pon los ojos en san Julian. Su caridad le despojó de todos sus bienes, hasta de los precisos para sustentarse. Pero, ¡qué gloria, qué consuelo el de este gran santo, por haber sacrificado cuanto tenia en alivio de los pobres! - ¡Cuándo ha de llegar el tiempo, divino Salvador mio , en que vuestro ejemplo me inspire esta misericordia para con todus los menesterosos ! Mucha necesidad tengo de vuestra gracia; y así os la pido, Señor, y con ella aquellas entrañas de misericordia con los infelices, que son un manantial inagotable de todos los bienes,
+
+### Jaculatorias
 
 Bienaventurado aquel que se compadece del pobre y del menesteroso , porque el Señor se compadecerá de ¿l y le librará , en el dia de su mayor tribulacion (1).
 
@@ -4209,6 +4275,8 @@ Un vaso de agua que des al pobre, es lo mismo que si lo dieses al mismo Jesucris
 Aun cuando no te mueva tu propio interés en la limosna, debe moverte la consideracion de los muchros bienes que puedes causar, y de los males que puedes evitar con ella en tus hermanos. Tal vez mantienes en la debida sumision á un hombre que , cansado de arrastrar las tristes cadenas de su infortunio, estaba yaá pique de acabar su vida en la desesperacion mas horrorosa, Tal vez conservas en la inocencia una castidad vacilante , que, no pudiendo resistir á los duros golpes del hambre, reunidos muchas veces con las mas vivas é importunas solicitaciones, siente a un tiempo mismo el rigor de la miseria y el riesgo del honor y de la conciencia. ¡ Cuenta , si puedes, en este caso los pecados que evitarias con sola una limosna ! Consuelas acaso 3 unos miserables, que, bajo el peso delosmales que los oprimen, no saben si deben llorar mas la privacion de los bienes de fortuna, ó la conservacion de su vida moribunda ; á unos miserables , que, unidos por los vinculos mas estrechos de la sangre á otros tan infelices como ellos, añaden al dolor de su propio tormento el de ver padecer á aquellos que mas aman. Por cortas que sean tus limosnas, sostienes la confianza del pobre, enjugas sus lágrimas, y derramas en su pecho una felicidad que le anima y le fortalece.
 
 ¡Ogran Dios, y qué á poca costa y facilísimo me habeis hecho el medio de salvarme! Es vuestro sin disputa todo lo que tengo, y me premiais como si hiciese una gran cosa cuando os vuelvo lo que de vos herecibido, Ahora quisiera yo tener riquezas inmensas para ponerlas a ganancia en vuestros pobres, Dadme, mi Dios, esta santa codicia, y apartad de mi la que es orígen de tedos mis delitos.
+
+### Jaculatorias
 
 Jucundus homo qui miseretur et commodut. Salm. 444. ¡ Qué agradable a Dios es el que tiene miscricordia con los pobres!
 
@@ -4376,6 +4444,8 @@ Pues vos quereis, dulcisimo Jesus mio, que yo aprenda de vos la dulzura y la hum
 
 (1) Matth. 5. — (2) Ecel: 43, te que yo la hubiese aprendido desde que vos me enseñasteis tar importante leccion. Pero al fin este es hecho, desde hoy en adelante estoy resuelto a declararme por discipulo vuestro, y quiero que sing larmente se conozca en qué escuela estudio por mi humildád y por mi dulzura.
 
+### Jaculatorias
+
 Deali miles, quoniam ipsi possidebunt terram. Matth. 5. Biendvénturados los mansos, porque ellos posecrañ la tierrd de los elegidos.
 
 Beati pacifici, queniam filii Dei vocabuntur. Matth. 5. Bienaventurados los pacíficos, porque ellos serán llamados hijos de Dios.
@@ -4495,6 +4565,8 @@ Redentor; pero nuestra condenacion siempre es obra nuestra. En nuestra mano est�
 Santa Martina lo renunció todo enla flor de su edad. Bodas ventajosas, fortuna brillante, alegría delmundo, pompa vana; todo lo sacrificó. Derramó su sangre y dió su vida por evitarla muerte eterna. Cuando amenaza naufragio todo se arroja en el mar. ¡Cosa extraña! crece la tempestad, auméntase el peligro; y en vez de alijerar el buque, se le carga mas. Esas \* pasiones tan cuidadosamente sustentadas, esos festines, esos saraos, esas diversiones de carnaval, ¿nos aseguran en el puerto? ¿nos apartan de los escollos? - ¡O gran Dios, y cuanta verdad es que nuestra condenacion es obra de nuestras manos!
 
 Resuelto estoy , divino Salvador mio , á todo lo que quisiereis hacer de mi para evitar esta desgracia. Si fuere menester sacrificar mis bienes, y aun mi vida, desde luego os la sacrifico. Hablo, Señor, con todo el corazon, con toda el alma; y así voy desde luego á daros pruebas de mi sinceridad.
+
+### Jaculatorias
 
 Ne projicias me d facie tua : et Spiritum sanctum tuum ne auferas d me. Salm. 50.
 

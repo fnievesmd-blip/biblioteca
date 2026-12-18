@@ -114,6 +114,8 @@ Venid, benditos de mi Padre, vosotros os salvasteis : Id , malditos, al fuego et
 
 Pero ¡ dulce Jesus mio ! vos no me redimisteis para perderme ; pues no permitais que me suceda tal desdicha, Todavía puedo con el socorro de vuestra gracia “prevenir esta triste confesion y estos funestos sentimientos. Resuelto estoy, Señor, á dedicarme á ello desde esta misma hora. ¡Qué dolor, qué desesperacion, qué rabia, mi Dios, seria la mia, si estas reflexiones solo sirviesen para hacerme mas culpado!
 
+### Jaculatorias
+
 Peccator videbit, et irascetur : dentibus suis fremet el tabescet, Salm. 111.
 
 Vera el pecador la gloria del justo, y centelleara de dolor; bramara de rabia, y se secara de desesperacion.
@@ -243,6 +245,8 @@ pudiera despertarle, él, dormido sobre sus alfombras doradas, ni siquiera imagi
 A una alma que no haya cerrado todas las entradas y puertas á la luz, bastarán estas conminaciones para tornarla en su acuerdo. Pero si esto no basta , demos lugar a lo menos á unas consideraciones mas superficiales, mas interesadas, pero no menos sólidas ni poderosas para adverlir el mal uso que sc hace de los bienes de fortuna. ¿Qué ganancias te han rendido los que invertiste en el vestido lucido, en la casa maghífica y suntuosa, en los banquetes espléndidos , en las diversiones ruidosas de baile y de festin, y ultimamente en ese gran tren de familia sin el cual te parece que no eres nada en el mundo? ¡Qué te han de haber producido! empeños, disgustos, enemistades, chismes, quejas, desazones, impaciencias , envidias, emulaciones , deudas, atrasos, sonrojos, enfermedades, dolencias; y lo que es peor que todo, el tener actualmente el alma en un estado, que, sumergida en el mar de sus apetitos, es forzosc perecer si el mismo Dios no te toma y te levanta con su mano.
 
 Así es, dulce Jesus mio; y así, como tu apóstol santo, clamaré con las mayores veras de mi corazon: Salvadme, Señor; amparadme , Señor, pues si no me amparais misericordiosamente, yo perezco, -
+
+### Jaculatorias
 
 Deus noster refugium, el virtus : adjutor in tribulationibus , quee invenerunt nos nimis, Salm. 45.
 
@@ -384,6 +388,8 @@ Mi Dios, ¡qué error, qué locura mas deplorable que la de constituir la felici
 
 Uno muy grande, Señor, con el auxilio de vuestra divina gracia. Desengañado mas que nunca de esas vanas ideas de felicidad, de esos bienes aparentes que engañan , de esas falsas brillanteces que deslumbran, no quiero ya apreciar sino los bienes celestiales; ninguna fertuna tendrá ya atractivo para mi, sino la de la eternidad.
 
+### Jaculatorias
+
 Vanitas vanitatum , el omnia vanitas : \| quid habet amplius homo de universo labore suo? Eccles, 4,
 
 \$) mi Dios, vanidad de vanidades es cuanto se registra en el mundo; todo es vanidad, y ningun otro fruto saca el hombre de sus trabajos.
@@ -471,6 +477,8 @@ Ya no se miran las cruces como beneficios, sino como molestas adversidades. ¿Qu
 Considera la conducta de todos los santos. Mira cómo vivió en el estado del matrimonio, y entre los peligros de una corte, de un palacio y de una diadema imperial, santa Cunegundis, Si estas grandes almas no siempre son modelos que deban servir á la imitacion de todos, siempre son ejemplos que confunden los vanos pretextos de muchos, y que condenan la indevocion y la delicadeza de la mayor parte de las gentes del mundo. No hay santo en el cielo , que no se hiciera una continua violencia. ¿Por estas señas podrás tú pronosticar que serás santo?
 
 No permitais , Señor, que haga inútilmente unas reflexiones tan vivas como apretantes. Conozco , comprendo, palpo, que es preciso hacer los últimos esfuerzos para entrar en el cielo, que el camino es poco frecuentado, que la puerta es estrecha ; pero aunque fuese menester sacrificarlo todo, aunque fuese menester hacernos todavía mas violencia, confio tanto en los poderosos auxilios de vuestra gracia, que estoy resuelto á hacer cuanto haya que hacer, y sufrir cuanto haya que sufrir para salvarme.
+
+### Jaculatorias
 
 ¡ Quam angusta porta, el arcta via est que ducit ad vitam ! Matth. 7.
 
@@ -571,6 +579,8 @@ Considera que el martirio es un sacrificio, y que dificultosamente se podrá dec
 Otro martirio causa en cl alma la sumision a la alteza de los divinos consejos en toda la série de sucesos que parecen ordenados únicamente por unas causas bajas y naturales. Son pocos los que elevan su vista a las disposiciones de la divina Providencia. Contémplala en tí mismo. ¿Ves acaso en tu enemigo otra cosa que el odio con que busca con artes tu perdicion? ¿ves en tus amigos mas que la mala fc y la perfidia con que te venden y dan al traste con todas tus esperanzas? Tu suerte, tu situacion, tu pobreza, los contrastes de la fortuna ¿son para tí otra cosa que efecto de la injusticia , de la falta de medios , de la casualidad ó de la iniquidad que todo lo vende? ¿Y Dios? ¿Es acaso este Señor en la gran máquina del mundo como una pieza ociosa que no tenga conexion con sus movimientos? ¿Y la Providencia divina? ¿No cuida de tus trabajos, de tu pobreza? ¿no ve lus infortunios? ¿no advierte la tempestad, el robo, el homicidio mucho antes que sucedan? ¿Pues cómo no cuentas con este Dios y con esta Providencia en tus sucesos?
 
 Consiste en que te falta sumision, en que estás muy fijado en lo terreno, en que tus pensamientos siguen las huellas de tu fe, y que esta siendo una fe muerta no se ha acostumbrado á domar las impresiones de los sentidos. No te haces padecer á tí mismo una continua violencia en tus aprensiones, y así careces del mérito que te correspondia por este género de mortificacion y de martirio.-¡O Dios mio, vuestra fe es una luz soberana que ilumina mi entendimiento ; Vuestra gracia es una ilustracion que esclarecc mi entendimiento é inflama mi voluntad ! Dadme, Señor, gracia, y aumentad en mi alma los efectos de una fe verdadera.
+
+### Jaculatorias
 
 Deus , docuisti me a juventule mea : el usque nunc pronuntiabo mirabilia tua. Salm. 70.
 
@@ -726,6 +736,8 @@ Trae á la memoria las demostraciones de bondad, de proteccion y de paciencia qu
 
 No, Dios mio, nada tengo que deliberar en este punto. Solamente os suplico que os digneis de no desechar á un siervo, perezoso, ingrato y cobarde en vuestro servicio, pero que está resuelto, con vuestra divina gracia, á mudarse enteramente, y á ser en adelante un siervo fiel. Aumentad, Señor, vuestras misericcrdias; voncededme vuestros auxilios; pues desde este mismo instante doy principio a amaros y á serviros con fervor y con fidelidad.
 
+### Jaculatorias
+
 Ecce non dormitabit neque dormiet qui custodit Israel, Salm. 420. Si por cierto, el Señor siempre está velando sobre sus siervos, y nada es capaz de interrumpir su vigilancia.
 
 Dominus custodit te ab ommi malo. Custodiat animam tuam Dominus. Salm. 1920.
@@ -878,6 +890,8 @@ Habiendo sido tan caritativos con los extraños, ¿será posible que lo sean no 
 
 Ella, Señor, se renueva hoy en mi, y a vista de tan poderosos protectores cobra mi pobre espiritu nuevo aliento. Sí , mi Dios , todo lo espero de vuestra misericordia , a pesar de mi ingratitud y del número infinito de mis maldades; espero que me habeis de socorrer en mis necesidades espirituales y temporales por intercesion de los ángeles y de los santos; pero sobre todo por la de la Reina de los santos y de los angeles. on semejante proteccion ¿quién no tendrá confianza? Y con semejante confianza ¿ qué no se podrá esperar de Ja poderosa proteccion de los santos?
 
+### Jaculatorias
+
 Neque auferas misericordiam tuam á nobis, propter Abraham dilectum tuum , et Isaac servum tuum , el Israel sanctum tuum. Dan. 3.
 
 No retires, Señor, de mí tu misericordia, por tu amado Abrahar, por tu siervo Isaac, y por tu santo Israel,
@@ -1005,6 +1019,8 @@ No ignoro cuánta es la santidad de mi religion , cuánta la multitud de mis deb
 Desde los cuatro años de su edad comenzó la bienaventurada Coleta, aquella virgen pura é inocente, comenzó , digo, á darse prisa por agradar á su esposo, ejercitandose en una vida castísima, y en la práctica de Jas mas admirables virtudes. ¿Diráse que fué excesiva la anticipacion en prevenir el aceite para no hallarse desprevenida cuando viniese el esposo? Si viniera hoy, si viniera mañana, ¿no tendria yo necesidad de ir a buscar con que encender mi lámpara? ¿hallariame con bastante provision? ¿estaria bien prevenido para recibirle?
 
 No permitais, Señor, que sean inútiles a mi alma estas reflexiones, haciéndola menos excusable por mas culpada. Conozco mi indigencia y mi poca virtud ; esta falta es timicamente cfecto de mi suma negligencia, resuclto estoy á vencerla desde este mismo punto, y á imitar en todo á las virgenes prudentes.
+
+### Jaculatorias
 
 Portio mea , Domine, dizxi, custodire legem tuam. Salm. 148,
 
@@ -1161,6 +1177,8 @@ Al parecer hay pocos manantiales mas copiosos ni mas fecundos de un total desór
 Aquellos abusos que a pocos dias presumoa de costumbre, comienzan por una leve inobservancia de la ley, que se toleró mas por inadvertencia que por malicia; y aquella total relajacion de la disciplina, ni tuvo, ni tiene otro principio que la fatal tolerancia de los abusos. Es muy sagaz el enemigo comun de nuestra salvacion, y sabe bien que á un corazon, á una alma que es cristiana , no la ha de inducir desde luego ,y abiertamente a una rebelion declarada contra su Dios. No esta lejos una grave enfermedad, cuando se siente inapetencia á las viandas comunes y mas ordinarias. Con razon exclama el Sabio : Maldito el que sirve á Dios con negligencia. Nunca se introdujo el desórden general de las costumbres por una repentina sublevacion de los cristianos. Se principia dispensándose impunemente en algunos preceptos, y presto se sacude el yugo de la ley.
 
 ¡O Dios mio, y qué verdades tan terribles me enseña cn este punto mi funesta experiencia! Haced que mi dolor corresponda á mis descuidos. La tibieza cn guardar vuestra santa ley me ha precipitado en desórdenes horribles. Espero , mediante vuestra divina gracia, que mi fidelidad de aqui adelante en observarla escrupulosamente acabará con la materia de mi arrepentimiento, y me dará motivo para fundar mejor mi confianza en vuestra infinita miscricordia.
+
+### Jaculatorias
 
 Concupivit anima mea desiderare justificationes tua: in .omni tempore. Salm. 118,
 
@@ -1326,6 +1344,8 @@ Considera que no podia el Salvador pedirnos cosa que fuese mas puesta en razon, 
 
 No permitais, Señor, que estas reflexiones tan saludables aumenten en aquel dia critico el motivo de mi arrepentimiento; y si hasta aguí he sido tan desgraciado que no he sabido aprovecharme de ellas, haced, divino Salvador mio, que esta meditacion repare mis faltas pasadas.
 
+### Jaculatorias
+
 Non diligamus verbo, neque lingua, sedopere et veritate. 1. Joan. 3.
 
 No consista en palabras, sino en obras el amor al prójimo ; porque obras son amores, y no buenas razones.
@@ -1488,6 +1508,8 @@ No hay que esperar tener parte en los favores de nuestro Dios, y estar exentos d
 
 ¡Ah, Señor, y cuánto siento no haberme sabido aprovechar hasta ahora de este tesoro escondido ! Muchas veces he bebido el caliz sin saber que era vuestro. Yo prometo, Señor, con toda la confianza que me inspira vuestra divina gracia, mirar en adelante con respeto las adversidades. Dignaos darme aliento para USO,
 
+### Jaculatorias
+
 Bonum mihi quia humiliasti me : ut discam justificationes tuas. Salm. 146.
 
 Bueno es, Señor, para mi que me hayais humillado, porque asi aprenderé á guardar vuestros mandamientos.
@@ -1625,6 +1647,8 @@ Dichoso el hombre que perpetuamente desconfía de su propio corazon , y por cons
 ¿Se podrá contar con demasiada seguridad sobre los dones sobrenaturales que se han recibido de Dios, sobre los trabajos que se ban padecido por su Majestad, sobre los servicios que se le han hecho? Ah! que Salomon se pervirtió á pesar de los dones que habia recibido del cielo; Judas se perdió á los ojos del mismo Salvador; y el infeliz soldado de nuestra historia, despues de padecidos tantos tormentos, apostató. ¿Qué se ha de inferir de esto? Que es menester trabajar en el negocio de la salvacion con temor, pero con confianza ; que es necesario pedir á Dios sin cesar el don de la perseverancia, y mirar con un santo horror la menor tibieza , la menor relajacion. Ninguna cesa afianza tanto la perseverancia como la continuacion en el fervor.
 
 Divino Salvador mio, ¡cuántos motivos tengo yo para gemir y para temer á vista de mi infidelidad y de mis frecuentes reincidencias! Pero todo lo espero de Vuestra misericordia , y confío me habeis de conceder, por vuestra bondad y por Ja intercesion de la santísima Virgen y de estos santos mártires, aquella perseverancia final que incesantemente os pido, como tambien la gracia de serviros en adelante con una inviolable fidelidad y con un fervor inalterable.
+
+### Jaculatorias
 
 Perfice gressus meos in semitis tuis , ul NON MoOveaNtur vestigia mea. Salm. 16...
 
@@ -1808,6 +1832,8 @@ Pero Dios es infinitamente bueno ; Jesucristo nos mercció á todos el cielo; su
 
 Sí. dulcisimo Salvador mio, desde este momento lo comenzaré á ejecutar, porque ya no daré lugar á que se diga que lo dilato ni por un instante solo. Lo mucho que hicisteis vos para que yo me salvase, me hace formar una idea cabal y justa de lo que vale mi salvacion, y me enseña perfectamente lo que yo debo hacer. Concededme , Señor, vuestra gracia para que no sean estériles é inútiles todas estas resoluciones. Desde este mismo punto comienza todo á ceder al cuidado de mi salvacion.
 
+### Jaculatorias
+
 Dic anima mece : Salus tua ego sum. Salm. 34. Dad, Señor, á entender á mi alma, y persuadidselo bien, que vos sois mi salvacion.
 
 Momentancum et leve tribulationis nostre, eternum glorie pondus operatur in nobis. 2. Cor, 4.
@@ -1962,6 +1988,8 @@ Aquel magnífico elogio que hace el Espiritu Santo de la mujer fuerte, ¿a qué 
 
 ¡Mi Dios, qué dolor se sentirá á la hora de la muerte, cuando sc piense en lo que puede ser ponga a peligro la salvacion! Si para tener mucha virtud fuera menester hacer grandes cosas, ni aun por eso seramos excusables en no haberlo pretendido ; pero ando veamos que la virtud mas eminente pendia en cierta manera de la fidelidad en cosas pequeñas, ¡ qué dolor, qué desesperacion ! ¿ Y qué será de mí, Señor, si no me aprovecho de esta meditacion? Todo lo espero de vuestra divina gracia; y en virtud de ella me atrevo a prometer que de hoy en adelante estarcis contento de mi fidelidad.
 
+### Jaculatorias
+
 Diz: Domino : Deus meus es tu, quoniam bonorum meorum non eges, Salm. 15.
 
 Muchas veces dije al Señor : Vos sois mi Dios, y no teneis necesidad de mis bienes,
@@ -2046,6 +2074,8 @@ Hermanos : Revestios de entrañas de misericordia como elegidos de Dios, santos 
 
 « Habian sido convertidos á la fe los Colosenses » por Epafras su primer obispo , que se hallaba á la \>» sazon preso en Roma con el apóstol san Pablo. » Noticioso este de que algunos falsos apóstoles les » enseñaban una mala doctrina, queriendo intro- » ducir los errores de algunos judíos tocante á los » ángeles, á quienes hacian autores de la naturaleza , v superiores á Jesucristo , y contando al Dios de los judíos por uno de ellos; les escribió desde Roma » esta epístola, asi para desengañarlos, como para » darles armas contra aquellos embusteros. Escri- » bióla el año 62 de nuestro Señor Jesucristo. »
 
+### Reflexiones
+
 La caridad, la dulzura, la humildad y la paciencia fueron siempre el carácter de los escogidos de Dios : - Induite vos sicut electi Dei, sancii, el dilecti, viscera misericordia , benignitatem , humilitatem , modestiam , patientiam. La señal por donde el mundo conocerá que sois mis discipulos, dice el Salvador, será si os amais unos a otros. Aprended de mí, dice en otra parte, que soy manso y humilde de corazon. No da el apóstol otra leccion á los fieles; sobre todo quiere que la caridad, que es el vinculo de la perfeccion, reine en sus corazones , y que destierre de ellos todo resabio de division y de resentimiento; que pues todos profesan una misma ley, pues á todos anima un mismo espíritu , pues todos siguen una misma doctrina, pues todos veneran un mismo Evangelio, practiquen todos poco mas ó menos unas mismas virtudes. Por estas señas, por este retrato ¿se conncerán el dia de hoy los verdaderos ficles? Segun Jesucristo , la caridad reciproca, la caridad benéfica es el distintivo de los escogidos de Dios; ¿pero á la verdad es ella tambien nuestro distintivo? Los zelos, las envidias, el odio , la division reinan casi en todos los corazones. Ni la afinidad , ni el enlace, ni el mas estrecho parentesco bastan para producir una verdadera amistad; esta es forastera, es peregrina en todo cl mundo; es milagro si encuentra asilo en algunas pocas familias : ¿y se podrá decir que la paz de Jesucristo triunfa en nuestros corazones? ¿El paz Christi exultet in cordibus eestris? El interés, la ambicion y la codicia introducen en todo la inquietud y la confusion. Las pasiones son los únicos oráculos que se consultan, y los únicos dueños á quienes se obedece.
 
 No parece sino que el desórden ha adquirido derecho de prescripcion, segun ha extendido su dominio , y segun lo pacif.camente que reina. Con todo eso la Religion nunca se muda; el Evangelio, que debe arreglar nuestras costumbres , siempre es el mismo. La Iglesia no nos da hoy otras lecciones que las que daba san Pablo á los Colosenses, La misma ley, los mismos mandamientos y la misma doctrina : pero ¿podremos añadir con verdad, los mismos fieles, los mismos cristianos, la misma inoceneia de costumbres?
@@ -2083,6 +2113,8 @@ Acciones honradas, servicios hechos, bizarrías, atenciones, actos de religion (
 A la verdad no son muchos los que mueren de repente, pero pocas muertes hay que no sean subitaneas é imprevistas. Y cuando no se ha hecho penitencia en vida, ¿se hará ó se hallará uno en estado de hacerla á la hora de la muerte? Nunca apetece el hombre con mayor ardor los objetos de su concupiscencia , que cuando están para escapársele , ó cuando una fuerza superior se los arranca, ó le arranca á él de su posesion en la hora de la muerte. La penitencia que se hace en esta hora, es penitencia forzada, es penitencia natural y puramente humana : ¡cuenta, pues, con la penitencia que se hace 4 la hora de la muerte! fiate en ella!
 
 ¡Señor, y se vive tranquilamente en el pecado! ¡y se pasan alegremente los dias estando el alma manchada con culpa grave! ¿Qué, mi Dios, y puede haber otro objeto que me haga fuerza? ¿y puede haber alguna otra desgracia que me espante? ¿y es posible que se pasc hora ni instante en el dia en que no os pida la gracia de no morir en pecado? ¡Ah mi Dios! ¿quién mas que yo puede temer esta impenitencia final? Desde este mismo punto doy principio a mi penitencia ; y espero, dulce Jesus mio, me daréis gracia para que pueda hacerla antes de morir.
+
+### Jaculatorias
 
 Juxta est dies perditionis, et adesse festinant tempora. Deut. 32.
 
@@ -2206,6 +2238,8 @@ A estas consideraciones se deben añadir otras que hacen el negocio mas arduo, y
 
 No pienses que el ser superior es solamente recoger aquellas honras y servicios que tributan los inferiores. La sumision de una esposa amable, pero disipada ; la tierna humillacion del hijo que llega A besarte la mano, para salirse luego con sus gustos; la servidumbre con que viven pendientes de tu voluntad criados y criadas, te son dulces y sabrosas cuando tu altivez se embriaga con ellas, sin reflexionar que trascienden á mas. ; Pero, ó Dios, qué caras te costaran en el dia del juicio sus terribles consecuencias! ¡qué amarguras de conciencia te esperan en las horas postrimeras de la vida, cuando trabaje y se afane el ministro de Dios en sosegar tus remordimientos, y tú mismo conozcas que se cansa en vano, porque está contra tí la justicia y la razon! ¡O Dios misericordioso! No permitais que llegue mi alma á aquellas horas sin haber antes hecho una verdadera penitencia de mis omisiones , y haber enmendado perfectamente las acciones de mi vida.
 
+### Jaculatorias
+
 Tribuletiones cordis mei multiplicale sunt. Salm. 14. Señor, mirad que han crecido y se han multiplicado las tribulaciones que oprimen mi corazon.
 
 De necessitatibus meis erue me. Salm. 14. Libradme, Señor, y dadme vencimiento contra todas las necesidades de que me veo oprimido.
@@ -2316,6 +2350,8 @@ Las personas mas cristianas, que con tanta razon miran el negocio de la salvacio
 
 No permitais , Señor, que viva yo en este mortal letargo ; y si hasta aquí me he dejado llevar de una seguridad engañosa, abridme, mi Dios, los ojos para que jamás pierda de vista el peligro.
 
+### Jaculatorias
+
 Confige timore tuo carnes meas : a judiciis enim luis Lima. Salm. 118.
 
 Penetrad, Señor, mi alma y mi corazon de vuestro sento temor, para que evite el rigor de vuestros terribles juicios.
@@ -2407,6 +2443,8 @@ Considera que no es el mejor estado para todos el mas perfecto, sino aquel que D
 Por lo comun los p.dres de familia se suelen tomar esta incumbencia ó cargo de clegir el estado que han de tener los hijos; pero ¡con cuánta crueidad ! En sus decisiones y consejos nada tiene voto mas que el interés ; a él se oye, y a él se obedece ciegamente. Si el interés manda que se dedique al ejercicio de la guerra un jóven pacato, moderado, devoto y dedicado por genio y eleccion al estado eclesiástico ; al interés se obedece. Si el interés manda . que se lleve arrastrando á encerrar en un monasterio una jóven que suspira por el matrimonio; al interés se obedece. Si este manda que se sacrifiquen las inclinaciones de los hijos , haciendo un matrimonio desigual de que no resulte mas que desesperacion, escándalos y maldiciones continuas; al interés se obedece.
 
 Dios eterno, vos teneis dicho que vibraréis el arco de vuestra elerna justicia contra tan horrorosos delitos. Vosotros, padres de familias, tendréis acaso en este mundo vuestros deseos cumplidos; pero padeceréis los efectos de la ira de un Dios vengador que satisfará completamente su justicia. ¿De qué os servirá entonces el casamiento ventajoso, la nobleza adquirida y la casa levantada con los despojos de la Iglesia? ¿De qué os aprovechará el acomodo de vuestros hijos, que será causa de vuestra condenacion eterna? ¿Qué importará haber ganado un mayorazgo , una belleza , una dignidad , un puesto elevado, un entronque honroso, si perdeis vuestras almas y perdeis á Dios para siempre? ¿ si rechinando los dientes de desesperacion en un lugar de tinicblas , pagais la desesperacion que causaste1s en vuestros hijos? ¿si, condenados y confusos, no os queda mas consuelo que repetir por toda una eternidad entre rabia y desesperacion : Nuestra misma maligmdad nos ha condenado : In madignitate nostra consumpti sumus?
+
+### Jaculatorias
 
 Denedictus es, Domine : doce me justificationes tuas. Salm. 418.
 
@@ -2572,6 +2610,8 @@ Mi Dios, ¡qué arrepentimiento tan desesperado es un arrepentimiento inútil! ;
 
 Dulce Jesus mio , que me dais gracia para hacer todas estas reflexiones , no permitais que algun dia me sirvan de materia á nuevos remordimientos. Bien sé que el modo de cegar el manantial de ellos es convertirme al instante : asistidme , Señor, con vuestra divina gracia, para que lo ejecute sin diferirlo ni un solo momento.
 
+### Jaculatorias
+
 Fiat cor meum immaculatum in justificationibus tuis , ul non confundar, Salm. 118.
 
 Conservad , Señor, mi corazon en una santa inocencia por la inviolable observancia de vuestros divinos preceptos, para que nunca me falte la esperanza que tengo colocada en vos.
@@ -2697,6 +2737,8 @@ Pendiente tenemos todos un gran pleito que está para sentenciarse. Jamás ha ha
 Comprende, si es posible, los sobresaltos, las congojas, el desconsuelo que causa en aquel fatal momento el verse cogido de repente. ¡Ah! si á lo menos tuviera ahora el triste consuelo de no haber tenido tiempo; pero, desdichado de mí, que lo tuve! Si hubiera ignorado siquiera el peligro de ser cogido de sorpresa; pero, ¡infelix de mí, que lo supe! Si por lo menos jamás hubiera pensado en las funestas consecuencias de esta falta de atencion y de prevision; pero, ¡miserable de mí, que muchas veces la consideré, y las tenia bien previstas; mas todo esto sin fruto!
 
 ¡O mi Dios, y qué prudentes fueron los santos en tener siempre en las manos las lámparas encendidas! ¡Qué dichoso fué san Abrahan en haber pasado cincuenta años en el desierto sin pensar en otra cosa que en aquel momento decisivo, para que no le cogiese de improviso la venida del soberano Juez! ¡Será posibie, Señor, que aun despues de estas reflexiones tenga yo la desgracia de ser sorprendido de la muerte! No permitais, Señor, que sea ineficaz la resolucion que tomo en este mismo punto. No habrá dia, no habrá hora en todas las que me diereis de vida, que no piense en este postrer momento.
+
+### Jaculatorias
 
 Ne revoces me in dimidio dierum meorum. Salmo 101.
 
@@ -2842,6 +2884,8 @@ No hay estado, no hay condicion en el mundo, no hay edad en la vida , que no hay
 
 ¡Qué poco me he aprovechado vo, dulce Jesus mio, de los medios que he tenido para ser santo, y qué mal he correspondido á vuestras gracias! Cada dia estoy admirando lo que hicieron los santos para serlo; y con todo eso no acabo de aprovecharme de sus ejemplos. Continuadme , Señor: el socorro de vuestra gracia, y desde este mismo punto voy á poner fin á mis ingratitudes.
 
+### Jaculatorias
+
 Vivet anima mea, et laudabit te, el judicia tua adjuvarznt me. Salm. 118.
 
 Ya no viviré , Señor, sino para emplearme en tus alabanzas ; porque hallo mi fuerza y mi socorro en todo lo que kas techo por mi.
@@ -2948,6 +2992,8 @@ Aun estando dentro del puerto abrigadas de las tempestades , distantes de los es
 
 Conozco, Señor, la necesidad que tengo de estos “poderosos medios, y mi pasada delicadeza , cubriéndome de confusion, me hace sentir con mayor claridad cuán indispensable me es hacer penitencia. Desde este mismo punto declaro la guerra á mi amor propio, como tambien á mis sentidos, y lleno de confianza en vuestra misericordia , espero que ha de ser fruto tie mis presentes propósitos una completa victoria,
 
+### Jaculatorias
+
 Christo confizus sum cruci. Galat. 2.
 
 Si, dulce Jesus mio, sí, crucificado estoy con vos en la cruz, y jamás me apartaré de vuestro lado.
@@ -3041,6 +3087,8 @@ Considera que los sacerdotes están encargados de las almas de los fieles , y al
 De luego á luego se deja ver la gran providencia que tuvo Jesucristo para que las almas que habia redimido á tanta costa no quedasen abandonadas y expuestas a la furia del comun enemigo. Dejólas encargadas á unos sustitutos suyos, a quienes cometió lo mas precioso que tenia sobre la tierra, que era el fruto de su sangre, contenido en los sacramentos; y á quienes encargó su dulce y amada esposa, por quien trabajó tantos años, que es la Iglesia sacrosanta. Para este efecto , no perdonó ni diligencia ni trabajo , Di alorró los milagros y maravillas; instituyó el santisimo sacramento del altar; estableció el sacerdocio con la misma potestad que tuvo él mismo para convertir el pan y el vino en su cuerpo y sangre; instituyó el sacramento de la penitencia para el remedio de los que naufragasen despues de haber recuperado la inocencia por el bautismo : y todo esto lo puso en manos de los sacerdotes, para que, como padres de los fieles, como sabios y prudentes administradores del tesoro de Jesucristo, lo repartiesen dignamente, sin profanar unos dones tan soberanos y divinos.
 
 ¡Cuánta consideracion, pues, no merecen los sacerdotes, encargados de tan alto y difícil ministerio! ¡cuán acreedores no son á que todo cristiano les ayude con sus oraciones, y les facilite el desempeño de su alta dignidad con virtuosos ejemplos y santas exhortaciones! Lo que tú enmendares en tu vida , las pasiones que refrenares , los hábitos viciosos que cortares, y el nuevo plan que señalares á tu conducta, esó ahorras á aquel que está encargado por el Señor de hacer estas operaciones en tu alma para salvarla. Pero si así no lo ejecutas, á lo menos no condenes al que cumple con su ministerio. No califiques de delicado, de escrupuloso , y tal vez de ridiculo, á aquel ministro que quiere asegurarse de tu salud como que es la suya propia, para el efecto de dar a Dios cuenta de ella. No clames contra sus investigaciones : sus exámenes y sus solicitudes son en favor tuyo, son para bien de tu alma, son para cumplir con su ministerio , y son finalmente, para precaver en sí mismo la sentencia de un eterno suplicio.
+
+### Jaculatorias
 
 Precursor pro nobis introwwit Jesus , secundum ordinem Melchisedech pontifex factus in eternum. Epist. á los Hebr. ce. 7.
 
@@ -3137,6 +3185,8 @@ No consiste la devocion en pronunciar ciertas oraciones ó fórmulas que se dice
 Un avaro, una mujer mundana, un disoluto, harán un grande escrupulo si omiten un solo dia sus acostumbradas oraciones al santo de su devocion ; mas no pensarán cn abandonar sus usuras, sus trajes escandalosos, su vida licenciosa, y vivirán muy confiados en que su devocion los ha de sacar del infierno. ¿Con un corazon que no respira tal vez sino iras y proyectos de venganza, ofreces oraciones á un santo que fué humildísimo y sufrido? ¿Con unos adornos que no respiran mas que fausto , ostentacion y soberbia, te presentas á una santa que despreció altamente todas esas vanidades y locuras? ¿Puede ser esto un acto de obsequio y veneracion? ó 110 es mas bien un insulto y un desprecio? Si en ese mismo traje pidieses por Dios una limosna á un poderoso, ¿se compadeceria acaso de tu pobreza? ¡ Extraño desvarío, querer que los santos tengan abiertos los «idos para escuchar nuestras súplicas, y pensar que tengan cerrados los ojos para no ver la iniquidad de nuestro corazon !
 
 Toma ciertas medidas para una vida nueva; examina las virtudes en que resplandeció el santo á quien te encomiendas cada día, y procura copiarlas en tu conducta : para esto puedes estar seguro de que el santo te ayudará con su intercesion y tc alcanzara aquellas gracias de que mas necesites, y de que tendrás en él un patrono que promueva tus verdaderos y únicos intereses. No quieren ni pueden los santos patrocinar una vida nada conforme á la que ellos hicieron en el mundo. Conocen ahora el premio inefable que les merecieron las breves y pasajeras tribulaciones de esta vida ; saben que nada hicieron de mas para lograrle; que no hay otro camino para el cielo que el que ellos anduvieron; que no se engañaron en renunciar á las riquezas y comodidades con que el mundo los brindaba; y que en vano espera acompañarlos en su felicidad el que no los imita en sus penas y tribulaciones. Y á la verdad, si una vida regalada y deliciosa pudiera proporcionarnos la misma gloria de que hoy gozan los santos, lejos de interceder por nosotros, debieran avergonzarsc de no haber sabido hallar este secreto, y de haber vivido siempre oprimidos y despreciados en el mundo. Mas no, no se engañaron los santos, El Evangelio ha sido uno mismo para ellos y para mí. No tiene, ni puede tener alteracion su doctrina á pesar de toda la relajacion de las costumbres. Si el Evangelio fuera hoy mas laxo en sus preceptos, debiera ser tambien menor el premio que ofrece por observarlo ; pero pues queremos una misma gloria con los santos, razon será que guardemos unos mismos documentos. Dadme, Dios mio, una fortaleza de espíritu que haga en mi la mudanza que necesito para resolverme á imitar las virtudes de vuestros siervos. Estoy cierto de que ellos siguieron el verdadero camino, y de que yo deboimitarlos parano frustrar su intercesion poderosa. Sola vuestra gracia puede romper las cadenas que aun me aprisionan, y me impiden practicar aquello que conozco me conviene. No permitais, Señor, que por mi tibieza sean mis fiscales en vuestra presencia aquellos justos que deben ser mis abogados y patronos.
+
+### Jaculatorias
 
 Quod nostris meritis non valemus, sanctorum patrocihio asseguamur. Orac. de la Igl. Haced, Señor, que consigamos por la intercesion de los santos lo que no podemos alcanzar por nuestro mérito.
 
@@ -3256,6 +3306,8 @@ Fué amado de Dios y de los hombres , y su memoria es en bendicion. Dióle una g
 
 « El autor del libro del Eclesiástico , de donde se sacó esta epístola, hace un grande elogio de Moisés, cuando dice que fué amado de Dios y de los hom- » bres, que su memoria está llena de bendicion, y » que aunque el Señor le elevó á tan alta dignidad que » llegó áliamarle Dios de Faraon, no por eso se en- » grió, antes fué mas modesto y mas humilde. No se » podia escoger en la Escritura elogio mas adecuado a san José. »
 
+### Reflexiones
+
 La honra que se rinde á los santos es una especie de feudo que se tributa a la virtud. Bien puede el mundo perseguir á los buenos, pero no puede dejar de respe. tar la inocencia , la rectitud, la bondad, conservando con veneracion la memoria del justo : Cujus memoria in benedictione est.
 
 Las mayores dignidades desaparecen; no se hace larga mansion en los empleos mas elevados; ni la florida edad es la mas dilatada estacion de las cinco en que se distribuye la mas prolongada vida. Acábase con esta la nobleza, la elevacion , la preeminencia ; el fausto cae, el tumulto pasa, el ruido cesa; y parece que toda la diversidad de condiciones en el mundo se reduce á representar diversas escenas. No hay bienes sólidos, sino los que trae consigo la virtud cristiana ; no hay felicidad, no hay alegría, no hay gloria permanente sino la de los santos. ¿Porqué tanto fausto , tanto orgullo, tanto tren en los grandes del mundo? Porque todas sus grandezas son vacías, y para que brillen es menester mendigar postizos esplendores. La majestad de la virtud brilla por sí misma ; la santidad no ha menester adornos forasteros ; por eso son comunes a todos los santos la mansedumbre, la afabilidad, la humildad, y hasta la misma simplicidad. Su memoria está llena de bendicion, aunque su vida se vea ordinariamente acompañada de contradicciones, de persecuciones y de reveses, No les perdona la calumnia, ni el mundo les puede sufrir, porque su rectitud , su prudencia, su ejemplar piedad, son una muda condenacion de la licencia y del desórden de los mundanos : Gravis est nobis etiam ad videndum, quoniam dissimilis est aliis vila illius (1). No siempre se habla así; pero nunca se discurre de otra manera. Los disolutos miran a los virtuosos como censores importunos; este es el origen de aquel desabrimiento, de aquel enfado, de aquella hiel que sienten contra la vida arreglada, pura, santa, ejerplar, de aquellos de que no es digno el mundo, de aquellos de quienes son tan desemejantes, Pero des-
@@ -3299,6 +3351,8 @@ Esto quiere decir que una persona sólidamente virluosa , un hombre verdaderamen
 ¿Te conoces á ti mismo en este retrato? Este es el de los devotos verdaderos. ¿Mas es por ventura el tuyo? Quisieras sin duda gustar los frutos de la verdadera devocion; pero ¿qué es lo que haces para recogerlos? En san José encuentras un gran protector, y un gran modelo de la verdadera piedad. Mira su amor á la castidad, y acuérdate que Dios gusta de almas puras. Considera su humildad, su dulzura, su mortificacion, su recogimiento interior, su perfecta sujecion 4 la voluntad de Dios, su tierno amor á Cristo y á María. Todas estas virtudes son inseparables de la verdadera devocion.
 
 ¡Ah, Señor, y qué desproveido me hallo de ellas! ¡y cómo siento, cómo conozco mi necesidad! Pero todo lo espero de la poderosa proteccion de san José ; en su nombre os pido aquella pureza, aquel recogimiento ,” aquella mortificacion, aquella humildad, base de todas las virtudes. Os pido vuestro amor, pero un amor tierno y constante; os pido una gran ternura para con vuestra santisima Madre; os pido en fin la verdadera devocion, que es la herencia de vuestros escogidos.
+
+### Jaculatorias
 
 In omnibus requiem quesivi, et in heaereditate Domini morabor. Ecles, 24.
 
@@ -3425,6 +3479,8 @@ Pero no es solo el crédito que tienen con Dios, lo que debe excitar nuestra dev
 Las albajuelas mas despreciables, las mas viles que sirvieron á los santos, se hacen preciosas y respetables por la santidad de los que las usaron. ¿Qué virtud mas purificada ni mas brillante que la suya? ¿qué mérito mas seguro ni mas cumplido, qué perfeccion mas eminente ni mas sublime, qué dignidad del mundo que no sea muy inferior á la de que ellos go- 2:11? Los mayores monarcas de la tierrá se tienen por honrados en besar sus reliquias. Y en medio de titulos tan augustos, en la elevacion de aquel alto grado de gloria, ¡ qué zelo el suyo por nuestra salvacion! ; con qué compasion miran nuestras miserias! ¿Y nosotros no tendremos con los santos mas que una devocion tibia, lánguida y desmayada, siendo por otra parte tan activos y aun tan ardientes en solicitar el favor de los grandes, y en merecer su benevolencia? ¿Seranos de gran provecho la proteccion de los grandes del mundo despues de nuestra muerte? ¿nos hará felices su gracia y su favor? ¿vale frecuentemente lo que nos cuesta, una mirada favorable de un ministro Ó de un valido? A mucha menos costa podemos merecer la benevolencia y la poderosa proteccion de los santos. ¿Y cuánto nos importará conseguir la de un san José, la de un san Joaquin, la de la Madre del mismo Dios? ¿Qué desvelos, qué diligencias no debiéramos aplicar para hacernos g gratos a sus ojos, para merecer que nos mirasen con agrado? ¿Quién podra hacer por nosotros oficios mas importantes ? ¿quién podrá con mas facilidad alcanzarnos mayores gracias ?
 
 Gloriosos santos, confieso que hasta ahora he merecido muy poco vuestra proteccion , por lo poco que os he honrado, y por lo menos que me he aprovechado de vuestros ejemplos. Bien sé que para complaceros es menester imitaros; pero tambien sé que no os puedo imitar sin aquellos auxilios que espero conseguir del Señor por vhestra intercesion. Confío que no me la habeis de negar, y espero también merecérosla por mi fiel correspondencia á la divina gracia, y por mi constante devocion á vosotros.
+
+### Jaculatorias
 
 Mihi qutem mimis honorificati sunt amici tui, Deus. Salm, 138.
 
@@ -3712,6 +3768,8 @@ Ah! si yo me hallara ahora ( diremos á la hora de la muerte) como me hallaba ta
 
 Señor, yo me hago á mi mismo todos los cargos que estos fieles siervos me harán, y que vos mismo me haréis en órden al mal uso que habré hecho de un tiempo tan precioso. Haced con vuestra gracia que sean útiles, haciéndolos eficaces; y pues todavía os dignais concederme tiempo, voy desde este punto, con el auxilio de vuestra gracia , a emplear bien todos los instantes.
 
+### Jaculatorias
+
 Dum tempus habemus , operemur bonum. Galat. 6. Obremos bien , mientras tenemos tiempo.
 
 Non defrauderis á die bono, et particula boni dont non te pretereat. Eccl. 14.
@@ -3827,6 +3885,8 @@ Jamás hubiera llegado el patriarca José á ser la segunda persona de Egipto, s
 Si queremos comprender el valor y el mérito de csas pequeñas cruces, no perdamos de vista á los que fueron nuestros madelos. ¿Qué santo hubo sit persecucion? ¿qué alma fervorosa sin contradicciones? Aquellos héroes cristianos, de quienes no era digno el mundo, todos fueron maltratados. Regocijaos, dice el Salvador, cuando os tocare tan dichosa suerte; porque esas pruebas y esas cruces son prendas del premio que os aguarda.
 
 ¡O Dios mio, y qué poco he comprendido hasta aquí un misterio tan lleno de consuelo! ¡ Qué digno de compasion es el que es del gusto del mundo! No, Señor, ya no tendré por desgracias las adversidades ni las persecuciones. Asistidme con vuestra gracia, para que de hoy en adelante me aproveche de ellas como debo,
+
+### Jaculatorias
 
 Placeo mihi in contumeliis , in persecutionibus , in angustiis pro Christo. 2. Cor. 12.
 
@@ -3957,6 +4017,8 @@ Hayase vivido sesenta, ochenta años en ejercicios de la mas rigurosa penitencia
 Luego es mucha verdad que el pecado, no solamente es el único mal, sino que, hablando propiamente, n5 hay ni puede haber otro mal en el mundo. ¿Pero s: le considera como tal? ¡Ah que el pecado agrada, que el pecado tiene atractivo, y aun se puede decir que muchas personas no hallan gusto en los placeres, si no están sazonados con la salsa del pecado! ¿Y no soy yo de este número? ¿he mirado hasta ahora al pecado con mucho horror? ¡Ah Señor! si consulto mi grande facilidad en cometerlo, y ei ningun dolor de haberlo cometido, ¿qué puedo pensar, ni qué puedo decir?
 
 Detesto , Dios mio, detesto mi ceguedad. Admiro, adoro vuestra bondad y vuestro sufrimiento. Perdonadme mis culpas pasadas, pues mi penitencia va a dar testimonio de mi arrepentimiento. El pecado es el único mal que debo temer, y tambien sera el único que temeré en adelante.
+
+### Jaculatorias
 
 Amplivs lava me ab iniquilate mea, el d peccato meo munda me. Salm. 59.
 
@@ -4142,6 +4204,8 @@ Pues, en este gran dia en que María es declarada Madre de Dios, tributémosla l
 
 Estc es Jo que hago desde este mismo momento, Óó Mare de Dios, 0 Virgen santisima, Cubierto de confusion, y partido el corazon de un vivo dolor, de un amargo arrepentimiento, por haber correspondido tan mal hasta aqui a vuestras excesivas miseriecrdias, vengo lleno de nueva y mas animosa confianza a implorar vuestra poderosa proteccion para eon vuestro amantisimo Lijo, y á ofrecerme para siempre por perpetuo esclavo vuestro. Sed mi madre, y alcanzadme la gracia que he menester para adquirir las virtudes que caracterizan ú los que son vuestros hijos verdafaros.
 
+### Jaculatorias
+
 Ora pro nobis, santa Dei Genitriz. Ruega por nos, santa Madre de Dios.
 
 Vita, dulcedo, el spes nostra, salve. Dios te salve, vida , dulzura y esperanza nuestra.
@@ -4249,6 +4313,8 @@ El querer trabajar mucho, suele ser señal de que se tiene mucho zelo. Pero si e
 El primer fruto de la caridad es el zelo verdadero, y no puede nacer de otro principio. Por eso el verdadero zelo siempre es manso, benéfico, humilde y compasivo. El primer objeto: de nuestro zelo delien ser nuestros propios defectos, siendo la sólida virtud de un hombre zeloso el primer artificio de que debe valerse para mover á los demás : ZEs sonans, auí cymbalum (inniens. ¡Mi Dios, que dolor, que desesperacion en la hora de la muerte, cuando no ha sido uno en toda su vida sino como el bronce que resuena, Ó como un cimbalo que no hizo mas que ruido! Nonne tn nomine tuo prophetavimas ? ¿Pues, Señor, no profetizamos en tu nombre? ¿no lanzamos los demonios en tu nombre? ¿no hicimos muchos milagros en tu nombre? Así es, responderá el Señor; pero les dira claramente : quia nunquam movi vos, discedite á me : Apartaos de mi, porque nunca os reconoci por mios. ¡Qué sentencia, qué rayo fulminado para un predicador aplaudido, para un director de grande reputación, para un superior rigido, para un padre de familias vigilante, para un gran prelado, que habiendo cumplido con su obligacion respecto de sus súbditos, no hubiesen atendido á su propia salvacion!
 
 No permitais, Señor, que yo entre en este número, Sea yo mismo el primer objeto de mi zelo; y sea mi zelo en órden a los demás animado por vuestro divino espiritu. No sea amargo ni riguroso sino contra mi mismo ; sea la caridad su primer móvil, y sca vuestra gloria su único fin.
+
+### Jaculatorias
 
 Cor mundum crea in me, Deus : et spiritum rectum innova in visceribus meis. Salm. 50.
 
@@ -4370,6 +4436,8 @@ Considera que aquella fuga del mundo, que consiste en aborrecer su espíritu , e
 
 Gimo, Señor, cuando reflexiono la tibieza y la frialdad con que os he servido, mientras sacrifiqué m: salud , mi vida, y aun mi eterna salvacion al servicio del mundo, Recibid, Padre de las misericordias, la palabra que este dia os doy de huir del mundo y de renunciar sus máximas ; y otorgadme la gracia de que la cumpla hasta el postrer aliento de mi vida,
 
+### Jaculatorias
+
 ¿Quid prodest homini, si mundum universum lucretur, anime verd sue detrimentum patiatur ? Matth. 16.
 
 ¿De qué me sirve ser dueño de toda cel mundo, si pierdo mi alma?
@@ -4463,6 +4531,8 @@ Considera que habiendo los secuaces del mundo tratado mal á Jesucristo, sus mal
 Considera qué cosa puede el mundo hallar que reprender en un hombre virtuoso, en ur verdadero cristiano, que sirve a su Dios con puntualidad, antepone el servicio de Dios al servicio del mundo. Censurale de que obedece ciegamente la ley del soberano Dueño del universo, de que huye de todas aquellas diversiones en que corre peligro de padecer funesto naufragio la inocencia, censurale de que se retira de todos los espectáculos profanos, de que se excusa de todo convite licencioso , de que es recto , sincero, regular, humilde, modesto, amigo fiel, pronto á perdonar por amor de Jesucristo as mas atroces injurias; censurale de que con mucho juicio y prudencia prefiere la doctrina de Cristo á las insensatas y perniciosas máximas del mundo; en suma, nótale y le achaca el que haga en vida lo que á la hora de la muerte le llenaria de desesperacion si no lo hubiera hecho. Esta es la materia de las quejas del mundo, y estos los motivos de sus imaginarias desgracias, Un hombre de juicio, un hombre de bien , y un buen cristiano, ¿deberá hacer mucho caso de tan injustos desprecios? Ninguna cosa honra tanto a, un verdadero cristiano , ninguna acredita mas su rec-titud, su bondad y su buen entendimiento, como el ridículo desprecio que hace el mundo de este sólido y verdadero mérito. Y en vista de esto, ¿será razon temer lo que podrá decir el mundo? será razon ha: cerse eternamente infeliz, y condenarse, pc: el necir miedo de no merecer la aprobacion y la benevolencia del mundo?
 
 ¡Ah Señor, demasiadamente he sido hasta aquí el juguete y la burla de mis vanas ilusiones en este importantisimo punto! Pero confio en vuestra misericordia infinita me haréis la gracia de que me ria en adelante del menosprecio de un fantasmon de amo imaginario , y que haga burla de él en lugar de que él la haga de mi,
+
+### Jaculatorias
 
 Filii hominum , usquequo diligilis vanitatem el queritis mendacium ? Salm. 4.
 
@@ -4565,6 +4635,8 @@ Considera que el origen mas comun del desórden de las costumbres en el mundo, y
 Lo mismo á proporcion se puede decir de la relajacion de las personas religiosas. En perdiendo el gusto á la oracion, está achacosa el alma. Si al disgusto se sigue la indiferencia, y á esta el abandono de aquel santo ejercicio , ¿ qué medios , qué armas restan ya al pobre religioso contra tantos enemigos como le combaten? Los religiosos que dejan la oracion comienzan a cobrar tedio a su estado, háceseles su yugo insoportable, y al cabo paran muchos en la infelicidad de abandonarle.
 
 ¡O Señor, y qué dolor es el mio por haber hecho hasta aqui tan poco aprecio de una obligacion tan indispensable, y de un medio tan efica\>corno necesario! Resuelto estoy, mediante vuestra divina gracia, á reparar en adelante lo mucho que he perdido por mi tibieza y por mi relajacion. -
+
+### Jaculatorias
 
 In meditatione mea exardescet ignis. Salm. 38. En la fragua de la meditacion se avivará en mí el fuego de vuestro santo amor, ó Dios y Señor mio.
 
@@ -4695,6 +4767,8 @@ Ecce. No solo en esta vida es la imágen de la santa cruz el mayor testimonio de
 Ecce , dice esta misma imágen á los predestinados ; Ecce , hé aquí á quien debeis vuestra felicidad eterna. Comprended bien el exceso de su amor, la inmensidad de su ternura. Ellos la comprenderán ; y de este conocimiento nacerá aquel consuelo, aquella alegría, aquellos impetus de amor, aquellos filiales recursos , aquellos movimientos de gratitud y de profundo reconocimiento de que estará continuamente penetrado su ¡corazon
 
 ¡Ay dulce Jesus mio! ¿qué efecto causará en mí, durante la eternidad, la memoria de tu muerte? ¿Será para mí objeto de consuelo ó de desesperacion? Pera al! para conocerlo no tengo mas que examinar los efectos que ahora me causa en vida. Espero en vos, divino Salvador mio, que con vuestra gracia me servira la cruz en vida de regla para vivir, en muerte de fundamento para confiar, y despues de ella de motivo para alegrarme por toda la eternidad. Así sea.
+
+### Jaculatorias
 
 ¿ Quid retribuam Domino, pro omnibus que retribuit mihi ? Calicem salutaris accipiam. Salm. 115.
 
@@ -4841,6 +4915,8 @@ Son amargos los trabajos, es verdad; pero tambien eran amargas las aguas de Mar�
 De este principio nacieron aquellos ardientes deseos de padecer que se admiran en todos los santos. De este manantial brotan aquellos torrentes de consuelos interiores, que los sentidos no son capaces de ccncebir, y que inundan las almas purificadas con los trabajos. ¡Ah mi Dios, y qué escondido está este tesoro , y qué poco estimado es este secreto de los prudentes del siglo! Pero en la muerte se conocerá, y por toda la eternidad se sabrá cuan estimable era este secreto , y cuán precioso este tesoro, Dadme un entendimiento ilustrado con las luces de la fe, dadme un corazon que ame á Dios verdaderamente, decia san Agustin, y él entenderá lo que le digo, y él conocera esta verdad, y él percibirá maravillosamente esta doctrina.
 
 Mi buen Jesus, ¿cuándo seré yo de este número? ¿Es posible que me he de contentar con asentir 4 estas verdades, con aplaudir estas reflexiones , y con hacer grandes elogios de los trabajos solo cuando los veo en otros? Pues qué , ¿no quiero yo ser contado entre vuestros discipulos? Pero ¿cómo puedo serlo, si no llevo mi cruz, si no amo á la cruz, si no quiero estar toda la vida clavado en la cruz? Dadme, Señor, este amor a la santa cruz; haced que sea para mi insulso y fastidioso todo otro gusto que el gusto de la cruz; dadme, Señor, vuestro amor, y yo amaré la cruz,
+
+### Jaculatorias
 
 Placeo mihi in infirmitatibus meis, in contumeliis, in persecutionibus , in angustiis pro Christo, 1. ad Cor. 12.
 

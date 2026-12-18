@@ -88,6 +88,8 @@ Amarse uno á sí mismo, es desearse bien; pues es muy cierto queminguno se dese
 
 Hasta este momento, Señor, no habia comprendido yo el verdadero sentido, el secreto y toda el alma de vuestras palabras, Mi amor propio me tenia engañado; por mucho tiempo me ha tenido gimiendo, sin advertir yo, 0 á Jo menos sin querer desengañarme de que él era el enemigo de mi quietud y demi salvacion. Ya conozco hoy mi ilusion, y Ja detesto; estoy resuelto con vuestra divina gracia á no amarme en adelante, sino como se amaron todos los que hicieron profesion de ser vuestros verdaderos discípulos.
 
+### Jaculatorias
+
 Defecit caro mea et cor meum : Deus cordis mei, et pars mea Deus in eternum. Salm. 72. Ya no habrá mas delicadeza, ya no habrá mas amor propio; vos, Dios mio, Dios de mi corazon, vos solo le poseeréis todo en adelante.
 
 Bceati omnes qui diligunt te , et quí gaudent super pace tua. Tob. 43. Bienaventurados los que no aman otra cosa que á vos, Dios mio; los que no hallan otro placer ni otro gusto que en agradaros y amaros.
@@ -205,6 +207,8 @@ Considera los bienes espirituales que logran los cristianos por el beneficio que
 ¡Oh! y con cuántarazon exclamaba san Agustin (1): « Vivís, sentis, entendeis, sois hombres; pero¿ qué » beneficio puede compararse con ser cristianos? S Sino » fuéramos esto, ¿qué provecho nos traeria el ser » hombres? El ser cristianos hace que pertenezcamos » á Cristo. Enfurézcase el mundo contra nosotros, » enhorabuena; no nos contrastará, porque somos » posesion de Cristo. Lisonjéenos, adúienos; no nos » llegará a seducir, porque somos posesion de Cristo, » Alegrémonos, pues , dice en otro lugar (2), y demos » rendidas gracias á nuestro Dios, no solamente por- » que fuimos hechos cristianos, sino porque fuimos » hechos en cierta manera el mismo Cristo. ¿Lo enten- » deis, hermanos? ¿comprendeisla gracia singular que » Dios ha derramado sobre nosotros? Admiráos, rego- » cijáos; fuimos hechos Cristo. Porque si él es nuestra » Cabeza y nosotros sus miembros, entre él y noso- » tros componemos un todo, que es un hombre en- » tero, el cual es Cristo. » Beneficios son estos que debieran ocupar siempre tu memoria, y llevarla dulcemente á aquel feliz principio de donde manaron tantas consecuencias y circunstancias para que tú fueses cristiano. Este principio fué la predicacion de los varones apostólicos; sé, pues, agradecido , y estima debidamente sus trabajos, sus afanes y y su martirio. ¡O Dios mio, yo os alabo por todos . dones, y conozco que todos me vienen de tu mano!
 
 (1) Serm. 50. — (2) Tract. 21,in Joan.
+
+### Jaculatorias
 
 Tu illuminas lucernam meam, Domine : Deus meus, illumina tenebras meas. Salm. 47.
 
@@ -327,6 +331,8 @@ Quiso el Padre Eterno que su Hijo fuese ofrecido por las mismas manos de María.
 Virgen santisima , estais vos muy interesada en que yo me salve, y así no permitiréis queme pierda. Despues de Dios, vos sola sois todo mi consuelo, así como despues de Dios vos sola sois tuda mi confianza. Vos
 
 Jofrecisteis vuestro precioso hijo a su Eterno Padre por mi salvacion; no permitais que este mismo peneficio se convierta en mi mayor ruina únicamente por culpa mia. Alcanzadme, Señora, aquélla pureza de alma y cuerpo sin la cual ninguno acierta á agradaros. Conseguidme la gracia de que observe exactamente la ley, de que ame y sirva á mi Dios con per- ” severancia, de que os profese siempre la mas tierna devocion. Dadme grata licencia para que toda la vida y enla hora de mi muerte os trate como á mi buena madre; y no permitais cometa jamas delito alguno que me haga indigno de ser contado en el número de vuestros fieles siervos y de vuestros amantes hijos. Asi sea.
+
+### Jaculatorias
 
 Monsfra te esse matrem; sumat per te preces , qui pro nobis natus , tulit esse tuus.
 
@@ -457,6 +463,8 @@ Consideremos la alegría de un san Blas delante de su cueva, y rodeado de lieras
 Mi Dios, aun cuando fuera cierto que el mundo rebosase en placeres verdaderos, aun cuando sus delicias fuesen herencia de sus parciales, ¿habia yo de buscar mi felicidad en otra parte que en vuestro santo servicio? Pero siendo cierto que serviros á vos es reinar, siendo innegable que fuera de vuestro servicio ho hay placer, no hay gusto verdadero, ¿podré dudar ni por un solo instante si me he de resolver á amaros y serviros?
 
 No, Señor, no delibero ni un momento ; conozco la falsedad y la nada de todos los gustos del mundo ; renúnciolos, detéstolos de todo mi corazon ; no quiero otros que los que se encuentran en amaros sin intermision , y en serviros con fidelidad.
+
+### Jaculatorias
 
 Quám bonus Israel Deus, his qui recto sunt corde ! Sal. 72, ¡ Qué bueno es el Señor para todos los que le sirven con un corazon recto y sano!
 
@@ -600,6 +608,8 @@ Los santos si que fueron prudentes y discretos en no aplicarse mas que á cultiv
 
 No tengo , Señor, otro recurso que á vuestra misericordia infinita. Perdido soy, condenado soy para siempre, si me juzgais segun el rigor de vuestra justicia. Disteisme, Señor, talentos; pero ¿cómo he usado de ellos? Mas en fin, concededme todavía un poco de tiempo, ó dulce Salvador mio, que yo os daré buena cuenta; asistidme con vuestra gracia, y dejaré de ser en adelante siervo inútil y perezoso.
 
+### Jaculatorias
+
 Servus tuus sum ego : da mihi intellectum ut sciam testimonia tua. Salm. 118. Esto es hecho, Señor, voy á serviros con fidelidad ; concededme la perfecta inteligencia de vuestros santos mandamientos,
 
 Tempus faciendi , Domine. Salm. 113.
@@ -724,9 +734,13 @@ Dudar de los dogmas de nuestra religion es infidelidad. ¿Seremos mas fieles si 
 
 ¡Ah, mi Dios, y cuánto tengo de que acusarme! Todo lo puedo, todo lo debo temer a vista de las verdades prácticas de mi religion : ellas forman mi proceso; pero ¡dulce Jesus mio! apelo al tribunal de vuestra misericordia; y pues me habeis hecho la gracia de abrirme los ojos para conocer mis descaminos, espero no me negarcis la de darme tiempo para repararlos, y para que de hoy en adelante arregle mi vida álas verdades que creo.
 
+### Jaculatorias
+
 Beatt, qui scrutantur testimonia ejus , ún toto corde . exquirunt eum. Salm. 118. Bienaventurados , Señor, los que instruidos de vuestra santa ley, Ja practican, y os buscan de todo su corazon.
 
 Gressus meos dirige secundum eloquium tuum, el non dominetur mei omnis injustitia. Salm. 118. Dirigid, Señor, mis pasos por la senda de vuestros mandamientos ; y no permitais que me deje dominar de algun pecado.
+
+### Propósitos
 
 1\. Ten presente que los mandamientos de la ley de Dios son tan de fe comolos artículos, El mismo Señor que nos enseñó los unos nos enscñó los otros; y tan de fe es que para salvarnos es menester vivir segun el Evangelio, como lo es que Jesucristo es nuestro Salvador. Pues dedica hoy algun espacio de tiempo para examinar seriamente y sin lisonjearte si has vivido hasta aquí segun el Evangelio. ¿Formarán un fiel retrato tuyo la caridad , la pureza , la rectitud , Ja humildad de corazon, la mortificacion , la modestia y todas las demás virtudes cristianas? ¿Te ha merecido el mayor cuidado el negocio de tu salvacion, y has empleado ó empleas mucho tiempo enla solicitud de este importante negocio ? No te contentes con una ojeada superficial, indaga bien la virtud que te falta. Pero no basta hacer este descubrimiento : aunque te hallares destituido de todas las virtudes, no te pares aquí, ni te desalientes : escoge dos ó tres virtudes de aquellas que te son mas necesarias ; y pidiendo al Señor con fervor y zelo las gracias que necesitas para practicarlas, resuélvete generosamente á comenzar desde luego su ejercicio, propaniendo repetir sus actos en cuantas ocasiones se ofrecieren. Estos propásitas, escritas en un papel, ponlas por registro en el breviario, 6 en el librito de tus devociones, ó Aa los piés del crucifijo ante quien haces oracion, q fenlos en la mesa donde esten siempre a la vista para acordarte en lo que debes trabajar. Conduce mucho esta diligencia para fijar nuestros propósitos, y sirve admirablemente para hacer menos ineficaces nuestras resoluciones.
 
@@ -834,9 +848,13 @@ No nos ha dado Dios la vida sino para trabajar toda ella en el negocio de nuestr
 
 ¡O Dios mio! si estas reflexiones que ahora estoy haciendo , ó por mejor decir, si la gracia que me haceis de que haga estas reflexiones, no me empeña en trabajar sin dilacion desde este mismo punto seriamente en mi eterna salvacion, ¿a qué podré esperar? Todo lo espero, Señor, de vuestra misericordia; vos me quereis salvar, yo quiero salvarme: ¿pues de quién dependera que me condene?
 
+### Jaculatorias
+
 Tuus sum ego, salvum me fac. Salm. 148. Vuestro soy, Señor, salvadme.
 
 Sic currite ul comprehendatis. 4. Cor. 9. Trabajad, corred de suerte que merezcais el premio,
+
+### Propósitos
 
 4\. No hay verdad en nuestra religion en que mas fácilmente se convenga que en esta; y con todo eso puede ser que tampoco la haya menos eficaz. Ingenuamente se confiesa que nada se ha hecho por salvarse; ¿pero qué fruto se saca de esta confesion? Acaso ningun otro sino hacernos mas delincuentes, Se ve, se palpa que ni siquiera se ha dado principio á este negocio : la edad va creciendo cada dia; quiza va ya volviendo hácia el ocaso ; y ¿qué diligencias se hacen? ¿qué medidasse toman? En buena fe, ¿esta esimpiedad Ó es locura? Seguramente es uno y otro. Sé mas prudente y mas cristiano. Tu conciencia te está reprendiendo tu inaccion; no se pase este dia sin que des algnna prueba de tucelo. ¿Tienes que hacer alguna restitucion? ¿tienes que perdonar alguna injuria? ¿subsisten aun los fatales lazos que formó aquella pasion? ¿hay alguna ocasion próxima de que debas apartarte? ¿es menester sacrificar alguna victima? pues haz cl sacrificio antes que se acabe el dia; visita a aquella persona con guien estás tan enojado; haz luego esta restitucion, Ó á lo menos comienza á tomar tus medidas para hacerla. Acaso tendrás necesidad de hacer una confesion general; no la dilates hasta la Pascua, hazla luego, y comienza desde hoy á prepararte para ella. Ese juego, esas malas compañías , esa frecuencia de aquella casa, esos espectáculos son impedimentos, son tropiezos de tu salvacion : ten el consuelo de haberlo reformado, de haberlo cortado todo antes que el dia se pase, y de poder decir á la noche : Esto es lo que hoy he hecho por mi salvacion.
 
@@ -1086,6 +1104,8 @@ Todo nos predica nuestra conversion. La prosperidad y las desgracias, la salud y
 
 ¿Señor, que es lo que yu debo esperar si no me convierto en este mismo dia? Muchas veces he tenido pensamiento de enmendar mi vida , de reformar mis costumbres, deromper estos lazos, de cortar aquellas amistades, de dejar aquellas diversiones poco cristianas; todos estos deseos, todos estos proyectos de conversion han sido estériles hasta aquí; pero lleno de confianza en vuestra misericordia , espero que no será lo mismo de los que formo al presente.
 
+### Jaculatorias
+
 Surgam , el ibo ad Patrem. Luc. 15.
 
 No, mi Dios, ya no me paro á deliberar ; arrójome en vuestros brazos como en los de mi amoroso padre, desde este mismo punto, sin otra dilacion quiere ser vuestro.
@@ -1201,6 +1221,8 @@ Suélense abrigar ciertos vicios á la sombra de ciertas virtudes. No es uno imp
 Toda nuestra confianza debe fundarse en la misericordia de nuestro buen Dios, la vida y la muerte de Jesucristo deben alentarla; pero ¿hemos de sacar motivo de esta misma confianza para ser mas ingratos, menos piadosos, mas cobardes? Se falta á la obligacion, se niega ó se dificulta la obediencia a las divinas inspiraciones , se sirve á Dios con violencia Ó de mala gracia; y en medio de eso todo el mundo se promete tener parte en sus favores. Si un criado se prometiera semejante liberalidad de un amo á quien en todo hubiese desobligado, ¿se diria que este hombre fundaba bien su confianza?
 
 ¡ Ah Señor ! toda mi confianza la tengo colocada en YOS ; pero de hoy en adelante no será como hasta aquí una confianza presuntuosa y falsa. Bien sé que no debo contar sino con vuestra infinita misericordia, mas no cerraré ya las puertas de ella con mis iniguidades. Conozco que nada he hecho hasta ahora, y que no me puedo fundar sino en vuestra bondad y en vuestra gracia; haced, Señor, que desde este mismo punto sienta los efectos de una y otra.
+
+### Jaculatorias
 
 Tunc non confundar, cum perspexero in omnibus mandalis tuis. Salmo 118, Nunca estará mejor fundada mi confianza , que cuando estribara en la perfecta obediencia á vuestra ley.
 
@@ -1325,6 +1347,8 @@ No hay virtud tan delicada, ninguna mas expuesta, ninguna tiene tantos enemigos.
 Esas personas mundanas eternamente expuestas sin el menor preservalivo al aire mas contagioso; esas personas inmortificadas que no saben negar el mas mínimo gusto á sus sentidos; esos hombres, esas mujeres del gran mundo que pasan sus dias en una delicada ociosidad, que hacen profesion de ser poco devotas, y por consiguiente poco cristianas ; esas gentes que se desvian de los sacramentos, ¿tienen una vida muy inocente y muy pura? Si eso es así, no es menor milagro que el de Daniel, metido toda una noche en el lago de los leones sin ser despedazado; no es menor maravilla que la de los tres mancebos Israelitas en medio de las llamas del horno, sin que les tocasen en un pelo. ¡Ah, Señor! este voluntario atolondramiento en el peligro ¿no será acaso para perecer en é' con menos susto, con menos remordimiento?
 
 No permitais, divino Salvador mio, que me suceda esta desdicha. Conozco el mérito y la importancia de esta delicada virtud, no ignoro los peligros, y estoy resuelto á tomar todas las precauciones para no caer en los lazos; pero con todo esto solo cuento con vuestra gracia, la que pido con confianza, y espero de vuestra infinita bondad.
+
+### Jaculatorias
 
 Cor mundum crea in me, Deus, el spiritum rectum innova in visceribus meis. Salm. 50. Criad , Dios mio , en mí un corazon limpio y puro; renovad en mis entrañas un espiritu recto, sin el cual esimposible agradaros.
 
@@ -1476,6 +1500,8 @@ Uno que estuviese condenado á muerte por sentencia irrevocable, ¿podria alegra
 
 Señor, ¿y despues de tudas estas reflexiones incurriré yo en la misma falta? No, dulce Jesus mio, no” quiero yo mas arriesgar mi salvacion; de hoy en adelante miraré el dia presente como si fuese el postrero de mi vida; viviré, mediante vuestra divina gracia, como si en aquel dia hubiera de morir,
 
+### Jaculatorias
+
 Paucitatem dierum meorum nuncia mihi. Salm. 101.
 
 Haced, Señor, que siempre tenga presente la brevedad de la vida, y la incertidumbre de la hora de la muerte.
@@ -1579,6 +1605,8 @@ Considera que aunque en los tiempos presentes no hay tiranos que persiguen á lo
 Lo cierto es que no tenemos valor para resistir ála inclinacion poderosa de nuestras pasiones , ni osamos rechazar el impetu con que nos asaltan. Ellas nos inclinan á la ambicion, á la avaricia, al ocio, ála deshonestidad, alrobo, a todo género de vicios. El mundo siempre falaz y lisonjero nos convida en cada una de estas cosas con un torrente de conveniencias y de gustos. Por otra parte, la razon, Dios y su ley santa nos imponen el desprecio de los deleites, la abnegacion de sí mismo , la santa humildad , la mortificacion cristiana, el amor á los enemigos, y todas las virtudes: pues todas sin exceptuar ninguna se nos intiman en el Evangelio. Y ¿qué es lo que nosotros hacemos en semejantes circunstancias? ¿Tenchimos el pecho de aquella soberana fortaleza que sabe contrarrestar todo cl poder de nuestros enemigos? ¿Clamamos al Dios de las misericordias, diciendo con el profeta : Señor, amparudme, que me violentan mis contrarios? ¿Cooperemos á la virtud del Espíritu Santo, que siempre está pronta á derramarse en nuestros corazones, con tal que nosotros le pidamos con procederes y confianza de hijos? Nada de esto hacemos por lo regular; antes bien, llenos de temor y cobardía, nos dejamos dominar de nuestros enemigos. Miramos sus placeres, sus honras, sus riquezas con un microscopio que nos hace temibles sus fuerzas, y casi imposible por nuestra parte la victoria. Creemos por otro lado que los altos montes de virtud adonde subieron los justos, son para nosotros inaccesibles : ¡ O cristiano ! vuelve en tí; mira que todo eso es error; todo es ilusion; todo es efecto del miedo y cobardía con que peleas. Ármate de fortaleza, y no dudes del vencimiento.
 
 Cuantos placeres imaginas en los mundanos, otros tantos son fantásticos y fingidos; y por el contrario, todo cuanto piensas que es horror y lágrimas en la virtud, todo es tranquilidad , sosiego y delicias. Desnudate de la preocupacion con que el mundo y la costumbre te tienen engañado. Aclara tus ideas, y conoce bien qué es aquello á que con razon y justicia debes dar el nombre de deleite. Convéncete que este no se halla entre el tumulto de mil deseos no saciados ; sino en aquella alma afortunada que ama lo que debe, y vive con reposo entre los movimientos tempestuosos del mundo. Entrate por un momento en el corazon del cortesano, del poderoso, del monarca mismo; ningun tesoro encontraras alli, ninguna multitudale criados, ningunos poderosos ejércitos; sino cuidados, temores, zelos, sospechas, deseos, impaciencias, rivalidades, inquietud perpetua, verdadera desventura. Éntrate ahora en el de aquel monje ó frailecito retirado, desconocido enteramente del mundo, y cuyos deseos no salen del rincon de su celdilla pobre, sino para dirigirlos al cielo, que espera poseer, lleno de una sencilla confianza en la misericordia de Dios y en sus obras. ¡Qué sosiego reina en su corazon! ¡qué apacibilidad en su semblante! ¿qué dulzura en sus palabras! ¡Qué hartura encuentra en el ayuno! ¡qué satisfaccion en la penitencia! ¡qué alegria interior en las lágrimas que derrama! En vista de esto, ¿noes cobardía culpable no atreverse á despreciar los bienes con que el mundo está en guerra, puesto que son, males verdaderos, y tener miedo para seguir los caminos de la virtud, en donde únicamente se encuentra felicidad verdadera, y aquella dulce paz de todos deseada?
+
+### Jaculatorias
 
 Deus meus adjutor meus, et sperabo in eum. Salm. 47. Mi Dios es toda mi ayuda, y en él colocaré toda mi esperanza.
 
@@ -1710,6 +1738,8 @@ Convenimos en que en todo hay que temer. Precipicios por todas partes; apenas se
 
 ¡ AhSeñor, qué lastimosa es nuestra conducta! ¡ qué funesta! ¿Cuándo, amable Salvador mio, cuándo abriré yo los ojos á mi desgracia? Será, Señor, desde este mismo punto, mediante vuestra divina gracia; y mi cuidado en evitar los peligros de mi salvacion, mis precauciones, mi temor, probarán de aquí adelante la sinceridad de mi arrepentimiento y de mis propósitos,
 
+### Jaculatorias
+
 Exultatio mea, erue me d circumdantibus me. Salm. 31. Mi Dios , mi Salvador y mi alegría , librame de tantos peligros como por todas partes me rodean.
 
 Eripe me de luto, ut non infigar : libera me ab úis qui oderunt me. Salm. 68.
@@ -1813,6 +1843,8 @@ Consiaera la fidelidad con que estos santos mártires correspondieron al benefic
 Considera que ninguna cosa condena tanto nuestra delicadeza y nuestra cobardía como la mortificacion y la magnanimidad de los santos mártires. Aquellos héroes del cristianismo fueron hombres como nosotros, sujetos á las mismas pasiones que nosotros, expuestos á los mismos, y aun a mayores peligros que nosotros, padeciendo las mismas miserias, tropezando en los mismos estorbos que nosotros. Ellas profesaban la misma religion que nosotros, y nosotros no creemos en evangelio diferente del que creian ellos. Ni hay que excusar nuestra falta de valor con la falta de auxilios y de gracias; muchos de nosotros puede ser que hayamos tenido y que tengamos muchas mas de los que tuvieron ellos; pero lo que no admite duda, es que todos tenemos las que nos bastan para ser santos, si queremos. Y si es cierto que ellos tuvieron con preferencia de nosotros aquellas gracias , aquellos auxilios extraordinarios que era menester para ser mártires, fué porque cooperaron con fidelidad á las ordinarias y comunes. Y ¿quién nos quita a nosotros el corresponder á ellas como ellos correspondieron? Si no logramos la dicha de morir por la fe, en nuestra mano esta vivir arreglados á las máximas del Evangelio. Los tres mártires fueron religiosos; san Juan de Goto y Diego Kisai aun no habian salido del estado de novicios ; pero la observancia de la ley, Ja humildad y la devocion obliga en todos los estados y en todas las edades. Pablo Miki predicaba la fe con elocuencia, confruto , haciendo su celo maravillosas conversiones. Todos podemos ser predicadores, todos podemos convertirnos en apústoles; estén llenos de Dios nuestros corazones, y nuestras palabras, nuestras conversaciones harán conquistas á Jesucristo. Bien puede alguno no tener talento para hablar; bien puede no tener ocasion de exhortar ó de persuadir; pero ninguno hay que no pueda predicar eficazmente con el ejemplo. Ya se viva en comunidad , ya en casa particular; ¿qué bienes no produce en los que viven debajo de un mismo techo, y obligados á una misma regla, la vida ejemplar de los fervorosos y de los perfectos? ¿Qué bien no hace en toda su casa un padre, una madre de familia, cnya virtud, cuya vida ordonada y cristiana es una exhortacion, es una mision perpetua ? El grande arte de la virtud se aprende mejor con los ojos que con los oidos. Pierden toda su fuerza los mejores consejos cuando el que los da practica lo contrario de lo que aconseja. Crita mucho al alma la vida ejemplar mas muda, y siempre grita con fruto. La cruz no era menor cruz para los santos mártires del Japon, que para todos los demás fieles : con todo eso suspiran por ella, la abrazan tiernamente , aunque saben que en ella han de acabar su vida. Nosotros profesamos la misma religion, creemos las mismas verdades, seguimos el mismo Evangelio; ¡pero qué diferencia tan monstruosa hay entre nuestra vida y la suya! ¿Y esperaremos no obstante la misma suerte y la propia recompensa?
 
 Vos, Señor, que sois tan Salvador nuestro como lo fuisteis de los santos mártires, no permitais que se pierdan en nosotros cestas reflexiones ; aumentad nuestra fe; encended nuestro corazon con la misma caridad; alumbrad nuestras almas con las mismas luces; y haced por vuestra misericordia que siendo fieles á vuestra gracia, trabajemos eficazmente de hoy en adelante en el único negocio de nuestra salvacion.
+
+### Jaculatorias
 
 Pretiosa in conspectu Domini mors Sanctorum ejus. Salm. 445. ¡Qué preciosa es, Señor, en vuestros ojos la muerte de vuestros santos!
 
@@ -1942,6 +1974,8 @@ Qué! ¿aquellas otras personas tan inmortificadas , que, bajo un exterior de pi
 
 ¡Mi Dios, cuánto tengo que reprenderme! y ¿cómo sufriré algun dia los cargos que vos me haréis si desde hoy no comienzo á hacer penitencia? Veo la precision, conozco la necesidad indispensable ; todo lo arriesgo , si la difiero; mas aunque supiera que habia de morir dentro de veinte y cuatro horas, quiero tener el co suelo de haber comenzado.
 
+### Jaculatorias
+
 Recogrtabo tibi omnes annos meos in amaritudine anime mee. Isai, 38.
 
 Señor, de hoy en adelante repasaré delante de tí mi mala vida en la amargura de mi corazon.
@@ -1981,6 +2015,8 @@ Informado el emperador del estado de la causa, ordenó que fuesen en su compañ�
 Atemorizado tambien el mismo emperador, y temiendo alguna sedicion, salió de la ciudad; pero encaprichado siempre cn el dictamen de que las maravillas que obraban nuestros santos eran efectos del arte mágico , creyó neciamente que podia ser medio para hacer inútil su arte el irles conduciendo por varias ciudades de Italia. Con esta extravagante idea, mandó que fuesen llevados á Milan en compañía de uno de sus oficiales, llamado Calocero, cl cual se habia convertido 4 la fe 4 vista de tantos prodigios. No es fácil expresar cuantos y cuán varios géneros de tormentos tuvieron que padecer, ni cuántas y cuán gloriosas victorios consiguieron. Llenáronles la boca de plomo derretido, rompiéronles los huesos, quémaronles los costados con láminas ardiendo. En este suplicio exclamó Calocero : Rogad ú Dios por mi, 0 santos mártires, y pedid!e me de fortaleza para sufrir el rigor del fuego que me atormenta. Habiendo hecho oracion los dos hermanos, no sintió Calocero mas dolor, y pocos dias despues consiguió la corona del martirio.
 
 Pasó el emperador desde Milan á Roma y á Nápoles, y ordenó que los dos santos hermanos le siguiesen en todas estas jornadas, sin advertir que era soberana disposicion del cielo, para que por este medio hiciesen nuevas conquistas en las tres mas famosas ciudades de ltalia. En todas partes padecieron crueles tormentos por Jesucristo , y en todas su invicta paciencia y las maravillas que continuamente obraban, convertian á la fe innumerables gentiles. En fin, volviéndolos á conducir á Brescia cargados de palmas y de laureles, despues de tan repetidos triunfos, consumaron su glorioso martirio, habiéndoseles cortado la cabeza fuera de la ciudad en el camino que va á Cremona, hácia el año de Jesucristo de 422. Desde entonces los venera la ciudad de Brescia nor patronos suyos, conservando ¡Sus preciosas reliquias en ura urna de mármol, sostenida de seis columnas de la misma materia, en la propia iglesia que es titular de su nombre.
+
+### Martirologio romano
 
 En Brescia, la fiesta de los santos Faustino y Jovita, martires , los cuales sostuvieron victoriosamente muchos combates por la fe de Jesucristo en tiempo del emperador Adriano, y alcanzaron la gloriosa cornna del martirio,
 
@@ -2061,6 +2097,8 @@ Ninguno hay que rro tenga mucho que padecer en este mundo. Tn todos los estados 
 ¿Qué frutos ha dado nuestra penitencia? Frutos secos y amargos; porque ni los ha sazonado, ni los ha hecho jugosos el riego de la gracia. Frutos perdidos, porque los avinagró el mal humor y el desabrimiento con que acompañamos la misma penitencia. Frutos inútiles, porque la reincidencia en los vicios, la pereza y la falta de perseverancia, los impidieron que madurasen : y esta es toda la provision que llevamos; y esta toda la carga con que salimos de este mundo para emprender el largo viaje de la eternidad, y para comparecer ante el tribunal de Dios.
 
 Señor, por vuestra infinita misericordia todavía estoy en paraje de hacer menos infructuosa mi penitencia; confieso que por áspera , por rigurosa, por prolongada que fuese,nunca corresponderia á mis maldades; pero con el auxilio de vuestra divina gracia, espero hacer de hoy en adelante frutos grandes de penitencia ; y tales, que por vuestra infinita piedad os digncis de aceptarlos.
+
+### Jaculatorias
 
 Laboravi in gemitu meo , lavabo per singulas noctes Tectum meum : lacrymis meis stratum meum rigabo, Salm. 6.
 
@@ -2195,6 +2233,8 @@ El camino que nos conduce al reino de los cielos es la perseverancia en los ejer
 ¡O insensatos Gálatas ! gritaba el apóstol , ¿quién os fascinó , quién os pervirtió con una especie de encanto para que tan cobarde y tan vergonzosa mente abandonaseis el partido de la virtud? ¿Con cuánta razon se podria hacer á muchos la misma pregunta? ¿Qué se hicieron aquellos santos propósitos, aquellas grandes trazas, aquel plan de conversion y de reforma? Tú hiciste á Dios mil protestas al pié de los altares; tú has dado tantas palabras expresas á los confesores en el santo tribunal de la penitencia; tú debieras ser ahora muy regular y muy edificativo ; pero ¿eres acaso mejor cristiano? ¿No has vuelto á ver aquella persona, escollo fatal de tu firmeza y de tu constancia ? ¿no te has vuelto á meter en aquellas ocasiones de tanto pe- Jigro para tí? ¿te has enmendado del todo en esos discursos libres, en esas conversaciones desarregladas, ó por lo menos atestadas de murmuracion y faltas de caridad?
 
 Habias echado ya los fundamentos de una vida cristiana, y aun espiritual ; ¿quién te quitó que levantases ese santo edificio? Esperabase mucho de unos principios tan felices, y en un momento se desvanecieron todas esas esperanzas. Si al fin se habia de parar en esto, ¿para qué fué meter tanto ruido, adelantar tantos pasos? ¿para qué acercarte tanto ala fuente de las gracias? Los motivos de tu primera conversion todavía subsisten ; los mismos son hoy que entonces cran : Christus hert, et hodie, ipse et in secula. Cuando dí palabra a Dios de mirar siempre con horror este pecado , de huir la ocasion de cometerle, de entablar una vida regular y fervorosa , creí firmemente que así me lo dictaba mi religion y mi conciencia. ¿Engañéme acaso en eso? ¿No era el Espiritu de Dios el que me hacia pensar y obrar de aquella manera? ¡Mi Dios, qué motivos tan poderosos, y aun qué auxilios tan eficaces para perseverar son estas mismas reflexiones ! ¿Pues porqué no las haré, y porqué no me aprovecharé de ellas? Hágolas, Señor, y por vuestra gracia las hago ; no permitais que sean inútiles; yo os pido esta constancia , esta firmeza, esta perseverancia durante la vida, esperando me concedais la gracia de que se continúe hasta la muerte.
+
+### Jaculatorias
 
 Perfice gressus meos in semitis tuis , ut non moveantur vestigia mea. Salmo 46.
 
@@ -2332,6 +2372,8 @@ Considera qué digno de compasion es el que tra- . baja, y no trabaja por Dios. 
 
 ¿Qué es lo que yo busco en mis acciones , Dios mio, cuando no os busco á vos? La estimacion de los hombres: ¡qué cosa mas vana! Algun aplauso: ¡qué cosa mas hueca ! Mi propia satisfaccion, mi propio gusto: ¡que cosa mas superficial y menos duradera! Pero ¡sera posible que yo conozca todas estas verdades, y que no por eso deje de ser ni menos imperfecto ni menos imprudente! Todo lo espero, Señor, de vuestra misericordia, y lleno de una dulce confianza, me atrevo á proponer que de hoy en adelente seréis vos el único objeto, el único motivo y el fin principal de todas mis acciones.
 
+### Jaculatorias
+
 Oculi mei semper ad Dominum. Salm. 2. Siempre tendré fijos mis ojos en el Señor.
 
 Deus meus es tu, et confitebor tibi ; Deus meus es tu, et exaltabo te. Salm. 147.
@@ -2455,6 +2497,8 @@ Hombres ingratos , exclama el profeta , ¿no sois bastante felices en que os hay
 ¡Qué, mi Dios, no estaba yo en el mundo mas que para amaros y para serviros, y he pasado, he perdido la mas bella parte de mi vida sin que acaso os haya amado ni os haya servido ocho dias en toda mi vida, y acaso ni un solo dia!
 
 Pero al hacer esta reflexion no tengo aliento para hablar palabra; callo, Dios mio, callo cubierto de confusion, y apclo únicamente á las voces de mi corazon. lle vivido, he envejecido perpetuamente descaminado; pero vos, Señor, que os dignasteis ir en busca de la oveja perdida y descarriada , no desecharéis á la que por vuestra gracia viene á gemir a vuestros piés, y protesta que ya no quiere servir á otro sino á vos.
+
+### Jaculatorias
 
 Notum fac mihi finem meum : ul sciam quid desit mili. Salm. 38.
 
@@ -2583,6 +2627,8 @@ Mi Dios, ¿y será posible que hombres por otra parte de razon, sugetos de capac
 Es menester resolverse á una de dos, ó á renunciar las máximas y el espíritu del mundo , Ó á renunciar las máximas del Evangelio y el espiritu de Jesucristo, No hay medio entre estos dos extremos. En vano se pretende conciliar estos dos señores ; necesariamente se renuncia al uno, cuando se sigue al otro. Se gusta del mundo, se ama al mundo, se siguen las máximas del mundo ; pues, por mas que uno se llame cristiano cuanto quisiere , que frecuente los sacramentos, que -asista á los divinos misterios , en siguiendo al mundo, no puede ser discípulo de Cristo.
 
 ¡ Mi Dios ! ¿y no es este mi retrato? Por mi librea se puede conocer bien a qué amo sirvo. ¡Ah, Señor, mi dolor y mi arrepentimiento me reprenden muy sensiblemente mi impiedad y milocura ! Despues de haber renunciado tan solemnemente en el bautismo las máximas del mundo, he amado á este mundo, le he servido , me he entregado á él hasta la hora presente; reconozco mi culpa, y la detesto; dignáos, Señor,. recibirme en vuestro servicio; que yo prometo, mediante vuestra divina gracia, seros mas fiel, y vivir Unicamente para amaros y para serviros.
+
+### Jaculatorias
 
 Yanitas vanitatum , et omnia vanitas, Quid habet amplis homo de universo labore suo quo laborat sub sole? Eccl. 4.
 
@@ -2714,6 +2760,8 @@ Qué! un necio, un impío desaprueba la ley de Dios; y ¡yo sacrifico mi deber, 
 
 Bien sé, Señor, que jamás seré siervo Vuestro, si quiero agradar á los hombres; pero esto es hecho, Señor, ya no mas cobardía, ya no mas humanos respetos cuando se trata de serviros. Aunque desagrade á todo el universo, como dé gusto á vos, Dios mio, nada me importa; desde este mismo punto pongo toda mi gloria en serviros á vos, en agradaros á Vos, cuidando poco de agradar ni desagradar á otro.
 
+### Jaculatorias
+
 Dirumpamus vincula eorum, el projiciamus ad nobis jugum ipsorum. Salm. 2. Rompamos ya las cadenas del respeto humano, y sacudamos ya de nuestras cervices la tirania de su yugo.
 
 Deus dissipavit ossa eorum qui hominibus placent : confusi sunt, quoniam Deus sprevit cos. Salm, 52. Complácese Dios en despreciar tambien á los que no hacen caso de su Majestad por complacer á los hombres, y tiene gran gusto de llenarlos de confusion.
@@ -2844,6 +2892,8 @@ El ayuno incomoda; pues digo, ¿acaso el ayuno sc instituyó para el regalo? El 
 
 Señor, pues me habeis hecho la gracia de que conozca y deteste el error en que he vivido hasta aquí, no permitais que este conocimiento sirva solo para poner el colmo a mi pasada infidelidad ; todavía tengo tiempo para daros pruebas de la sinceridad de mi arrepentimiento; esta santa cuaresma en que vamos a entrar será el tiempo que tomaré para mi sincera penitencia ; espero observarla , por vuestra misericordia, con tanta exactitud y con tan escrupulosa puntualidad, que esto mismo acredite bien lo mucho que me he aprovechado de esta meditacion,
 
+### Jaculatorias
+
 Ipse me reprehendo , el penitentiam ago. Job. 24. Pues yo mismo conozco mis pecados, yo tomare A mi cargo hacer penitencia de ellos.
 
 Ego sum qui peccavi, et ego intqué egi. Neg. 24. Pues yo soy el delincuente , pues yo soy el culpado, justo es que tambien sea el penitente.
@@ -2969,6 +3019,8 @@ Créese que el Evangelio esla única regla de las costumbres; que cualquiera otr
 Pero sin detener por mas tiempo los ojos en las úeformidades que presenta á la vista el retrato de los otros, ¡ qué imperfecciones no descubro yo en el mio! Tengo la fe, creo todas estas verdades; pero ¿mis costumbres , mis máximas, mi conducta corresponden a mi fe?
 
 Señor, pues es mucha verdad que nunca desechas á una pobre alma cubierta de confusion, á un corazon contrito y humillado que implora tu misericordia , aqui estoy alentado con nueva confianza. La enorme contradiccion que se halla entre mis obras y mi fe, me asusta y me estremece, pero tu grande clemencia me anima. Confieso con vivo dolor que he desacreditado con mis obras la santidad de mi estado, la pureza de mi religion, la perfeccion del Evangelio; pero resuelto estoy, con el auxilio de vuestra gracia, a reparar en cuanto me sea posible la injuria que os he hecho, por medio de una total reforma de mis costumbres.,
+
+### Jaculatorias
 
 Bonitatem, ef disciplinam, et scientiam doce me : quia mandatis tuis credidi. Salm. 118.
 
@@ -3124,6 +3176,8 @@ Parécete que los santos compraron muy cara la santidad. ¿Costó demasiado á s
 
 ¡O inestimable felicidad, ó dichosa suerte la de los santos! ¿cómo te he podido yo perder de vista ni un solo momento? ¿qué otra fortuna ha podido ocupar neciamente mi ambicion? Señor, el ardiente deseo que ahora me abrasa de poseer tan grande dicha, ¿os ha de hacer olvidar mi pasada insensibilidad? Vos quereis que sea santo; y yo quiero serlo. Esto es hecho, mi Dios, esto es hecho; quiero vivir como los santos para ser santo.
 
+### Jaculatorias
+
 Convertere, anima mea,in requiem tuam : quia Dominus benefecit tibi. Salm. 414.
 
 Vuelve, alma mia, todo tu pensamiento a! descanso eterno que tc espera, y para el cual te crio la bencfica misericordia del Señor.
@@ -3278,6 +3332,8 @@ Es el Evangelio la regla de las costumbres; pero valga la verdad, ¿las costumbr
 
 Dulce Jesus mio, que moriste pendiente en un afrentoso madero por la salvacion de todos los hombres, no permitais que yo sea del número de los que se pierden. Piérdase, mi Dios, el que quisiere ; que por lo que á mí toca, aunque supiera que uno solo habia de salvarse, haria, con el auxilio de vuestra divina gracia, todo lo que pudiese para ser yo ese uno solo.
 
+### Jaculatorias
+
 Salvum fac servum tuum , Dev:s meus, sperantem in te. Salm. 85.
 
 Salvad, mi Dios, a este humilde siervo vuestro, que espera únicamente en vuestra misericordia.
@@ -3401,6 +3457,8 @@ Libre de las caprichosas leyes del mundo y de la tirania de las pasiones, exenta
 Los impíos son esclavos en medio de su imaginada libertad, y los santos están libres entre las cadenas y los grillos. Cuando únicamente se trata de agradar á Dios, cuando se coloca toda la felicidad en servirle, se goza de una libertad cumplida. ¡Ah! si conocieran esta verdad los que tanto suspiran por ser libres, si se dignaran experimentarla, ¡cuánto se compadecerian, cuanto llorarian la triste suerte de aquellos infelices esclavos que huyen del servicio de Dios por miedo de vivir aprisionados!
 
 Conozco, Señor, este error, lamento esta funesta suerte, y lloro con amargo llanto tantos años infelizmente pasados en la miserable esclavitud del servicio del mundo ; pero confio en vuestra misericordia que hoy será el primer dia de mi perfecta libertad, porque tambien será el primero de mi perfecta conversion,
+
+### Jaculatorias
 
 Jubilate Dio omnis terra : servite Domino in letitia. Salm. 93.
 
@@ -3548,6 +3606,8 @@ Como esta va entrando poco á poco, insensiblemente se va domesticando el alma c
 
 Pero ¿de qué servirán, mi Dios, todas cestas reflexiones á una alma tibia , á no ser que por un milagro de vuestra misericordia la hagais vos mismo conocer la desdicha en que se halla? ¿Caerá en cuenta de quien es este retrato, si vos no la decis interiormente que es el suyo? Haced este gran milagro en mi favor, divino Salvador mio, -y conozca yo desde luego que este es el miserable estado en que se halla mi pobre alma. Mucho tiempo ha que vivo totalmente preocupado de una fatal tibieza ; mas no por eso me arrojeis de vuestro amoroso corazon, dulcisimo Jesus mio, mi único refugio y mi único consuclo ; ya no volveré aser tibio con el socorro de vuestra divina gracia, que confiadamente os pido; y desde este mismo instante doy principio á scrviros con fervor,
 
+### Jaculatorias
+
 Ne projicias me in tempore senectulis; cum defecerit virlus mea, ne derelinguas me. Salm. 70.
 
 No me arrojes, Señor, de tu corazon cuando comience á descaecer en tu servicio; y no me abandones tú cuando me abandone el fervor.
@@ -3657,6 +3717,8 @@ Ecce nos reliquimus ormia , el s:cuti sumus te. Señor, decia san Pedro , veis a
 Y porque no se pensase que esta úivina liberalidad se limitaba unicamente á los apóstoles, añadió inmediatamente : Cualquiera que por mi amor dejare su casa y sus hermanos; esto es, cualquiera que me amare con ternura, que me sirviere con fidelidad, que guardrre mis mandamientos con perseverancia, yo seré su premio y su recompensa por toda la eternidad. Sí , ni un solo paso que se dé por Dios sera olvidado; ni un solo cabello que sea arrancado por su amor dejará de ser contado para el premio; ni una sola accion exterior, ni un solo acto interior que tenga á Dics por mo- TiVO, se quedará sin recompensa. ¡O liberalidad! ¡ó prodigalidad divina, y cuánto nos confundes!
 
 ¡Qué dolor, mi Dios, qué desesperacion será la mia en no haber querido servir á un amo tan liberal, que cuenta por servicios los deseos! Esto es hecho, os lo prometo con toda la sinceridad que me ces posible , os amare toda la vida, os serviré hasta el postrero aliento con la mayor fidelidad.
+
+### Jaculatorias
 
 Quám magna multitudo dulcedinis tue quam abscondisti timentibus te! Salmo 30.
 
@@ -3801,6 +3863,8 @@ La limosna, dice Tobias (2), purifica las almas del pecado, consiguiendonos un v
 #### 55/ AÑO CRISTIANO.
 
 Mi Dios, grandisimo dolor es el mio por haber conocido hasta aquí tan poco y tan mal la poderosa virtud de un medio tan eficaz para salvarme. Si no me hailo en estado de dar mucho, espero que tomaréis en cuenta mi buena voluntad, y el deseo de serviros y de honraros en la persona de los pobres. ¡ Será posible, Señor, que pudiendo haceros bien haciéndosele á ellos, dude siquiera un punto en ejeentarlo?
+
+### Jaculatorias
 
 Beatus qui intelligit super egenum et pauperem. Salm. 40.
 

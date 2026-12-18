@@ -100,6 +100,8 @@ O Dios, que 10s concedes la gracia de que celebremos la festividad de tus bienav
 
 Los justos vivirán perpetnamente; su premio está er el Setor, y su contemplacion en cl Altísimo. Por tanto; recibirán el reino de la belleza y la diadema de la hermosura de mano del Señor; porque su diestra los cubrirá y defenderá con su santo brazo. El (Señor) tomará la armadura de su zelo, armará ta criatura para vengarse de los enemigos; vestirá en hugar de cota la justicia ; tomará. por yei= mo el juicio acertado, y por es= cudo inexpugnable la equidad.
 
+### Nota
+
 « Se puede decir queel libro de la Sabiduría es una profética descripcion de la cristiana filosofía, y un compendio de las verdades prácticas de nuestra religion. Prueba de esto es el capítulo quinto, de donde se sacó la epístola presente. No puede haber retrato mas vivo, mas expresivo ni mas natural de la felicidad de los justos, ni de la desgracia de los réprobos, »
 
 ### Reflexiones
@@ -141,6 +143,8 @@ Si una fatal experiencia no nos hubiera familiarizado con este monstruo de iniqu
 Mas, ¡y qué deberán pensar esos mismos, si con sobrescrito de respeto se retiran de la sagrada mesa! ¿Cómo se mantendrán en el viaje, qué fuerzas tendrán para el camino sin la provision de este pan celestial? Quieren huir de la mesa de Jesucristo por no abandonar los vicios y las pasiones que los hacen indignos de sentarse 4 ella.
 
 ¡Ah Señor, y qué dolorosos remordimientos me causan estas reflexiones sobre toda mi vida pasada. Muchas veces os he recibido ; pero ¿qué fruto he sacado de tantas comuniones, que con mucha razon puedo llamar indignas? Mi desvio de ellas no me hace mas inocente. Espero que con vuestra divina gracia la primera me ha de mudar enteramente, y voy á disponerme para hacerla.
+
+### Jaculatorias
 
 Ecce, qui elongant se ú te, peribunt. Salm. 72. Pereceran , Señor, los que se desvian de ti.
 
@@ -220,6 +224,8 @@ Fratres : Non sunt condig- Hermanos : Los trabajos de ne passiones hujas tempori
 
 Vanitati enim ereatura subjecta — los hijos de Díos.El mundo criaest non volens, sed propter do, pues, ha sido snjeto 4 la vaeum qui subjecit cam in spe: - Nidad, no por su voluntad, sino quía et ipsa creatara libera- por la de aquel que le sujetó Ditur A servitnte corruplionis — COn esperanza; porque tambien iu fibertatem glorie filiorum -— el mundo criado será libre de la Dei. Scimus enim quod omuis Servidumbre de la corrupcion creatura ingemiscit, et parti - Cex la libertad de la gloria de los rit usque adhuc: Non solum hijos de Dios. Porque sabemos antem illa , sed et nos ¡psi pri. que todas las criaturas gimen, y mitias spiritus habenies: etipse — Están hasta ahora en los dolores intra nos gemimus, adoptio- del parto. Y no solamente ellas, nem filiorun Dei expectantes, — Sito tambien nosotros, que teneredemptionem corporis nostri, Nos las primicias del espíritu, tambien nosotros genrimos dentro de nosotros mismos,esperando la adopcion de hijos de Dios, la redencion de nuestro cuerpo.
 
+### Nota
+
 « Escribió esta epístola en Corinto el año 57 del nacimiento de Cristo, veinte y cuatro despues de su muerte, y fué enviada por mano de Febé. El ánimo del Apóstol, ó por mejor decir el intento del Espiritu Santo, cra instruir por medio de ella no solo á los fieles de Roma, sino á todos los esparcidos por todo el mundo; y por eso se escribió en griego, que en» tonces era la lengua universal, familiar hasta á las mujeres de Roma, y casi comuna todas las naciones. »
 
 ### Reflexiones
@@ -257,6 +263,8 @@ Considera que no hay cosa mas inútil, menos racional, ni mas nociva que impacie
 \| Cuántas veces precipita la impaciencia en palabras, cuya indiserecion se llora por mucho tiempo! ¡Cuántos impetus, cuantos rebatos han perdido á muchos hombres de bien, y arruinado muchas familias En ninguna cosa se muestra mas la virtud que enla paciencia; ninguna desacredita tanto la devocion; ninguna parece mas contraria á un corazon ver:laderamente cristiano; ninguna echa mas á perder los frutos del buen ejemplo, que un natural inquieto y poco sufrido. Es menester ser uno dueño de sus pasiones; es menester haberlas domado por largo tiempo; es menester haberse hecho mucha violencia para poseer su alma por la paciencia. ¿Sabes por qué cres impaciente? porque no eres mortificado.
 
 ¡Dias mio! ya que me habeis dado á conocer la necosidad que tengo de esta importante virtud, concedédmela por vuestra bondad y misericordia. Señor, pues vos me disteis tantos y tan admirables ejemplos de paciencia, otorgadme tambien la misma amable virtud.
+
+### Jaculatorias
 
 Nonne Deo subjecta erit anima mea? ab ipso enim 'satutare menm. Salm. 61.
 
@@ -358,6 +366,8 @@ Jus:itiam, adepti sunt reoromissioues , obluraverunt ora feonurit, extinxerant i
 
 Justicia, alcanzaron lo que se les habia prometido, cerraron las bocas de los leones, apagiron la violencia del fuego, escaparun del fil) de la espada, convalecicron de su enfermedad, se hicieron estorzados en la guerra, desbarataron los ejércitos delus extraños. Las madres recibieron resucitadus á Sus ltijos que habian muerto. Unos fueron extendidos en potros, y despreciaron el rescate, para hallar inejor resurrección. Otros padecieron vituperios y azules, y además cadenas y cárceles : fueron apedreados , despedazados, tentados, pasados á cuchillo; anduvieron errantes, Ctibiertos de pieles de ovejus y de cabras . necesitados , angnstiados, allizidos: hombres, que ho las mereció el mundo, anduvicron erramtes por los desiertos, las cuevas y cavernas de la tierra. Y tudos estos se hallaron probados por el testimonin te la fe en Cristo Jesus, nuestro Señor.
 
+### Nota
+
 « El intento del Apóstol así en esta epístola como en la que escribió a los Gátatas y á los ltom nos, es mostrar que la verdadera justicia no proviene de la ley, sino de Jesucristo que 10s la comtnicit por ht fe y por su divino Espíritu. Esto lo demuestra en la epístula á los Rominos por la ley moral y por lis obras; en la epistola 4 los Corintios por tas ceremonias legales, y eii esta por los sacrificios, »
 
 ### Reflexiones
@@ -399,6 +409,8 @@ La tranquilidad de la conciencia es el fruto ordinario de la virtud; el que mas 
 Los hombres carnales no comprenden estas espirituales delicias. Dadme, Señor (exclamaba el mismo san Agustin), dadme un corazon penetrado, abrasady de vuestro divino amor, y él comprenderá facilmente este misterio, Parécenos incomprensible, porque nos falta este amor.
 
 Maced, Señor, que yo guste la suavidad de vuestro vugo, otorgándome la gracia de que le lleve con alegría, guardando vuestra ley con fidelidad y exactitud. Si,mi Dios, ámcos yo con generosidad y sin reserva, y entonces experimentaré qué cosatan dulce es amaros.
+
+### Jaculatorias
 
 Tu, Domine, suavis el mitis, et multe misericordie omnibus invocantibus te. Salm, 83.
 
@@ -490,6 +502,8 @@ La epístola es del capítulo 1% del Apocalipsts, in dislas áltis + Audivi voce
 
 En aquellos dias : Of una voz del cielo, que ne decia : Escribe: Bienaventurados los muertos que mueren eu el Señor, Desde alvira, les dice el Espíritu, que descanse de sus trabajos ; porque stis obras los acompañar.
 
+### Nota
+
 “« El Apocalipsis, Ó libro de Jas revelaciones con que favoreció Dios á san Juan en si: destierro de la isla de Pathmos, contiene en 22 capítulos una profecía general del estado de la Iglesia desde la Ascension de Cristo hasta el dia del juicio final, y es como la llave de toda la sagrada Escritura, »
 
 ### Reflexiones
@@ -527,6 +541,8 @@ Ropresentémonos un hombre que viene de una provincia muy distante para un negoc
 ¿Se arrepentirá entonces de no haberse detenido a £ozar algunas fiestas, Ó de no haber disfrutado alguna mayor comodidad cou que pudo hacer la jornada, haciéndola mas despacio? Sobre todo si llega á entender que tantos otras que hacian el propio camino y se hallaban en el mismo caso, 0 por dejarse vencer de las importunas instancias de sus falsos amigos, ó por haber hecho muchas paradas, Ó por querer caminar con todas las convenienetas perdieron el picito, y para colmo de su desdicha, despues de perder toda la hacienda, perdieron tambien la vida en una afrentosa horca. Imagina, si es posible, pensamiento de mayor consuelo, gozo mas puro ni mas sólido, satisfaccion mas completa. Pues todo esto no es mas que una imperfecta figura de lo que pasa en la muerte de los justos. ¡Buen Dios, y qué gusto es hablar en el puerto de los peligros que se corrieron, y dichosamente se evitaron en el golfo! Dos horas despues de la muerte ¡cuánto consuelo causa la memoria de los trabajos que se padecicron por Dios durante cl curso de la vida! ¿Vino jamás al pensamiento de un moribundo el arrepentirse de no haber seguido con mas ardor las locas máximas del siglo; de no haber vivido con mayor regalo; de haber hecho una vida demasiadamente cristiana, recogida y pura; de haber sido mas humilde, mas contenido y mas mortificado de fo que fuera justo? Al contrario, entonces se llora el mucho tiempo que se malogró en las profanas diversiones del mundo; lHórasc el haber amado tanto la profanidad, la vanidad y los pasatiempos; llórasc el haberse dejado Livanizar de los respetos humanos.¡Ah! ¡acaso nuestra vida está unicamente llena de todo aquello que causa cruel dolor, amargo arrepentimiento en la hora de ta muerte!
 
 No permitais, Señor, que algun dia me sirvan de cesta desconsolada materia tan saludables y tan concluyentes reflexiones. Asistidme con vuestra divina gracia para que viva como vivieron los santos, a fin de morir como los santos murieron, y acompañarlos despues en la vida eterna de la gloria. Amen,
+
+### Jaculatorias
 
 Peati mortui, quí in Domino moriuntur. Apoc. 14. Dichosos aquelios que mueren en el Señor.
 
@@ -628,6 +644,8 @@ de la segund: del apóstol san los Corintio:.
 
 lermanos 7 Bemdto sea el Dios y el Padre de muestro Sehor Jesueristo, Padre de misericordías, y el Dios de tudo consuelo , el enal Les constela en toJa nuesira triibuloción, poro que podemos tacntuen tosotros consolar a los que están en cual quiertaf.eció:, por el mismo constelo eo qur somos hos. etros consulidos por ios, Porque asf como abiiedan en n05 otros las tribuliciones de Cristo, asi tamb:en por Cristo es abu dante nuestro consurio, Pero y sermos atribulalos, es para Vuestro cansuelo y salud; ya seamos consolilos, es para yuestro consuelo; ó Ya seamos EXhortados, es para vuestra ins truccion y salud, la cual obra en la tulerancia ie das mismas aflicciones que padecentos tambien nosotros : para que sea firme la confianza que teriemos de vosotros ; sabierdo que asicomo habeis sido partiripantes de las atlicciones, lo servis tambien de la consolaciun en Cristo Jesits nuestro Señor.
 
+### Nota
+
 « Informado san Pablo del buen efecto que hania hecho su primera carta a los Corintios, les escribió la segunda , mostrandoles su gozo por el buen estado en que le decian se ballaba aquella iglesia; consuelo que endulzaba los trabajos que padecia para anunciarles el camino de la salvacion, confesando que su fervor le recompensaba bien todas sus faligas. »
 
 ### Reflexiones
@@ -669,6 +687,8 @@ Gracias á Dios, aun nos lrallamos en estado de poder trabajar en ella. Estamos 
 Por lo menos estimemos nuestra alma tanto como el demonio la estima. Seria justo que hiciésemos tanto empeño para salvarnos, como hace el demos nio para perdernos. Es, sin duda, vergonzosa está comparacion. Sin embargo, es mucha verdad que el demonio aprecia Mucho mas nuestra alma, que lo que nosotros la apreciamos. No obstante de ser tan orgulloso y tan soberbio, se abate 3 las mas bajas, á les mas indecentes acciones solo por perder un alma; y por mas tiempo que esta le resista , 0 por eso se da por vencido, ni se cansa, ni desiste, ni aun se acobarda. ¡Qué alería está para tentarnos! ¡qué diestro en aprovechar las menores ocasiones de perdernos! ¡ Mi Dios, sera posible que hemos de aprender del demonio la estimacion que debemes hacer de nuestra alma! ¡ y será posible que un cristiano necesite hacer esta reflexion para encontrar motivos que le inciten a trabajar seriamente en el negocio de su salvacion eterna!
 
 ¡Señor, si será esto porque vos no hicísteis todavia bastante para salvarme, y porque fuese menester buscar razones en otra parte para formar una justa idea de lo que vale mi alma ! Avergúiénzome solo de pensarlo. Aquí, Señor, de vuestra gracia, porque estoy muy resuelto á no dilatar ni un solo instante mi sincera conversion.
+
+### Jaculatorias
 
 Justificationem meam, quam coepi tenere, non deseram. Job 27.
 
@@ -780,6 +800,8 @@ O Dios, que hiciste tan excelente predicador de tu divina palabra al bienaventur
 
 He aquí un sacerdote grande que en sus días agradó á Dios, y fé hallado justo, y en el tiempo de la cólera se hizo la reconciliacion.No se halló semejante á él en la observancia de la ley del Altísimo. Por eso el Señor con juramento le hizo célebre en in plebem suam. Benedictiorem ompium gentium dedit li, el testamentum suum confirmavit super caput ejus. Agnovit eum in benedictionibus suis : conservavit illi misericordiam suam , el invenit gratian coram oculis Domini. Maguificavit enm in conspectu regum, et dedit ¡lli coronam glorie Statuit il testamentum awternuin , el dedit illi sacerdotium maguum, el beatificavit ilsú pueblo. Dióle la bendicion de todas las gentes, y confirmó en su cabeza su testamento. Le reconoció por sus bendiciones, y ie conservó sn misericordia, y halló gracia en los ojos del Señor, Engrandecióle en presencia de los reyes, y le dió la corona de la gloria. Hizo con él una alianza eterna, y le dió el sumo sacerdocio, y le colmó de gloria para que ejerciese el sacerdocio, y fuese alabado su nombre, y le ofreciese incienso digno de él , en olor de suavidad, lum in gloria. Fungi sacerdotio, et habere laudem in nomine ip. sins : et offerre ¡li incensum dignum , in odorem suavilatis,
 
+### Nota
+
 « Lo mismo es el libro de la Sabiduría que el del Eclesiástico , porque la Iglesia le da indiferentemento estos dos nombres. Da principio por una viva tencias Ó máximas morales de que se compone e hasta el capitulo 44, en que el autor comienza el elogio de los patriarcas, "de los profetas y de los hombres ¡lustres entre los Judios, continuándole hasta el último capitulo. »
 
 ### Reflexiones
@@ -802,6 +824,8 @@ ro el que habia recibido uno, hizo un hoyo enla tierra, y escondió el dinero de
 
 #### NO HAY CONDENADO QUE NO ESTÉ PERSUADIDO A QUE SE CONDENÓ PORQUE QUISO CONDENARSE.
 
+### Punto primero
+
 Considera cuál será la rabia y la desesperacion de un condenado por toda la eternidad, considerando que la condenacion fué obra de sus manos. St se condenó fué puramente por culpa suya; si se condenó fué porque así lo quiso él; si se condenó fue porque no le dió la gana de corresponder á la gracia. labia hecho Jesucristo todo el coste para su salvacion ; no le exclayo este divino Salvador del beneficio de la redencion; nacio, vivió en el mundo, padeció y murió por el como por todos los predestinados; murecióle y le dio tambien todos los auxilios suficientes para hacerse santo. Esta verdad es del mayor consuelo para todos los fieles; pero es de indecíble dotor para los condenados,
 
 Si Dios los hubiera dejado en la masa de la perdicion; si no hubiera muerto por ellos; si les hubiera hezado los auxilios absolutamente necesarios para salvarse ; no por eso seria menos desdichada su suerte, ni su desgracia menos infinita; pero entonces toda su rabia y todo su furor se convertivia contra Dios, que solamente los habia criado para perderlos. ¡Pero cuanto sera el furor, cuanta la rabia que tendran contra sí mismos, conociendo que Dios era aquel buen pastor que amaba a todas sus ovejas; que aquel juez fué un salvador que dió su sangre por todas ellas; que aquel Criador fué tin amorosisimo padre que no negó a sus hijos ni la mas minima parte de los bienes que les debia; que estos se los puso en -— las manos luego que a ellos los colocó en este mundo: que ni uno solo de ellos dejo de recibir algun caudal, con órden de negociar con ¿l su eterna sal vacion, la cual solo se concede aos adultos a htulo de salario y de recompensa! Concenaronse porque ho quisieron oir la voz de aquel buici pastor; salióronse del redil, y ro quisivron volver al aprisco. No fue culpa del pastor si €) lobo despedazo las ovejis.
@@ -821,6 +845,8 @@ Aquella persona consagrada al Señor por los votos mas solemnes, si tiene Ja des
 Considera á un hombre que muy de intento pone fuego á su casa por un rapto de locura, ó por un impelis de cólera, ó por un exceso de borrachera. ¡Qué dolor sera el suyo, cuando, sosegada la cólera y disipada la embriaguez, ve á sangre fria que por sus mismas manos redujo a cenizas su propia Casa, y en ellas se consumieron sus muebles, sus bienes, sus parteras, sus provisiones y todo cuanto tenia en este mundo ! Cuando hace reflexion que se ve reducido a mendigar solo porque quiso; que perdió por su an» tajo las conveniencias que feia, y pudiendo vivir rico y acomodado, se halla infeliz y miserable por mero capricho suyo; ¡qué desesperacion sera la de este insensaly , cuando considere su mentecatez Ó su brutalidad ! ¡pues considera cual será la de un infeliz condenado cuando piense ( y lo estará pensando quiera ó no quiera por toda la eternidad) que se condenó porque quiso condenarse !
 
 ¡Mi Dios! pues me dais tiempo para prevenir esta desesperacion, dadme gracia para evitar mi perdicion. No, Dios mio, no quiero perderme; resuelto estoy á sacrificarlo todo, a perderlo todo, a practicar lo todo para salvarme yor los méritos de mi Señor Jesucristo. Salvadme, Señor, por vuestra divina gracia.
+
+### Jaculatorias
 
 Iniquitaetem meam ego eoynosco; el peccatum meum contra me est semper. Sala. 50.
 
@@ -912,6 +938,8 @@ Hermanos : ¿Quién nos separará de la caridad de Cristo? ¿acaso la tribulacio
 
 Cristo Jesus Señor nuestro.
 
+### Nota
+
 « Escribió el Apóstol esta carta desde Corinto alos cristianos de Roma el año 58 de Jesucristo. Su asunto es sobre las disputas que los cristianos circuncidados, zelosos siempre de sus ceremonias, suscitaban cn Roma como en otras partes contra los gentiles que abrazaban la fe y no se querian sujetar al yugo de la ley antigua. »
 
 ### Reflexiones
@@ -947,6 +975,8 @@ Es la reputacion aquella buena opinion que los hombres tienen de la bord::d, de 
 Sin embargo, es nn pecado tan comun, que apenas hay otro mas ordinario, i tampoco de que menos se arrepientan los hombres. Se murmura con tanta faci= lidad como se habla; sin esta salsa no tiene gusto la conversacion : se murmura por chanza, se murmura por cólera, se murmura por gracia, se murmura por costumbre, y falta poco para que se pretenda murmurar por acto de religion; tan comun como todo esto se ha hecho la detraccion. Es una especie de persecucion que el mundo tiene como declarada a la virtud; pocos santos se libraron de ella; ella ejercito bien la paciencia de san Pablo de Constantinopla. A tadie perdona la murmuracion; ¡pero cual será en la eternidad la suerte de los murmuradores!
 
 Dios mio, pues aquella reciproca caridad que tanto nos encomendais es un remedio tan poderoso contra la maledicencia, concededmne, Señor, esta importantisima virtud. Ella me abrirá los ojos para que vea mis propias miserias, y me los cerrara para que no repare en las de mis hermanos; ó por lo menos sellará ella mis labios para que callen, ó no se abran sino para excusarlas,
+
+### Jaculatorias
 
 Dizi : custodiam vias meas ut non delinguam in lingua mea, Salm. 88.
 
@@ -1034,6 +1064,8 @@ Benignus est Spiritus sapientie , el non liberabil maledicum á labits suis : qu
 
 El Espíritu de sabiduría es benigno, y no dejará sin castigo los labios del maldiciente y porque Dios es testigo de sus afectos, y escudriñador: verdadero de st corazon , y oidor de sus palabras. Guardios, pnes, de la murmoracion, que vada aprovechaz y contenei la lengua «de la detraccion, porque los discursos secretos no quedarán sin castigo, y la buca que proliere mentira da muerte al alma.
 
+### Nota
+
 « Con mucha razon llama san Agustin el Tibro de donde se sacó esta epístola el libro de la Sabiduría eristiana ; porque no le hay ni de mayor enseñanza, ni mas moral, ni mas eficaz, ni mas elevado. Verisí« milmente le compuso Salomon en los primeros años de su fervor y desu rendimiento á la ley, que fueron los mas inocentes de su vida. »
 
 ### Reflexiones
@@ -1067,6 +1099,8 @@ Esas correcciones demasiadamente duras y excesivamente agrias muestran bien la p
 ¡ Buen Dios, puede haber mavor ilusion que gritat eternamente contra la licencia y contra el desórden de los otros, sin trabajar nunca clicazmente en refore marse a sí mismo! Si tenemos verdadero zelo, ¿ qué razon habrá para que su objeto sea siempre forastero? Bastante tenemos que hacer en desmontar nues= tra propia heredad, sin matarnos tanto por los espinos y por los matorrales que brotan ch la ajena. ¿ Es posible que nunca nos hemos de aplicar a descubrir el verdadero orígen de este zelo duro y amargo, que solo se sustenta de quejas, de murmuraciones y de interpretaciones malignas, y solo se explica en hiel, en sátiras y en censuras? No hay cosa mas contraria al espíritu de Jesucristo que esa inquieta severidad; guardemosla toda para nosotros mismos. No siempre son los mas severos consigo aquellos que predican a los otros el mayorrigor. Examinemos bien la indulgencia con que nos tratamos, a vista de la dureza y de la rigidez de nuestro zelo respecto de los demás.
 
 ¡O Dios mio, y cuánto es mi dolor por el poco zelo que he tenido hasta aquí de la salvacion del projimo y aun de la mia propia! Dadme, Señor, vuestro amor, y seguramente tendré zelo ; trabajaré en vuestra mavor gloria, siempre que con la asistencia de vuestra divina gracia trabajare en mi propia perfeccion ; y esto es lo que con ella resuelvo hacer desde este mismo instante.
+
+### Jaculatorias
 
 Ure renes meos et cor meum, Domine. Sam. 25. Abrasad, Señor, mi corazon y mis entrañas en el zelo de mi salvacion y de vuestra gloria.
 
@@ -1188,6 +1222,8 @@ tam vestem fecítsió purcurs ininmentum ejus, Nobilis ja portis vir ejus, quand
 
 con el trabaje de sis manos, Ci- TLóse de furtateza, y fortificó su brazo. Prelió y vió que era bue- Do si tráfico : si eardela no se apagará de noelic. Avlicó 4 la rueca su mano, y suis dedos tomaron el huso. Anrió si mano al necesitalo, y extendió st bra- 25 hácia el pobre. Na temeráque molesten á sil casa los frios ni la mieve, porque toda su familia tiette ropas dobles, Hizo para sí alfombras y; lino finfsimo y púrpura son sus vestidos. Su marido será ilustre entre los jueces cuando se sentir con los senadores de la Lierra. Trjió Lenz», y lo vendió ; y dió tun cíngnlo al Cananeo. La fortaleza y la hotestidad son sus atavíos, y se reirá enel último dia, Abrió su Lo ca con sabiduría, y la ley de pirdad está en su lenta. Reconoció todos los rincones de str casa, Y 10 contó ri pan de balde, Levantáronse sus hijos, y publicaron que cra hienaventurada; tambien su marido, y la elogió. Muchas mujeres han amontonado riquezas, pero Lú te aventajaste á todas, Es engañoso el donaire, y vana la belleza; ; la mujer que teme á Dios, esa será alabada. Dadle del fruto de sus manos, y alábenla sus obras en presencia de los jueces,
 
+### Reflexiones
+
 El mérito y el valor de una señora cristiana no se han de apreciar por su hermosura ni por su entendi miento, sino por su virtud : Fellex gratia, el vana est pulchritudo. Toda vsa ayudeza, toda esa vivacidad es fuego fatuo. brillantez aparente; todo ese desembarazo que hechiza 05 tlusión que engaña, relámpago que se desvanece. Cuanto mas vivo es el ingenio, tanto mas superficial y menos sólido es; su misma penetracion le disipa; cuanto mas brilla, tanto menos dira, Ni es menos vana ta herniosura; mas consiste cn la imaginacion que en la realidad ; es una flor que se marehila, una exhalación que el mas hijero soplo la apaga; rara hay aque no sra postiza, tinguna que pueda fundar un merito verdadero; a lo mas es una proporcion de miembros y de facciones, que agrada a los ojos y a los senfidos. Solamente la virtud puede y debe servir de asunto al elocio de una mujer respetable por sus promias: cusiquiera otra alabanza es tipa insulsa lisonja. Veamos ya la «ta idea que hos da de esto el Espiritu Santo en el magnilico elogia que hace de una mujer, tl temor de Bios, dire, que es el prinemia de la verdadera sabiduria, es como el cimiento de todas stis buenas prendas. Tenis a Dios y bama: una de sus prmeipales oenpacionos es el cuidado de vivir muy acorde con su marido y de conservar la paz y la uinion enJa familia ; sobre tado, su mavor estudio vs la vigilancia sobre las eostuinbres de los dde su casa v la aplicacion at que reine en todo el roncierío y el buen órden, Ttnmilde sin afvetacion, modesta sin artificio, asada segun st condicion, pero sin profanidad, inspira en todos su veneracion ada virtud; hacese admirar por su circunspeccion y por st prudencia mm todas las palabras; sin salir de los Hmites de su estado arriba a una eminente santidad, Hizo cosas verdaderamente erardes, dice el Espiritu Santo, 3/a- MR surtir Mist ad fortía, Pero ¿qué maravillas fueron estas? Echó mano del huso y de la rueca : Digiti ejus apprehenderunt fusum. Admirable leccion para aque llas señoras del mundo que se tendrian por mujeres vulgares si echaran mano de esta labor : De nocte sur. rexit, deditque predam domesticis suis : madrugaba antes del dia para cumplir mas exactamente con sus obligaciones; no era la menor de sus prendas la puntualidad con que pagaba la soldada a sus criados y la caridad con que socorria todas sus necesidades; la que usaba con los menesterosos la ganó el corazon de los pobres; el tiempo que no gastaba en las obligaciones del estado, en obras de misericordia y en la oracion, le ocupaba en la labor.”A esto se reduce la pintura de la mujer perfecta y verdaderamente virtuosa, cuyo elogio hace el Espíritu Santo; añadiendo que una mujer como esta es mas rara y mas preciosa que las perlas que vienen de los últimos ángulos del mundo. ¿Serán muchas las mujeres que se reconozcan á sí mismas en este bello retrato? No se distinguió tanto esta mujer por acciones de mucho ruido; no por seguir caminos extraordinarios, sino por la fidelidad y por la exactitud con que atendió a las obligaciones mas comunes de su estado. ¿Qué excusa tendrán todas las señoras que fueren menos cristianas? Es cierto que no es del gusto de todas aquella devocion que nace y se fomenta en el cumplimiento de las obligaciones mas ordinarias; el retiro , el aire de la casa, la continua vista de la famitia y de los hijos to acomodan mucho á no pocas mnjeres casadas. En medio de eso esta es la verdadera, la sólida devocion. A la verdad, no es ella devocion muy á la moda; pero ¿dejará por eso de ser muy del agrado de Dios?
 
 El evangelio es del cap. 13 de san Mateo.
@@ -1223,6 +1259,8 @@ los demás, á que el mundo da el nombre de nero cios, son juegos de niños; com
 Margarita. ¿Hubiera sido prudente si se hubiera condenado con todas sus grandes prendas? ¿y son prudentes los mundanos que trabajan tan poco en asegurar su salvacion? ¿y habrá algun condenado en el infierno que se persuada fué hombre sabio?
 
 Dios mio, pues os dignásteis darme a conocer en qué consiste la verdadera sabiduría, concededme este precioso don; haced que todo mi estudio, todo mi cuidado, todo mi empeño sea el de acradaros, el de caminar á vos para poseeros eternamente,
+
+### Jaculatorias
 
 Si oblitus fuero tui , Jerusalem , oblivioni detur deriera mea. Salm. 136.
 
@@ -1312,6 +1350,8 @@ Io diebus illis : Multus nue merus credentium  Autiochie conversus est ad Dominu
 
 En aquelios dias: Grau númemero de gente en Antioquía habiendo ereilo, se convirtió al Señor, Y esta noticia legó ávidos de la iglesia que estaba en Jerusalen y y enviaron á Bernabé hasta Antioquía. El cual, habiendo llegado y visto la gracia de Dios, se alegró: y exhortaba á todos á permanecer en el Señor con cunstancia de corazon \> porque él era hombre de bien, y lleno de Espíritu Santo y de fe. Y se adquirió gran multitud de gente para el Señor, Bernabé, pues, se partió para Tarso en busca de Saulo : y habiéndole encontrado, le condujó á Antiognía, Y se mantuvieron en ban multar, ito nf cognominarentur primum  Antiochie discipuli christiani. Erant autem in Ecclesia, que erat Anticchize prophele, el doctores in quibus Barnabas, et Simon, qui vocabatur Niger, el Lucius Crrenensis, el Manahem, qui eral Herodis Tetrarche collacianeus, el Santus. Ministrantibus amem ¡is Domino, el jejunantibus , dixit illis Spiritus Simctas : Serregate mili Saulum et Barnabam in opus ad quod asstumpsi eos, Tunc jeju- nantes, et orantes, imponentesque ets manus, dimiserun illos, aquella iglesia un año entero, y enseñaron á hna gran multitnd, de manera que en Antioquía fueron los primeros discípulos que se llamaron cristianos. Y habia en la iglesia de Antioquía profetas y doctores, entre los cuales Berbabé y Simon, llamado el Negro, y Lucio de Cirene, y Manahen, hermano de leche de Herodes Tetrarca y Santo. Mientras estos ofrecian al Setor los sagrados misterios, y avenalan, les dijo cl Espírita Santo: Separadme a Saulo y Bernabé para la obra á que los tengo destinados. Eutonces despues de haber aynmnado y orado, imponiéndoles las manos, los despidieron.
 
+### Nota
+
 « El Jibro de los Techos apostólicos, 6 Actas de los apóstoles, que escribió sar Lucas, es una historia de lo mas singular y milagroso que sucedió en la cuna de la Iglesia ; esto es, desde la Ascenston de Cristo á -os ciclos, hasta que entró san Pablo en Roma. En él se lee el nacimiento de la religion, los progresos del Evangelio , las victorias conseguidas de la sinagoga y de la gentilidad, y la union de los dos pueblos judaico y gentilico en el seno de la Iglesia.
 
 ### Reflexiones
@@ -1347,6 +1387,8 @@ Considera que solamente la prudencia cristiana, esto es, aquella prudencia que t
 Es verdad que la prudencia cristiana ignora todas esas sutilezas del ingenio humano, que tantas veces se burlan de los corazones sencillos; ignora esas deltcadas maximas de refinada politica, que tal vez se adelantan á registrar y á revolver lo futuro, haciendo burla de la rectitud y dela simplicidad de una conciencia timorata; ignora todas esas bajezas, que son propias de una alma esclava de sus pasiones; todos los artificios con que se pretende hacer fortuna y tener la vanidad de que sea obra de la propia industría. Pero Dios reprueba y confunde esta prudencia ; la prudencia cristiana tiene cimientos mas firmes, sigue guias mas seguras y no engaña a los ojos mundanos. Acompañala siempre la modestia, la humildad, el desinterés y el espiritu de religion, que continuamente le estan inspirando moderacion y cordura, Es cierto que la hacen parecer menos brillante €; pero ¿qué mérito no atesora? ¿qué consuelo y qué tranguilidad no la produce, tanto para esta vida como para la otra? Riese el mundo alguna y muchas veces de la rectitud y de la buena fe de las almas timoratas; riese de su franqueza y de su sinceridad; trata de imbecilidad la delicadeza de conciencia, 6 cuando menos, de apocamiento de animo, Pero ¿se pensará lo mismo cuando se vea que esos ánimos apocados, esos imaginados simples poseycron la ciencia de los santos y obraron segun el espiritu de Dios; que fueron sabios a sus divinos ojos y que solos ellos fueron prudentes y discretos? Es verdad que esta prudencia no sabe qué cosa es mentira ni artificio; que sacrifica a la conciencia y a la religion todos los intereses; que ignora toda doblez y toda superclicria; pero ¿Será menos respetable por eso? ¿sera menos segura? ¿y merecera el nombre de prudente la conducta contraria que sigue la mayor parte del mundo? ¿no es una insigne locura? y cualquiera que siga olra prudencia que la prudencia cristiana, ¿NO será un pobre insensato?
 
 Sin duda, mi Dios , sin duda; y hago esta sincera confesion con un intimo dolor demi desacertada conducta. Detesto con toda el alma esa desdichada política, esa perniciosa prudencia , esa falsa sabiduría. Vuestra ley, mi Dios, vuestros mandamientos, vuesfro evangelio, vuestras máximas, esa sera de hoy en adelante toda mi politica, toda mi prudencia y toda mi conducta; pero divino Maestro mio, todo ha de ser con vuestra gracia, porque sin ella á nada se reducen todas mis resoluciones,
+
+### Jaculatorias
 
 Beati immaculuti in via, qui ambulant in lege Domini. S.118.
 
@@ -1406,6 +1448,8 @@ Fratres Rememoramini pristinos dies : in quibus ¡luminati magnum certamen susti
 
 Hermanos : Traed ála memoria aquellos dias primeros, en que habiendo sido iluminados sufrísteis un gran conflicto de tormentos, un dia siendo hechos el espectáculo de oprobio y de tribalacion, otro siendo hechos compañeros de los que se hallaban en tal estado Porque tuvístciscompasion de los encarcelados, y llevásteis con alegría que os hurtasen vuestros bienes, conociendo que vosotros teníais una hacienda mejor y mas duradera. Y así ho «querais perder vuestra contiatiza , la cual merece una gran recompensa. Por cuanto la paciencia 05 es necesaria pura que haciendo la voluntad de Dios poscais lo que os está prometitlo. Porque despues de muy poco vendrá el que ha de venir, y no tardará. Pero mi justo vive de la fe,
 
+### Nota
+
 « La epistola á los hebreos eslo es, alos judios convertidos que vivian en Jer usalen y en Palestina contiene toda la teolugía y toda la ciencia sobrenatu: ral del misterio de la Encarnacion, de la divinidad de Jesucristo, de su empleo de Salvador, de Mesias, de sumo Sacerdote ;
 
 Y la acaba s san Pablo exhortando a dichos judios a persev crarenla fe del mismo Jesucris- ; to, sin la cual no hay salvacion, »
@@ -1439,6 +1483,8 @@ Considera que todas las conquistas que hare ol demonio y todos los progresos que
 Vase acercando el tiempo, decia el Salvador del mundo, en que juzgará hace servicio á Dios el que os haga perecer. Siempre es la ilusion efecto de alguna pasion, y asi la sirve que es una maravilla; sin la il sion se extinguiria el amor propio, 0 á lo menos haria pocos progresos. A favor de esta falsa luz se fomentan aversiones habituales, se desacredita al prójimo sin escrupulo y aun se toma venganza sin remordimiento. A favor de esta falsa luz se aprueba todo aquello que nos lisonjea y solo se halla gusta en lo que sustenta nuestra pasion. A favor de csía falsa luz se descubren hasta los atomos en el ojo aj: no y no se ven las vigas en el propio. En fin, a tavor de esta falsa luz se duerme profundamente, y cada uno se guarda bien de remover una conciercia en cuya tranquilidad se interesan mucho la pasion y el amor propio ; se frecuentan los sacramentos y se prosigue screnamente en unos defectos que escan= dalizan hasta á los mas indevotlos; se reza muclro, se ticnen muchas devociones, pero Lo se hable de tener caridad; se muerde, se maltrata, se despedaza al projimo con ordinarias murmuraciones. No importa: la ilusion lo allana todo; y una vez apoderada del corazon y del entendimiento, ninguna cosa perturba. Los ejemplos de los santos no hacen impresion; las verdades mas terribles de la relicion no hacen fuerza; los saludables consejos de un prudente y zeloso director se oyen con la mayor indiferencia. Estos son los ordinarios efectos de la ilusion, contra la cual nos exhorta el Salvador que estemos alerta. ¡Dios mio cuantos y cuántas colmados de gracias, prevenidos con las mas dulces bendiciones , por haberse fiado demasiadamente de su entendimiento, de su amor propio y de su pasion, por no haber estado sobre si cayeron miscrablemente en aquel deplorable estado de ceguedad espiritual de que pocos sanan!
 
 No permitais, Señor, que caiga vo en semejante desdicha. Sobradas ilusiones he padecido hasta aquí y sobradamente he experimentado sus lastimosos efectos. Haced, Señor, que, penetrado de un vivo dolor de mis errores pasados, solo siga las luces de vuestra gracia y las impresiones de vuestro divino Espiritu.
+
+### Jaculatorias
 
 Domine, deduc me in justitia tua: propter inimicos meos dirige in conspectu tus viamn mean. Salma. 5. Guiadme, Señor, por cl seguro camino de tu justicia, para que no me extravie la malignidad de mis enemigos. " Tunc non confundar, cim perspexero in omnibus mandatis tuis. Salm. 118. Nunca iré mas seguro, ni estará mejor fundada mi confianza, que cuando no pierda de vista vuestros santos mandamientos
 
@@ -1550,6 +1596,8 @@ Dios, que es maravilloso en todas sus obras, no lo es menos en este precepto. Ye
 
 Esta ley deben saber los cristianos que es mas cstrecha de lo que vulgarmente se juzga. No basta para cumplirla las falsas palabras que pronuncia la boca; se necesita la preparacion del animo testificada con las obras, Yo amo a mi enemigo, dicen algunos, pero no puedo hacerme desentendido de los daños que me procura: yo amo y quiero bien a todos; pero tratar ni saludar a talo tal persona no lo haré de ningun modo. Yo no tengo rencor ni odio con nadie, dice olro; pero trato de vindicar ini honor, de defender mi hacienda y de que se me haga justicia. Considera, cristiano, que el diablo es muy astuto, y donde juzgas que esta la paz de tu familia, tu justicia y tu honor, allí esconde el anzuelo el comun enemigo para hacerte su esclavo. Adrierte que Jesucristo no dice solamente «mod « vuestros encinigos , sino que añade, haced bien á aquellos que os aburrecen y dirigid al cirlo vuestras oraciones par los que os persiguen y caíumbiaa, No basta un amor que no se manifieste en las cebras, es necesario que estas acrediten los afectos de nuestro coraza, ¿Quieres persuadir que amas a tu hrmano, que no tienes odio y rencor contra tu prójimo? haz lo que manda Cristo : manifiéstalo en las obras: haz bien y ruega a Dios por aquellos mismos que te calumuian y persiguen. De aqui resulta la mayor alilidad v el mayor de todos los beneficios prometidos al amor de los enemigos. Esle es el caracter de hijo de Dios, testificado por la misma verdad por esencia, que apenas hay virtud ni obra cristiana, a la cual esté adjudicado un premio de tan soberana excelencia.
 
+### Jaculatorias
+
 Judiciumn sine misericordia illi, quí non Jecit misericordiam. Jacob. 2.
 
 Señor, vos teneis dicho que sera juzgado sin misericordia aquel que no la tuvo de su hermano, perdohandole las injurias.
@@ -1652,6 +1700,8 @@ Fralres : Spectaculum fact sinms mimdo , el angelis, et honupibits. Nos stulli p
 
 Hermanos : Estamos hechos espectáculo para el mundo, para los ángeles y para los hombres, Nosotros esinillos por Cristo, Y vosatros prudentes en Cristo : nosotros drbiles y vosolros fuertes: vosotros gloriosos, y nas otros deshonrudos. Hasta esta hora tenemos hambrr y sed, y estamos desnudos, y soinos hrridos con bofetadas, y no tenemos donde estar, y uos falizamos trabajanilo con nuestras manos: sontos maldecidos, y brndecimos; padecetos persecución, y tenemos paciencia;  sontos blasfemados, y hacemos súplicas : hemos Hegado á ser esmo la basura del mtndo y la hez de todos hasta este punto. Nu os escribo estas cosas para confundiros; sino que os aviso como a hijos mios muy amados en Cristo Jesus nuestro Señor.
 
+### Nota
+
 « Es constante que la division que se habia introducido entre los fivles de la igtesia de Corinto abligó 4 sa: Pablo a escribirles esta primera epístola para prevertirlos contra las sorpresas del amor propio y del espírila demasiadamente humano que los movía; este capítulo cuarto da una idea cabal de los verdaderos ministros del Evangelio y hace ver las prendas por lis cuales se les debe estimar. »
 
 Es la virtud cristiana como cierto género de espec» táculo para el mundo, que no acierta a comprender cómo es dable que la virtud «ea plausible; lo es para los angeles, que admiran en ella la fuerza de la gracra; y lo es tambien para los hombres, que la reconocen por único orígen de la verdadera felicidad. Andase en busca de milagros, y acaso ninguno hay, ni mas estupendo, ni mas universal, ni que deba dar mas golpe, como tanto número de almas santas, de personas religiosas, que son el espectáculo de su siglo. No se repara tanto en el milagro, por ser mas frecuente; pero no porque sea mas frecuente es menos milagro. Enciérranse murhos en los claustros, en la vida retirada y en las virtudes escondidas de tantas virtuosas almas. Un jóven, único heredero de una ilustre casa y opulentos mayorazgos, adornado de cuantas nobles prendas se pueden desear, solicitado de todos los halagieños atractivos del mundo, en aquella edad que se considera la florida sazon de todas las diversiones; a la entrada de una carrera donde todo le brinda, todo le halaga, todo sele re, este jóven sacrifica sus riquezas, sus prendas, su nobleza y hasta sus mismas esperanzas, posponiendo por amor de Jesucristo todo el esplendor de que el mundo se alimenta, á una vida oscura, pobre, humilde y penitente. Pregunto: ¿tendran micha parte en esta maravilla ni la razon natural ni ios sentidos?
@@ -1681,6 +1731,8 @@ Aquel ángel, que desperto a san Pedro ettla cuievl, no le dijo puramente que sc
 ¡A cuántos pecadores estais diciendo: surge velociter; levantate; pero levantate con velocidad si quieres que yohaga pedazos esas cadenas ! Oyeron vuestra voz; pensaron alguna vez en convertirse; pero dilataron la conversion para otro tiempo y murieron desdichadamente en brazos de la impenitencia. ¿ Y qué hay que admirar? Dignase Diosde llamarnos y de convidarnos: ofrécenos su amistad concediéndonos esta gracia; \| y todavía no se rinde el corazon! ¡no le da la gana! ¡todavia delibera! ¡O gran Dios, y cuantos estan en el infierno por haber apagado estas luces sobrenaturales y por haber sufocado estos piadosos movimientos \| Cuando Cristo mandó a Lazaro que saliese de la sepultura, nota el evangelio que al instante sc levanto el difunto, et statim prodiit. Tan necesario como esto es que la obediencia sea pronta. Pero ¿hemos obedecido siempre con esta docilidad? ¿Por ventura todas las veces que nos llamó el Señor le respondimos como Samuel: Loquere, Domine, quia audit servus tuus: hablad, Señor, que vuestro siervo oye? Mil veces ha dicho el Salvador a vuestra alma: Aperi mihi, amico mea , abreme la puerta, amiga mia; y no sé si siempre le hemos respondido como la Esposa en los Cantares: Voz dilecti mei pulsantis; esta voz es la de mi amado que llama ála puerta - abrámosle sin detencion.
 
 ¡Ah, Señor, cuantos motivos de dolor y cuantos de tenior me esta haciendo presentes la conciencia! ¡cuánto y cuánto tengo de que arrepentirme! ¡tantos buenos pensamientos sufocados! ¡ tantas inspuraciones extinguidas! No os canseis, Señor, de hablar 1 vuestro siervo, que pronto estoy a prestaros dócil: oidos; pronto á abriros la puerta de mi corazon sin tardanza; mandad, Señor, y sercis obedecido.
+
+### Jaculatorias
 
 Loquere, Domine, quía audit servus tuus. 1 Reg. 3. Hablad, Señor, que vuestro siervo oye.
 
@@ -1804,6 +1856,8 @@ Bonum cerlamen certavi, curresolulionis mere instal, sum consummavi, fidem serva
 
 Carísimo : Te conjuro delante de Dios, y de Jesucristo que ha de juzgar á los vivos y á los muertos por sa venida y por su remo, que predimes la palabras que instes á tiempo y fuera de tiempo ; que reprendas, shpliques, amenaces con toda paciencia y enseñanza, Porque vendrá tiempo er que no sufrirán la saha doctrina ; antes bien juntarán muchos maestros conformes á sus deseos que les halaguen el oido, y no querrán vir la verdad, y se convertirán á las fábulas, , Pero tú vela, trabaja en todo,diaz obras ie evangelista, cumple con !1 ministerio, Sé templado. Porque yo ya voy á ser sacriticado, y se acerca el tiempo de mi muerte. He peleado Lien, he consumado mi carrera, y lie guardado la fe. Por lo demás tengo reservada la corona de justicia que me dará e\] Señor ey aruel día, el justo juez: y sulo á mí, sino tambien á tado los que aman si venida.
 
+### Nota
+
 « Bien se sabe que san Timotéo era diseipulo queido de san Pablo y el fiel compañero de sus viajes ; 7 como el Aposto! le habia establecido obispo en Efe- 50, le escribió dos excelentes epistolas llenas de admirables instrucciones para los obispos, singularmente esta titima, en la cual le advierte que jamas eche en olvido lo que había aprendido de su maestro.
 
 ### Reflexiones
@@ -1835,6 +1889,8 @@ La emulacion, la envidia, el interés y la ambicion siembran la discordia en tod
 Señor, y qué diferencia tan monstruosa! ¿qué oposicion tan extraña! Mas ¿por cual de los dos extremos militara la extrañeza? ¿serán discipulos de Cristo aquellos espiritus mundanos que se aman tanto a si mismos, que miran los trabajos cou tanto horror y que ignoran hasta el nombre de caridad? ¿contarame Cristo a mí en el número de sus discípulos? Mas si no entro en este número, ¿cuál será mi destiuo, cuál mi desgraciada suerte?
 
 ¿Será posible, Señor, que, despues de estos toques que me dais, despues de estas reflexiones con que me favoreceis, todavia no mude de conducta y no enmiende mi vida? Posible y muy pasible sería; pero confio en vuestra piedad que con vuestros poderosos auxilios han de ser eficaces estas reflexiones, firmes mis resoluciones y que desde este mismo punto comenzaré á ser vuestro verdadero discípulo, acreditandolo con la reforma general de mis costumbres.
+
+### Jaculatorias
 
 Pater, jam non sum dignus vocari filius tuns: fac me sieut unum de mereenariis tuis. Luc. 15.
 
@@ -1950,6 +2006,8 @@ Las pasiones nunca se doman enteramente, ni el enemigo de la salvacion se le ven
 
 ¡ Ah, Señor, y cuanto tengo de que acusarme en este punto! Mis frecuentes Caidas ¿no han sido por ventura efecto de mi demasiada confianza, ó por me jor decir, de mi necia presunción? En vuestra sola gracia debo esperar, mi Dios, y en vos solo coloca toda mi confianza; vos solo sois toda mi esperanza y toda mi fortaleza; en mi no hay mas que miseria y uunca perderé de vista m1 pobreza y mi nada.
 
+### Jaculatorias
+
 Beatus homo quí semper est paridus. Prov. 28, Bienaventurado aquel que siempre vive temeroso y desconfiado de si mismo.
 
 Ego sum pauper et dolens : salus tua, Deus, suscepú me. Salm. 68.
@@ -2054,6 +2112,8 @@ O Dios que nos haces la gracia de que celrbremos el martirio de los santos márt
 
 El queama las riquezas dema= siado, no será justo, y el que va siguiendo la corrupcion se lle nará de ella. Muchos se preci pitaron por causa del oro, y si perdicion fué ocasionada de su hermosura. El oro es un cepo para aquellos que se sacrifican áél : ¡av de aquellos que le buscan! y toilos los impritentes perecerán en él. Bienaventarada el rico que fuere encontrado si» mancha,
 
+### Nota
+
 « Fue compuesto el libro intitulado “elesiástica por Jesus, hijo de Sirach, á imitacion de los Proverbios que compuso Salomon. Diéronle los antiguos un nombre que significa toda virtud, porqué ninguna hay para cuvo ejercicio no se den admirables reglas en este excelente libro; siendo una doctrina general que combate lodoslos vicios, arregla las costumbres y conduce como por la mano a la práctica de todas las virtudes, »
 
 ### Reflexiones
@@ -2087,6 +2147,8 @@ Considera que acaso no hay pecados que sean mas rigurosamente castigados en los 
 Están viendo un padre y una madre muy á sangre fria la desordenada vida de sus hijos, y se mantienen muy serenos, diciendo que es menester dar algo á la mocedad. Esto quiere decir en buenos términos que es menester cerrar los ojos á sus desórdenes, porque estan en una edad en que cada dia han de ser mayo res, que es menester dejarlos seguir el mal ejemplo, porque con eso se precipitarán mas cada dia; que es menester disimular sus descamines, porque todavía están al principio de la carrera. ,Dejariase 4 la discrecion de un pobre niño un vaso de bebida emponzoña- do? ¿pondríasele en las manos un cuchillo? ¿noseria crueldad? ¿no sería locura? Y si se hiriese ó se matase, ¿no tendria la culpa el que le habia puesto en la ocasion? fácil es la aplicacion. Heli era un venerable ancianoirreprensible en sus costumbres y muy religioso en las funciones de su ministerio; con todo esa, ¿con qué rigor castigó Dios la insensible y cobarde condescendencia que tuvo con sus hijos? Las desgracias, las tristes revoluciones, las funestas caidas de tantas familias deshonradas, arruinadas y aun totalmente extinguidas, son los menores trabajos con que Dios castiga á los padres y son los frutos mas naturales de la mala educacion. Estas reflexiones no hablan solo con los padres de familias; extiéndense tambien a todos los que tienen empleos con súbditos ó dependientes de quien cuidar. ¡Mi Dios, y cuánto es de temer el menor descuido en esta gravisima obligacion!
 
 Dignaos, Señor, de darme luz para comprender \* todas estas consecuencias , inspirándome un zelo ardiente por la salvacion de todos los que están á mi cargo, para que nunca contribuya á su condenacion, ni atribuyais sus desvaríos á mi descuido ó negligencia.
+
+### Jaculatorias
 
 Fiat cor meum immaculatum in justificationidus tuis, ul non confundar. Salm. 118.
 
@@ -2220,6 +2282,8 @@ Si quis diligit non est charitas Patris in eo : quoniam omne quod est in mundo, 
 
 soberbia de la vida : la cual no viene del Padre, sino del mundo, Y el mundo se desvanece y su concupiscencia.Pero el que hace Ja voluntad de Dios , permanece para siempre.
 
+### Nota
+
 « Tiénese por cierto que san Juan dejó de poner su nombre en sus epistolas por humildad. La presente no tiene inscripcion, pero todas sus cláusulas y todas sus palabras están respirando mocion , dulzura y suavidad, Segun la expresion de san Gregorio, cada silaba es una centella, y el evangelista respira incendios del divino amor. »
 
 ### Reflexiones
@@ -2255,6 +2319,8 @@ Pongamos los ojos en aquellos modelos de santidad, en aquellos grandes santos cu
 Dichosas aquellas a:mas privilegiadas, 4 quenes separó la divina Providencia de un mundo tan poco cristiano; dichosos los que por profesion y por estada viven segun las máximas y lasleyes del Evangelio pero es tan sutil el espiritu del mundo, que insens:. blemente se resbala, se insinua y se penetra hasta e mismo santuario, hasta los claustros religiosos. ¡Cuánto nos importa estar siempre sobre aviso! Puede introducirse hasta en los claustros el espiritu mundano, y no son menos perniciosos los objetos. Cierto espiritu de ambicion, de indiferencia, de frialdad y aun de aversion declarada, cierto espíritu de regalo, de comodidad y de conveniencia propia, saben insinuarse hasta en las celdas mas estrechas; en el mismo desierto halla resquicios para entrarse el amor propio, tomando todo género de figuras.
 
 ¡Qué estragos no hacen en las mieses estas raposillas de que habla la Escritura; sobre todo, cuando traen a la cola tizones encendidos! No hay cosa mas perjudicial á una alma religinsa que el espiritu del mundo, por mitigado or disfrazado que esté. Extinguid, Señor, en mí hasta la mas lijera chispa de este pernicioso espíritu. Inspiradme, infundidme tan grande horror a él, que nada sea capaz de hacerme avergonzar jamás de vuestro Evangelio. YVuestras máximas, ó divino Salvador mio, serán cn adelante la única regla de mis costumbres y de mi conducía; perdonadme mis pasados desaciertos,
+
+### Jaculatorias
 
 Filii hominum, usqueguo gravi corde? ul quid diligilis vanitatem, el queeritis mendacium? Salm. 4.
 
@@ -2310,6 +2376,8 @@ Dominum — nostrum — Jesum Christum : per quem el habemus accessim per fiden 
 
 Hermarros : Just ficados por la fe, tengamos paz con Dios por medio de nuestra Señor Jestrcristo, por el cual tenemos acceso em virtud de la fe á esta graela, en la cual estamos constan tes, y nos gloriamos con la esrum Dei. Non solium autem, peranza de la gloria de los hijos sed et gloriamur in tribulatio-— de Dios. Na solo esto , sino «j « nibus : scientes quód tribula — Nos gloriamos tambien en las tio patientiam operatur : pa- tribulaciones : sabiendo que la sientia autem probationem, tribulacion produce la paciencia. probatio vero spem, spes au- lapaciencia el exámen, y el exátem non confundit : quia cha- men la esperanza , la esperanza rias Dei diffusa est in cordi- despues no confunde; porque bus nostris per Spiyitum Sane — la caridad de Dios se derramó tum, quí datus est nobis, en nuestros corazones por medio del Espíritu Santo que nos fué dado.
 
+### Nota
+
 « Escribiose esta epistola en Corinto el año 57 de Cristo, y es como un compendia de los dogmas y de la doctrina de la religion. Tenian cada dia mil disputas sobre esta los muchos gentiles y judios que habia en Roma convertidos a la fe; y con este motivo escribió san Pablo esta excelente epístola. Dictóta en griego para que fuese mas comun a todas las naciones, y 10 solo la pudiesen entender y ser instruidos por ella los fieles de la iglesia de Roma, sino todos los dela Iglesia de Dios. »
 
 ### Reflexiones
@@ -2339,6 +2407,8 @@ Considera que no hay cosa mas perniciosa ni mas digna de temerse que la falsa co
 Considera hasta donde pueden y suelen llegar los desórdenes de una conciencia ciega y presuntuosa desde el mismo punto que se mete á ser conciencia. ¿Qué delitos no excusa? ¿ qué maldades no colorea? Cuando la conciencia va de acuerdo con el amor, con la inclinacion a los pasatiempos, con la ambicion, con la concupiscencia; cuando se forma por la anímosidad, por el despique y por el odio, pervertida por una parte y presumida de conciencia por otra, todo lo emprende, a todo searroja, todo lo encubre todo lo santifica y todo lo permite. ¿Quién podrá poner límites a la pasion, cuando esta no tiene freno? ¿cuando la autoriza hasta la misma conciencia? La falsa conciencia es un abismo sin suelo :ubyssus multa. Pero ¿quién podra salir de este abismo? No hay voz que grite, no hay trueno que espante: por el contrario, la misma conciencia sosiega, asegura, tranquiliza, adormece, amodorra y hace que tengamos por enemigo de nuestra quietud todo lo que nos despierta, todo lo que nos inquieta, todo lo que nos perturba, 1 O santo Dios, y qué cosa tan terrible cs una falsa conciencia en paz y en calma! A estotira ella. No hay estado mas infeliz, no hay desdicha mas digna de temerse: el hombre mas disoluto, el pecador mas impia, esos son los mas tranquilos, los que menos sienten el peso desu iniquidad. Los remordimientos de una conciencia recta y verdadera dejan alguna esperanza al arrepentimiento y ála penitencia; pero la falsa conciencia tiene al pecador tan contento desi mismo, tiénele sepultado en tan espesas tinieblas, que nada es capaz de abrirle Jos ojos para conocer que se descamina y que se pierde ; esta funesta calma hace irremisible su mal. Los judios erigian magnificos mausoleos á los profetas, á quienes sus mismos padres habian quitado la vida y creian hacer gran servicio á Dios persiguiendo alos hombres justos. ¡ O Dios mio , cuantas conciencias hay canterizadas, segun la frase de la Escritura! ¡ cuántos sistemas de conciencia, a cuya sombra reinan las pasiones, se fortifican los errores y se estraga el corazon!
 
 Nopermitais, Señor, que me suceda esta desgracia, venga sobre mi cualquiera otro castigo, antes que el de estas desdichadas tinieblas. ¿Cuáles han sido hasta aquí mis caminos ó mis descaminos? ¡Cuántas veces quise autorizar mis desvarios y calmar mis remordimientos, sufocando las luces de vuestra gracia! Haced , Señor, que estas se vuelvan á encender en mi alma; concededme este favor, pues ya no quiero ntra regla de mi conducta que la de vuestra santa ley,
+
+### Jaculatorias
 
 Deduce me, Domine, in vita tua, el ingrediar in veritute tua, Sam. 85.
 
@@ -2430,6 +2500,8 @@ glorice, el virtutis Del, et qui est ejus Spirilus, super vos requiescit. Nemo a
 
 bre de Cristo, seréis dichosos: porque el honor, la gloria, y la virtud de Dios y su espíritreposa en vosotros. Pero ninguno de voso!ros tenga que pa decer como homicida, ó ladren , maldiciente ó acechador de los hienes ajenos. Pero 3 como cristiano , no se avergiience, sino glorifique á Dios por tal nombre. Porque es tiempo de que comience el juicio porla casa de Dios, Y si primero por hosatros ¿cuálserá el fin de aquellosque no creen al Evangelio de Dios? Y si el justo apenas se salvará, cen dónde pararán el impio y el pecador? Por tanto, aquellos que padecen por voluntad de Dios, encomienden sus almas al Criador fiel por medio de buenas obras.
 
+### Nota
+
 « Escribió san Pedro esta epistola á todos los fieles tanto judíos como gentiles convertidos á la fe; por eso se llama católica; esto es, universal, no habióndose dirigido á nacion alguna particular. Escribióla desde Roma, a quien llaman por metáfora Babilonia; Y la escribió en griego, por ser entonces la lengua mas general. Es su principal intento confirmar en la fe á los ficles que vivian entre los gentiles. »
 
 ### Reflexiones
@@ -2457,6 +2529,8 @@ Siendo la conciencia un juicio secreto que forma el alma aprobando U reprobaudo 
 Considera que á esta falsa, á esta engañosa luz deben sus progresos las falsas devociones, los abusos mes groseros, y hasta las lierejias mismas. La falsa conciencia es la que introdujo, ó por lo menos la que toleró y aprobo las ilusiones del entendimiento y del corazon; la que siempre las fomenta y las autor:za, No hay maldad que no se cometa con ella; porque ¿4 qué excesos no se arroja un ambicioso cuando hace punto de conciencia sus mismas engañadas máximas? Una conciencia, si os place, corrompida con la ambicion, ¿qué zelos tan malignos no sp ira? ¿qué artificios no aconseja? y si es menester, ¿te qué fraiciones no se vale? Cuando la concionci la va de concierto con la codicia, nada le cuestan las mayores injusticias : no hay usuras que no favorez: Zea; SIMOnias á que no eche la capa; vejaciones, vivencias, pleitos injustos, trampas y enredos que no ontifique” Pnes si la animosidad , si el rencor y el odio forman la conciencia, dime ¿qué dicterios, qué mnrmuraciones, qué enconos no autoriza, qué venganzas no apoya, qué escandalosas divisiones, qué onemistades no fomenta, qué desdenes, qué despr ecios, qué sacudimientos no aprueba? Nada detiene a una falsa conciencia; pervertida por una parte, y muy satisfecha de conciencia por otra, a todo se arroja, y todo lo lleva tras sí. Admirámonos, no pocas veces, de ver algunas personas, al parecer virtuosas y aun devotas de profesion, que en medio de eso son veltgalivas, murmuradoras, orgullosas, rebeldes á la» decisiones de los mas sabios doctores y aun a las d: la misma Iglesia. Todo es fruto, toa es obra de l: falsa conciencia, que aprueba y autoriza cuanto lison jea el amor propio, cuanto se acomoda a la concupiscencia y á la sensualidad. ¿Qué ho hicieron los judios guiados de una falsa conciencia? Crucificaros al Santo de los santos, ¿Que no hicieron y qué no hacen todos los dias tantos herejes? Por los artificios de la falsa conciencia tanlos pobres hombres, tantos pueblos ignorantes, tantas mujeres presumidas, sin la mas leve tintura de letras, se meten en decidir sobre los puntos mas impenetrables de la religion, juzgan tranquilamente de todo, y escandalosamente se obstinan en no rendirse á las mas santas determinaciones de la Iglesia. A favor de la falsa conciencia se peca osada y tranquilamente, porque no se experimenta inquietud ni turbación; se peca casí sin esperanza de remedio, porque el grande recurso del pecador es la recta y santa conciencia, la cual condena el pecado al mismo tiempo que le comete : por aquí le llama Dios; pero, cuando enmudece esta voz, y cuando está cerrada esta puerta, ¿qué recurso le queda a! pecador? La delicadeza de conciencia cn los santos, y los mismos escrúpulos e las almas timoratas, muestran bien cuánto temian el infeliz estado de la falsa conciencia.
 
 ¡Ah Señor, por irritado que esteis, no querais castigar jamas á vuestro pueblo con esta funesta ceguedad! descargad vuestra ira en todo lo demás, pero perdonadnos en este punto. Al contrario, hacednos tan delicados, tan detenidos en lo que toca á vuestros mandamientos, y dadnos una conciencia tan timorata, que desconfiemos siempre de nuestras propias luces ; un corazon, un espíritu humilde, dócil, rendido, recto; y que vuestra santa ley sea siempre nuestra guia.
+
+### Jaculatorias
 
 Beati immaculati in via, qui ambulant in lege Domini, Salmo 118.
 
@@ -2572,6 +2646,8 @@ Nor que aquel manecho, a quien llamó á su servicio, le dejase n1 aun con el pr
 
 Dios mio, ¿cuál es nuestra conducta? Qimos y recibimos como oráculos las palabras de Jesucristo; sabemos que deben ser la regla de nuestras obras; estamos ciertos de que nuestras costumbres son cnteramente opuestas á su doctrina; ¡y con todo eso, vivimos amodorrados en una fatal seguridad! Co-, nozco, Señor, y advierto, por vuestra misericordia, mis ilusiones y mi error; haced que me aproveche de este conocimiento; y que estando , como estoy, convencido dela verdad y de la santidad de vuestra docirina, ella sola sea en adelante la regla de mis costumbres.
 
+### Jaculatorias
+
 Utinam dirigantur vie mece ad custodiendas justifica tones tuas! Salm, 118,
 
 Haced, Señor, que jamás me desvic del camino de vuestros preceptos. -
@@ -2684,6 +2760,8 @@ Celestium donorum distri. O Dios, repartidor de los doputor, Deus, qui in angeli
 
 La epístola es del cap. 31 de la Sabiduría, y la misma que el dia XIT, pag. 248.
 
+### Nota
+
 « El libro llamado el Eclesiástico, compuesto cn hebreo por Jesus, hijo de Sirach, y traducido en griego por su nieto, se escribió, como lo dice su mismo prólogo, en el pontificado de Onías III, hacia el año 180 antes de la venida de Cristo, y se tradujo en el reinado de Toloméo Fiscon, rey de Esipto, hacia el año de 128, antes de la Encarnacion del Señor.
 
 ### Reflexiones
@@ -2717,6 +2795,8 @@ Considera lo poco que se estima este precioso tesor0, cuando sele arriesga tan s
 “una gala de mucho valor? ¿consérvase con mucho cuidado esta piedra preciosa? Y sialgunavez se pierde, se hacen prontas y exquisitas diligencias para recobrarla? Ah, todos convienen, todos asientan que ninguna corre mas peligro en el mundo que la inocencia. Pero ¿qué se hace para conservarla? ó por mejor decir, ¿qué no se hace para perderla? No se ignora que el mundo esta lleno de enemigos de la inocencia ; que en él todo es escollos , todo lazos; y en medio de eso á todo se expone el alma sin defensas ni precauciones. Sábese que no hay cosa mas delicada; contiésase jue el aire del mundo es contagioso; pero ¿qué preservalivos se anlican contra el contagio? Exponense todos á las concurrencias mundanas; córrese a los espectáculos ; pero ¿se vuelve á casa cont la inocencia que se sacó de ella? A vista de objetos a cual mas tentadores; en medio de tantos peligros; entre golpes de viento tan furiosos, ¡ninguna caida! ¡ningun tropiezo ! ¡ningun naufragio! ¡Ah, Señor, qué ceguedad! ¡qué desdicha! ¡Y Juego nos admiraremos de que sea tan rara la inocencia! ¡de que sea tan universal la corrupcion de las costumbres ! ¡de que el número de los escogidos sea tan corto! Imitemos á los saritos si queremos conservar nuestra inocencia, Por conservar este tesoro sacrificó san Luis Gonzaga su principado y su marquesado con todos los bienes que tenia; por no perder esta piedra preciosa la enterró, por decirlo asi, en una humildad tan profunda. ¡Qué austeridad de vida! Este fué el preservativo de que se valió contra el contagio. ¡Qué devocion tan ejemplar! ¡qué frecuencia de sacramentos! ¡qué amor de Dios tan encendido! ¿qué devoción á la Vircen lan tierna como fervorosa! estos fueron los medios que practicó para conservar aquella inocencia que fué como la basa de la eminente santidad a que ascendin. La exacta puntualidad en el cumplimiento de todas sus abligaciones; la vigilante observancia de las mas menudas reglas eran necesarias para vivil Y para morir como santo. ¡ Y seremos nosotros santos, conscervaremos nuestra inocencia siguiendo un eunino tan ontesto y procediendo con tan distinta eoncuetal
 
 ¡Dros mio, qué digno de compasion es el que no conoce su infelicidad! ¡ pero cuánto mas infeliz sera el que está mirando con ojos serenos su misma perdicion! Esta ha sido hasta aquí mi suerte, divino Salvador mio; dignaos de olvidar mis maldades; perdonadme mis pecados; restituidme por vuestra misericordia la preciosa estola de la inocencia, y no permitais que jamás la vuelva á perder.
+
+### Jaculatorias
 
 Amplius lava me ab iniguitate men, el ú peccuto meo munda me. Salm. 50.
 
@@ -2810,6 +2890,8 @@ Hermanos : Sabeis la Jiberalidad de nuestro Señor Jestcristo, que siendo rico s
 
 pues, perfeccionadio con la obra; para que así como está pronto el ánimo á querer, dela misma manera lo eslé para ejecutar segun vuestras fuerzas. Porque si la voluntad está pronta, es acepta segun aquello que uno tiene; no segun aquello que no tiene. No , pues, para que otros vivan cott comodidad, y vosotros con tribulacion; sino para que haya igualdad, AI presente vuestra abundancia supla la indigencia de ellos, para que tambien su abundancia strpla á vuestra pobreza ; para que haya igualdad, segun está escrito ; El que tuvo mucho no (tuvo) lo supérfluo y y el que (tuvo) poco no careció de lo necesario.
 
+### Nota
+
 « No perdonando el Apóstol medio alguno para mover la caridad de los fieles a que sacorriesen con Sus Jimosnas á los pobres en la necesidad que padecian, exhorta vivamente á los de Corinto « esta pia- - dosa liberalidad, trayéndoles a la memoria los moti- Yos mas fuertes para excitar en ellos la caridad, cuyos efectos él mismo habia experimentado. Escribió esta epístola en Macedonia, y la envió por Tito y por san Lucas a los fieles de Corinto el año 57 de Jesucristo, »
 
 ### Reflexiones
@@ -2843,6 +2925,8 @@ Atribiyese la inconstancia de las prosperidades a mil accidentes, a mil casos qu
 j.quieres que pase la abundancia a una dilatada serie "e descendientes tuyos? Pues sé rico en misericordiasé liberal, sé magnifico , se pródivo en limosnas, El mayor titulo para las prosperidades es la subsistencia de los pobres; sis bendiciones conjuran las tempestades; el bien que se hace á ellos interesa al mismo Dios; todo cuanto se da se pone a lucro. No esperes que tu habilidad ni tus precauciones hayan de ascgurar á tus hijos esa rica hacienda; mas virtud , mas fuerza tiene la limosna que todas las criaturas ni todos los contratos. ¿Dónde hay gloria mas brillante ni mas sólida que la que produce la misericordia con Jos desdichados? Pon los ojos en san Paulino. ¡ Qué obispo mas caritativo! Su caridad Je despojó de todos sus bienes, hasta de su misma libertad. ; Pero qué gloria qué consuelo el de este gran santo por haber sacrificado cuanto tenia en alivio de los pobres!
 
 ¡Cuando ha de llegar el tiempo, divino Salvador io, en que vuestro ejemplo me inspire esta misericordia para con todos los menesterosos! Mucha necesidad tengo de vuestra gracia; y así os la pido, Señor, y con ella aquellas entrañas de misericordia con los infelices, que son un manantial inagotable de todos los bienes.
+
+### Jaculatorias
 
 Beatus qui infelligit super egenum el pauperem : in die mala liberabit cum Domirnus, Salm. 40.
 
@@ -2944,6 +3028,8 @@ Fratres: Fornicat:o, et omnis immundilia , aut avaritia, nec nominelur in vobis,
 
 IHermanos : No se nombre entre vosotros la formicacion, ó cualquiera impureza , 6 la avaricia, como corresponde á los santos : ni ta obscenidaid , ni las palabras necias, ni las biufonadas que son fuera de tiem po; sino antes bien la accion de gracias. Sabed, pues, esto; y entended, que ningtn fornicador, ó impuro, Ó avariento, hi cuanto pertenece á la servidumbre de los ídolos , no tiene herencia en el reino de Cristo y de Dins. Nadie os ergañe con palabras vanas : por que por tales cosas viene la ira de Dios sobre los hijos de la desconfianza. No querais, pues. hacer compañía con ellos.
 
+### Nota
+
 « Cómo san Pablo habia trabajado con un zelo infatigable en la conversion de los de Etfrso, siempre les conservó en su corazon un amor y una ternura par- ticular, Estando en Toma el año de 62 de Cristo, lesescribió esta epistola en que se compendia toda la vida cristiana. »
 
 ### Reflexiones
@@ -2971,6 +3057,8 @@ Considera que siempre se debe temer la ocasion de pecar , ora se busque, ora no 
 Considera que el meterse voluntariamente en la ocasion es pecado mortal. Supongamos (lo que no es verisímil) que no se beba el veneno que se nrepara; la misma preparacion bastó para emponzoñar. Grande crror es lisonjearse uno, y aun llegar á persuadirse que puede estar mano a mano horas enteras, con aquella persona, asistir tardes y noches a los concursos mundanos y peligrosos, fijar voluntaria y curiosamente los ojos en objetos lascivos Ó provocativos, leer muy de propósito libros perniciosos, asistir con ansia y con gusto a todo género de espectaculos, y persuadirse, vuelvo á decir, de que nada le remuerde la conciencia y de que en nada hnbo pecado, Búscanse estas ocasiones, porque se encuentra gusto en ellas; el corazon, de acuerdo con los sentidos, intenta satisfacerse; porque vamos claros, ¿concúrrese á cllas para mortificarse, para domar las pasiones, para hacerse violencia a si mismo? ¿Polrá decir alguno que solo son unas inocentes diverstones del animo, en las cuales no tiene parte el corazon? ¡ Lastimosa salida! ¿Quién podra prometerse grandes victorias en unas ocasiones que precisamente busca para ser vencido? Si apenas hay fuerzas para resistir a la natural inclinacion que arrastra hácia la ocasion de pecar, ¿cómo será posible, metido ya en la misma ocasion, resistir á la violenta inclinacion que empuja poderosamente hacia el mismo pecado ; y mas, hallándose ya atacado el corazon por todos los atr actiy 0s que le acompañan? El que no se puede tener en pié sobre el borde del precipicio cuando ninguno le empuja, ¿cómo se tendrá puesto ya en el despeñadero, impelido con la presencia del objeto, impetuosamente movido por la pasion y solicitado vivamente por mil poderosos incentivos? De buena fe, ¿podrá ningun hombre de razon persuadirse, á menosque se quiera cegar ó aturdil voluntariamente, que no hay pecado alguno en buscar muy de propósito las ocasiones de pecar? ¿ Dejará de ser temeridad meterse por gusto y sin necesidad en un mar tempestuoso, rodeado de escollos, donde naufragaron millares de millares? No se atreverian á exponerse los pilotos mas diestros y experimentados; y se entran en él sin miedo ni aprension los que se dejan levar á merced e las olas y los vientos. Parece que los naufragios solo se hicieron para los cantos y para los prudentes, cuando los atolondrados y los disolutos se consideran seguros en medio de las borrascas. Digámoslo sin rebozo: un cuerpo muerto nada sienle; el demonio tienta poco á una alma perdida, porque ella misma se lienta sobradamente á si propia; ¿ni á que fin ha de dar nuevos asaltos á una plaza que ya está rendida? Dicen que esos objetos les hacen poca 6 ninguna impresion, porque están acostumbrados á ellos. Esto quiere decir, en buenos términos, que, acostumbrados ya a consentir en el pecado, ni los espantan ni les hacen novedad aquellas acciones que ya son ordinarias y familiares en ellos. Cuando la conciencia está gangrenada, no siente la culpa; pero á una conciencia sana, solo su sombra la estremece.
 
 Espantado estoy, Señor, y gimo íntimamente al acordarme de las ocasiones en que me metr, y de la funesta seguridad con que me mantenia en medio de ellas. Bien veis, Dios mio, la disposicion en que mi corazon se halla al presente; dadme gracia para que mis propósitos scan eficaces, y para que ningun motivo humano sea capaz de exponerme a las ocasiones te pecar.
+
+### Jaculatorias
 
 0 Damine, libera animam meam. Salm. 114. -Ol! Señor, libra mi alma de toda ocasion de perderte.
 
@@ -3090,6 +3178,8 @@ El negocio esencial, personal y Unico de la eterna salvacion pide todo el tiempo
 
 ¡ Mi Dios! ¿á qué fm seremos tan curiosos por saber nuestro destino? ¡Ah! que mis costumbres, mis acciones y mis máximas me ofrecen sobrados materiales para satisfacer mi curiosidad; pero tambien me los ofrecen, y muy espantosos, para fundar mi temor. Todo cuanto al presente veo en mí, me pronostica la mayor de las desdichas. Vos, Señor, podeis conjurar con una nueva gracia, y hacer que no se verifiquen todos estos funestisimos presagios; concededme, Dios mio, esta gracia de mi perfecta conversion, y no permitais sean inútiles para mii estas reflexiones que acabo de hacer por vuestra misericordia. Resuelto estoy, mediante vuestra divina gracia, a vivir cristianamente en adelante, y que mi vida sea el meior pronóstico de mi eterna dichosa suerte.
 
+### Jaculatorias
+
 Ventant mihi miseratrones fue, et vívam. Salm. 118. Dignaos, Señor, de tener misericordia de mi; haced que me convierta, y será dichoso mi destino,
 
 Secundim misericordiam tuam vivifica me, et custodiam testimonia oris tui. Salm. 118.
@@ -3170,7 +3260,11 @@ Fortitudo et decor indumentum ejus, et ridebitin die novissimo. Os suum aperuit 
 
 La fortaleza y la honestidad son sus alavíos, y se reirá en el último dia. Abrió su buca con sabiduría, y la ley de piedad está en su lengua. Muchas mujeres amontonaron riquezas , pero tú aventajaste á todas. Es engañoso el donaire, y vana la belleza : la inujer que teme á Dios, esa será alabada. Dadie del fruto de sus manos, y alábenla sus obras en presencia de los jueces,
 
+### Nota
+
 « Los Proverbios de Salomon son, sin disputa, lo mejor y lo mas escogido de sus obras; son como la quinta esencia de aquella divina sabiduría que recibió de Dios, y como el compendio de Loda la filosofía moral. El nombre de Proverbios No se ha de entender aquí en la vulgar significacion; pues sola quiere decir en esta ocasion sentencias, máximas, apotegmas, lecciones cortas y doctrinales en estilg conciso, lacónico y jugoso. »
+
+### Reflexiones
 
 Está vestida de fortaleza y de hermosura. No hay cosa mas superficial ni menos sólida que la hermosura del cuerpo. Es mucha pobreza de entendimiento y aun de corazon hacer vanidad, y inueho mas hacer mérito de clla; porque mas tiene de imaginaria que de real. No hay cosa mas dependiente de las extravagancias del gusto si no la animan el espiritu y la virtud; 4 lo mas es una bella estatua, salvo que ho tiene su” duracion ni su firmeza. Basta una calenturilla, una enfermedad de pocos dias y an de poeas horas, para marchitar aquella flor pasajera; y citando falten estas, no es menester mas que la edad para ir abultando, descomponiendo y i(lesconcertando aquellas delicadas lineas en que consistia toda la hermosura de la bella imágen, Sin embargo, este es aquel idalillo de todas las personas del otro sexo. Ya siquiera nos contentaramos con que no Hamascn por auxiliar al arfe para suplir lo que falta a la nat raleza. Mas ¿ue qué artificios no se vale una mujer para parecer lo que no es? ¿de qué estudio para bri llar, para deslumbrar y para agradar? ¿Si pondrá tanto en edificar y en parecer buena cristiana? Pero ¿quién no sabe que la hermosura sin virtud es una mascara que se gasta Ó se cae? Y en cavéndose la mascara, ¿quién puede ver sin horror lo que se escondra detras de ella? Hay pocos hombres de juicio que no conozcan la mascara y que no la desprecien. No hay cosa que parezca peor que la afectacion de parecer hien; ¿que mérito daran a la persona las modas, las galas, los vestidos ricos, aquel desden, aquel orguilo, aquella afectada fiereza en las preciadas de lindas? Solo sirven para que se conozca mejor lo mucho que les falta, y sobre todo, su corta capacidad y el desórden de sus costumbres. La profanidad de los vestidos es una lastimosa vanidad: pero es vanidad de moda. ¿Qué importa que la condere el espiritu de la religion cristiana, si el esprritu del mundo la aprueba y la'autoriza? Hasta nuestros tiempos había sido la modestia una de las prendas mas estimables en una mujer cristiana; pero va parece que esta virtud se ha desterrado de aquellas que se llaman señoras y mujeres de distincion : Erevule sunt filie Sion ,et ambulaverunt extento colto, Las hijas de Sion, dice el Profeta (haciendo una pintura de las mujeres de nuestros tiempos), las hijas de Sion han tomado un bello aire, andan con mucha altivez, muy levantadas de cabeza, muy cuellierguidas, mostrando el orgullo y la presunción en todos sus movimientos : sus gestos, sus acciones, sus meneos, su modo de mirar y su gusto cn el vestir, todo esta publicando la mas ridícula y la mas lastimosa vanidad. Observa, dice el Profeta, con qué afectacion van moviendo los pasos y estudiando los meneos : El composito gradu. ¡ Válgame Dios! ¿Cnándo hemos de acabar de erecr que todo el mérito de una mujer consiste en la virtud? ¿cuándo hemos de convencernos de que su mayor, su único y su verdadero elogio le han de hacer su recato, su modestia, su retiro, su devocion y la constante aplicacion á las labores de su sexo y al cumplimiento de sus obligacionés? Brilla, es verdad, una mujer mundana con su profanidad, con sus galas, consu vanidad, co su ostentación ; pero esta brillantez ¿dura hasta la sepultura? ¿se zumba con la muerte, manteniendo aquel buen humor, aquel desembarazo, aquella libertad con que en sana salud se burlaba de las verdades mas terribles de la religion? Imaginate un con junto de todas las perfecciones; añade a él todas las riquezas; junta á este cúmulo el tren mas ostentoso, los mas magnificos equipajes : todo se acaba, todo se desvanece en la postrera hora. Solo la virtud es respetable, ella sola esla que brilla despues de la muerte,
 
@@ -3191,6 +3285,8 @@ Considera que no hay pecado mas universal, pero tampoco le hay cuyas heridas sea
 Considera que no hay vicio cuyos efectos sean mas funestos, no hay pecado que precipite al hombre en ñas profunda ceguedad, ni le despeñe en mas fatales desórdenes. El descaro, insenarable de este vicio, no tiene otro principio que la ceguedad; y esta es tanta, que el lujurioso ni ve la ruina de sus intereses, ni la de su honra, ni la de su familia. Ninguna pasion hace al hombre mas esclavo, mas brutal, ni hay otra que € envilezca mas; el hombre sensual no se conoce a sí mismo, y apenas se diferencia de un animal (DP. Bourdal). Asombra verdaderamente hasta qué punto llega a embrutecer este pecado; no hay interés que no desprecie; no hay honra que no sacrifique; no hay dignidad que no profane; no hay fortuna que no arriesgue; uo hay amistad que no atropelle; 10 hay reputacion que no exponga; 10 hay ministerio que no manche; no hay obligacion que no posponga al gusto de su pasion. ¿Qué caso se puede hacer de la religion de un impúdico? 0, por mejor decir, un impúdico¿ puede tener mucha religion? No esel ateismo el que guia a la deshonestidad; la deshonestidad es la que precipita en el ateismo. No hay hombre desordenado en esta materia que no tenga el animo estragado y disoluto, que no haga vanidad de dudar de todo y de no creer nada. No sc verá mujer profana y divertida que no se precie de lo que se llama espíritu fuerte y de disputar sobre las verdades del cristianismo; porque a fuerza de disputar se quisiera persuadir a si misma que no hay Dios, segun aquella bella sentencia de san Agustin, que solamente dudan de que le haya aquellos que verdaderamente quisieran que no le hubiese. En los demás pecados, el espíritu de tinieblas nos ataca como enemigo, nos solicita como tentador, nos sorprende como engañoso; pero en este nos domina como tirano. Tantos esclavos hay cuantos se cuentan rendidos a este desdichado vicio, ¿Y se hallan muchos que vuelvan á cobrar su liber tad? ¿qué pecado mas distante, al parecer, del arrepentimiento; y por consiguiente cual otro sera mayor señal ó uno como principio de reprobacion? Con todo eso, ninguno es mas comun; funesto principio, fatal origen de todos los azotes con que el Señor, justamente irritado , castiga los reinos y las familias. ¡Qué horror se debe tener, y con qué vigilancia se debe vivir contra enemigo tan cruel y tan falaz! ¡qué precauciones se deben usar, qué desvelo, qué exactitud se requiere para conservar la inocencia! ¡con qué cuidado se deben huir las mas mínimas ocasiones! ¡qué mortificacion de sentidos! ¿Podrá uno vivir entre el regalo, entre la ociosidad, entre los placeres, y ser casto?
 
 ¡O gran Dios de la pureza! infúndeme tanto horror a este vicio, que antes lo sacrifique todo, antes muera mil veces, que tener la desdicha de cacr en tal pecado. Acobárdame verdaderamente mi flaqueza; pero me alienta vuestra infinita misericordia. Confio únicamente cn vuestra gracia y espero que, aplicando todos los medios para conservar mi preciosa inocencia, no permitiréis que jamás manche mi alma con tan fea culpa.
+
+### Jaculatorias
 
 Pepigi fedus cum oculis meis, ut ne cogitarem quiden de virgine. Job, 31. llice pacto con mis ojos de que se habian de abstener de objetos peligrosos, para librarmc de pensamientos deshonestos
 
@@ -3278,6 +3374,8 @@ Hi viri misericordie sunt, quorum pietates non defuerunt: cum semine corum perma
 
 Estos son varones de misericordia, cuyas piedades no se han olvidado. Con su estirpe permanecen los bienes : sus sobrinos son un pueblo santo, y sus descendientes estuvieron firmes en la alianza, y por su mérito durará cternamente su descendencia : su estirpe y su gloria no se olvidará. Sus cuerpos fueron sepultados en paz , y su nombre vive por todos los siglos. Los pueblos celebrarán su sabiduría , y la \]glesia anunciará sus alabanzas.
 
+### Nota
+
 « El autor del libro intitulado Eclesiástico ó Sabiduría, de donde se sacó esta epistola, despues de habe dictado máximas de moral y de buena conducta para todos los estados de la vida en el cuerpo de su libro, concluye su obra con los elogios de losgrandes hombres que por su virtud ilustraron su patria y su nacion, álos cuales propone por modelo.
 
 ### Reflexiones
@@ -3309,6 +3407,8 @@ Considera que contra ningun otra vicio se explicó mas fuertemente Jesucristo; c
 \| Pero cuántos géneros hay de hipocresia! disimu laciones, artificios, fingirse uno lo que no es, y ocul tar lo que es en materia de devocion, de honradez, de amistad y de virtud. Todo está lleno de simulaciones, todo de máscaras de diferentes especies; pero la hipoeresía mas peligrosa es la que remeda la virtud y la devoción. Se puede dudar si el hipócrita cree en Dios, por no agraviarle mas diciendo que se burla de él. Acordémonos de que el antiguo y nuevo Yestamento están llenos de imprecaciones contra los embusteros, contra los enmascaraoaos, Contra los disi mulados, contra los hipócritas; objetos dignos de aborrecimiento de Dios y de la indignacion de lo: hombres de bien.
 
 ¡Mi Dios, y cuanto tengo de que enmendarmo c: ¡este punto! ¡cuántas veces ma he disfrazado, no y: :para engañaros 4 vos, Dios de mi vida, sino para er. gañarme a mi mismo y á los demás! Atendiendo mas á componer el exterior, que 4 arreglar mi corazon, para que caminase en espíritu de rectitud y de sinceridad; ¡qué de veces me lisonjeé interiormente de lo que es preciso me haga llorar algun dia! Perdonadme, Señor, por vuestra infinita misericordia, esta falta de sinceridad. Yos estais mirando, vos estais penctrando el corazon del hombre; confio en vuestra divina gracia que ya no veréis ni sombra de hipocresia en el mio.
+
+### Jaculatorias
 
 Que est spes hypoerite? nunquid Deus audiet clamorem ejus cum vencrint super cum angustia? Job, 27.
 
@@ -3456,6 +3556,8 @@ Por otra parte, es imposible esté repartido. Ninquo puede servir ú dos señore
 
 ¡Dios mio, qué verguenza y qué dolor el no haberos amado hasta ahora! Améme a mi mismo, amé las criaturas, entregué y franqueé pródigamente mi corazon A sugetos indignos; solo á vos os le negué, Bien veis, Señor , que oprimido esta ahora, este misme corazon ay ista de su ingratitud : desde este mismo punto comienzo á amaros : no desceheis este pobre corazon, aunque sea tan indigno de que le admitais : declaro desde luego que todo es ya vuestro, y que todo sera de vos en adelante.
 
+### Jaculatorias
+
 Quid mihi est in ccclo, el a te quid volui super terram, Deus cordis mei? Salm. 72.
 
 Dios mio de mi corazon, fuera de tí, ¿qué tengo yo, ni qué puedo amar yo en el cielo ni en la tierra!
@@ -3534,6 +3636,8 @@ Fratres: Plures facti sunt — Hermanos : Se hicieron mu=sacerdotes, idcirco qu�
 
 que la muerte les impedia el permanecer. Pero Jesucristo, como permanece eternamente, tiene un sacerdocio tambien eterno. Por eso pnede salvar perpetuamente á los que por medio suyo se llegan á Dios; y está siempre vivo para interceder por nosotros. Porqne era conveniente que tuviésemos un pontífice como este , santo , inocente , sin mancha, separado de los pecadores, y mas elevado que los cielos; que no tiene necesidad , como los otros sacerdotes , de ofrecer todos los dias sacrificios, primero por sus propios pecados, y despues por los del pueblo, Porque esto lo hizo una vez Jesueristo nuestro Scnor, ofrecióndose a sí mismo,
 
+### Nota
+
 « Como esta admirable epístola se dirigia á los Judios convertidos, les habla en ella san Pablo, por decirio así, en el lenguaje de la Escritura; llenándola de citas y de lugares de los profetas para confirmarlos cada dia mas y mas en la fe; dándoles una idea justa de la divinidad de Jesucristo y de su eterno sacerdocio, en virtud del cual, ofreciéndose á sí mismo en sacrificio á su Eterno Padre por espiacion de nuestras culpas, consumó toda la antigua ley y abolió los antiguossacrificios, »
 
 ### Reflexiones
@@ -3565,6 +3669,8 @@ Considera que la gracia es el precio de la sangre de todo un Dios y el fruto de 
 Es la gracia el principio de todos nuestros merecimientos, el manantial de todas nuestras virtudes, la semilla de nuestra bienaventuranza. Si soy infiel ála gracia, Di puedo atesorar méritos, ni puedo adquirir virtudes, ni puedo afianzar en nada mi salvacion, Despreciar la gracia es menospreciar y abandonar la virtud; ser infiel á la gracia es privarse uno á sí mismo del único medio que hay para atesorar inmensos merecimientos; resistir a la gracia es renunciar por entonces la esperanza de su eterna salvacion. Pues si abandono la virtud, si malogro la oportunidad de amontonar merecimientos en las frecuentes ocasiohes que se ofrecen; si renuncio la esperanza de mi eterna salvacion, de la cual era prenda segura la gracia, ¿en qué podré yo parar sino en ser un malvado, un miserable y un réprobo? Todos los bienes nos vienen con la gracia; si pierdo la gracia, perdilos todos. \*
 
 ¡Dios mio, y qué poco he sentido hasta aquí mi triste suerte! ¡qué deberé pensar yo de mis pasadas ingratitudes! Las lloro, las abomino, las detesto; y contando mas que nunca con vuestra divina gracia, me atrevo, Señor, á promeleros que corresponderé á ella con fidelidad.
+
+### Jaculatorias
 
 Patientiam habe in me, et omnia reddam tibi, Matih. cap. 18.
 
@@ -3632,6 +3738,8 @@ El célebre Pedro Canisio, de la Compañía de Jesus. llamado en estos últimos 
 
 El mismo autor refiere que el evangelista san Marcos erigió en Alejandría una iglesia Ó capilla en honor de san Pedro, de la que hace mencion el papa san Anacleto. Añade mas, citando á san Clemente, que un tal Teodosio, hombre rico y muy piadoso, cedió su propia casa para que se convirtiese en iglesia a honra de san Pedro viviendo aun el santo apostol, y que colocó en ella su cátedra pontifical.
 
+### Nota del traductor
+
 « Esta ereccion de los templos de Molsheim y de Alejandría, y aun mas el que se refiere edificado en Roma en honor de san Pedro, viviendo aun y hallandose presente el santo apóstol , tiene graves dificultades; cuyo examen y decision dejamos al juicio de los sabios que tratan de este punto.
 
 Prudencio, poeta cristiano, que floreció en el cuarto siglo, hablando de Ja fiesta de los apóstoles san Pedro y san Pablo, vota que en su día celebrab el papa dos misas en Roma, una en la iglesia de San Pedro y otra en la de San Pablo.
@@ -3670,6 +3778,8 @@ In diebus illis misit Herodes rex mans, ut afíligeret quosdam de- Ecclesia. Occ
 
 En aquellos días el rey Herodes comenzá á perseguir á algunos de la Iglesia. Mató , pues, á Santiago, hermano de Juan, con muerte de espada. Y viendo que esto agradaba á los judíos, añadió el prender tambien á Pedro. Eran los dias de los Acimos, Y habiéndole prendido , le metió en la cárcel, entregándole 4 cuatro cuaterniones de soldados para que le guardasen , con ánimo de presentarle al pueblo despues de la Pascua. Pedro, pues, estaba custodiado en la cárcel. Mas la Iglesia hacía continuamente oracion á Dios por él. Estando, pues , Herodes para presentarle, en la misma noche estaba Pedro durmiendo entre dos soldados estium custodicbant carcerem, Et ecce angelus Domini astitit, el lumen refulsit in habitaculo; percussoque latere Petri, excita vit eum, dicens: Surge velociter. El ceciderumt ratene de manibus ejus. Dixit antem angelus ad cum: Preecingere , el calcea le caligas tuas. El fecit sc, El dixit li: Circumda Ebi vestimentum tuum, el sequere me. El exiens, seqiebatur eum, el nesciebal quia verum est quod fiebal per angeham: existimabat autem se vísum videre. Transcuntes autem primam et secundam custodiam , venermt ad portam ferream, que ducit ad civilatem: que ultró aperta est cis. El exeuntes, processerunt vicum unum;j el continuo dis. cessit angelus ab eo. Et Petrus aíl se reversas, dixit: Nune scio vere, quia misit Domuss angelum smim , el eripuit me de manu Herodis , et de omai exspeciatione plebís judeorum, atado con dos cadenas, y las gnardias estaban á la puerta castadiando la cárcel. Y hé aquí que el ángel del Señor vino, y la babilacion resplandeció con una lez; y habiendo dado á Pedro un golpe en un Jado, le despertó diciendo : Levántate prontamente. Y las cadenas se eayeron de sus manos, Y el ángelle dijo : Cíñete, y cálzate tus sandalias. Y él lo hizo así. Y e dijo + Echate encima tu manto, Y sígueme. Y él saliendo le segia, tenoraudo que era verdadero lo que se hacia por el ángel, sino que creia ver ana vision. Y pasando la primera y la segunda guardia, llegaron á la puerta de hierro , que introduce á la ciudad : la cual se les abrio por sí misma; y salienco fuera, pasaron un barrios y súbita mente se apartó de él cl ángel, Y vuello en sí Pedro, dijo: Ahora sé de verdad que el Señor envió ásuáugel, y me ha sacado de las manos de Herodes, y «de todo lo que esperaba el pueblo de los judíos
 
+### Nota
+
 « El evangelista san Lucas, despues de haher escrito en el evangelio la vida de Jesueristo y de su Madre santísima, escribió tambien Jas Actas de los apústoles, la vida y Jos hechos de san Pedro y san Pablo, y la historia de la Telesia en sus principios, »
 
 ### Reflexiones
@@ -3704,11 +3814,15 @@ Tres veces pregunta Cristo a Pedro si le ama. Con qué viveza, conqué ardor, co
 
 Hacedme, Señor, penetrar bien las funestas consecuencias de una verdad queinútilmente me disimulo, y vanamente me escondo; pero acompañad á esta viva luz de una gracia eficaz que me convierta, haciéndome vivir en adelante de manera que pueda decir en la hora de mi muerte : Bien sabeis, Señor, que os he amado con todo mi corazon.
 
+### Jaculatorias
+
 Domine, ad quem ibimus? verba vite eterna habes. Joann. 6.
 
 ¿A quién iremos, Señor, pues vuestras palabras son de vida eterna?
 
 Domine, tu seis quia amo te. Joann. 21. Señor, bien sabeis que yo os anio.
+
+### Propósitos
 
 1\. Hablando en rigor, nuestra vida es una perpetua contradiccion entre nuestra fe y nuestras costumbres, entre nuestras obras y nuestras palabras: cristianos en la iglesia, infieles en todas las demas partes. Por lo menos en toda nuestra conducta se representa una comedia continuada. A nuestros inferiores, y en ciertas ocasiones hablamos como unos apóstoles de Cristo; pero en particular y reservadamente vivimos como si totalmente ignoráramos las máximas del Evangelio ; semejantes a aquellos falsos Israelitas, cn Jerusalen los mas zelosos observantes de la ley, en Samaria los mas impíos secuaces de la supersticion : por la mañana al templo, por la tarde al teatro; unas veces devotos, Otras mundanos ; en unas horas recogidos, en otras disipados; pero en todas, enemigos de las máximas del Evangelio. Pásase la vida en representar una ridicula comedia, hasta que, llegando la muerte en la última jornada, deja burlados a los actores, cubiertos de confusion, pasados de dolor, y llenos de un inútil arrepentimiento. Preocupa esta desgracia, abriendo los ojos desde luego para reconocer tu perdicion : mira que tu conducta es un tejido de lastimosas contradicciones: haces profesion de seguir a Cristo, y en nada menos piensas que en obedecer sus preceptos. Seas secular, seas eclesiastico , seas religioso, no desmientas tu religion y tu fe con tus costumbres. No es buena prueba de esta la indevocion y el poco respeto con que te presentas en la iglesia. Tu resistencia á Jas órdenes de Dios declara bien el espiritu de rebelion que te domina. Deja desde este mismo punto esa rid:cula comedia que representas: reforma scriamente tus costumbres, y guárdate bien de contentarte con leer materialmente estas verdades.
 
@@ -3804,6 +3918,8 @@ de la escrita ú los Gálatas,
 
 Hermanos: Os hago saber que el evangelio que yo he evangelizado 10 ces cosa hnmana, porque yo no le recibí ni le aprendí de un hombre, sino por revelacion de Jesucristo, Porque vosolros habeis oido decir cómo me porté yo un tiempo cn el judaismo: cómo hiam supra modus perseyuebar Ecclesiam Dei, et expugnabamillam et proficiebam in judeismo supra multos coretanens meos in genere meo, abundantits amulator existens paternamarmearum traditionum. Ctun autem placuit el, qui me segregavil ex utero mairis meie, el vocavit per gratiam suam ut revelaret Filium suum in me, ut evangelizaremillum in gentibus: continuo non acquievi carni et sanguini, ueque veni Jerosolymam ad anlecessores meos apostolos , sed abii in Arabiam, et iteriim reversus sum Damascum : deinde post annos tres veni Jerosolymam videre Petrum, et mansi apud eum diebus quindecim, alum autem apostolorum vidi nemipem , nisi Jacobum fralrem Domini. Que autem seribo vobis, ecce coram Deo, quia non mentior, persegnia á la Iglesia de Dios sobremanera, y la devastaba, y aprovechaba en el judaismo mas qne muchos coetáncos mios de mi condicion, siendo el mayor zelador de mis paterras tradiciones. Pero cuando leagradó á aquel que me habia segregado desde el vientre de mi madre, y me llamó por su gracia de revelarme á su Hijo para «ue yo le predicare á las gentes: inmediatamente no me aconsejé de la carne y de Ja sangre, ni fuí á Jerusalen á aquellos que eran apóstoles antes que yc; sino que me \[uí ála Arabia, y volví segunda vez á Damasco. De allí a tres años despues fuí á Jerusalen ú ver á Pedro, y estuve con él quince dias, y no ví á ningun otro de los apóstoles sino á Santiago, hermano del Scior. Y en lo que os escribo, Dios es testigo de que no miento,
 
+### Nota
+
 « Escribió el Apóstol su epístola á los Gálatas despues de su viaje á Antioquía, y poco despues que les habia predicado el Evangelio, En esta admirable epis tola se explican los misterios de la predestinación, de Ja vocacion de los Gentiles y de su union á los Judios con toda aquella majestad y dignidad que les corresponde,
 
 ### Reflexiones
@@ -3834,6 +3950,8 @@ Pero entre todos los efectos de las pasiones ninguno mas violento, ninguno mas f
 
 Dadme, Señor, tan claro y tan vivo conocimiento de la malignidad de las pasiones y de las desdichas que Causan, que no cese con vuestra divina gracia de combatir contra este enemigo mortal de nu eterna salvacion, Resuelto estoy a aplicarme á tan necesaria lucha el resto de mi vida, penelrado de un vivo y sircero dolor de haber vivido hasta aquí esclavo de mi: pasiones.
 
+### Jaculatorias
+
 Libera me de sanguinibus Deus, Deus salutis mee, el exultabit língua mea justitiam tuam. Salm. 50.
 
 ¡O Dios! esperanza Unica de mi salud, librame de las pasiones que me tiranizan, y perpetuamente en- Ssalzaré tus misericordias.
@@ -3841,6 +3959,8 @@ Libera me de sanguinibus Deus, Deus salutis mee, el exultabit língua mea justit
 Dirupisti vincula mea, tidi sacrificabo hostiam laudis, Salm. 14.
 
 Espero, Señor, que romperéis los grillos delas pasiones que me tienen aprisionado, y ofreceré en agradecimiento sacrificio de alabanzas a vuestro santo nombre.
+
+### Propósitos
 
 1.Son las pasiones, como se ha dicho, el gran movil de las acciones humanas ó de la mayor parte deellas: pocos se libran de su tiranía; son el sepulcro del espíritu y Jas tiranas del corazon; nacen con nosotros, y desdichado aquel que no sobrevive 4 ellas. Son tan enemigas de nuestro reposo, que, por decirlo asi, no sosiegan ellas , mientras no nos ven lenos de turbacion. Nada las tranquiliza, porque nada las contenta: su asunto es consumir y desecar el alina cort mil inquietudes , disgustos y pesadumbres. No hay edad exenta de ellas. ¿Eres niño? pues las pasiones son los resortes que hacen mover esa pequería máquina. ¿Eres jóven? es la edaden que ellas reinan con mayor vigor y con mayor imperio. ¿Eres hombre maduro? nunca mas fuertes que entonces: es verdad que la reflexion modera tal vez los impetus y er fuego, pero el veneno, 10 le extrae. Reliranse las mas afurdidas para ceder el lugar 3 las mas peligrosas : no son las menos temibles aquellas que hacen menos ruido : una malignidad disimulada y taciturna asegura tanto mas el golpe, y es tanto mas nociva, cuanto es menos descubierta: la vejez debilita las fuerzas del cuerpo y del espíritu, mas no las de las pasiones. Esta es una leccion muy importante para ti. ¿Has trabajado mucho hasta ahora en vencer y en domar csos antiguos enemigos tuyos, que se te han hecho domésticos y familiares? ¿de dónde nacen esas miscrias, esas aversioles, esas envidias, ese mal humor, esos arrebatamientos, esa ambicion, esa Concupiscencia, esa poca devocion y aun poca religion? ¿de dónde esa inquietud, ese desasosiego, esa turbacion y todo lo que tanto te hace gemir interiormente? Tus pasiones te tiranizan : las perdonaste, las lisonjeaste, las consentiste y las acariciaste, y ahora te dan el pago. Trátante como á esclavo, y les seras deudor de tu eterna desdicha. Toma hoy una eficaz y generosa resolucion de sacudir desde luego tan vergonzosa serviduinbre; ó ellas te han de perder, ó tú las has de exterminar; para eso tienes en tu mano todos los auxilios necesarios, y estas mismas reflexiones son los mejores fiadores de esta verdad.
 

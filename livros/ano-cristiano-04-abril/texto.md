@@ -1224,6 +1224,8 @@ Pero ¿cuál será el paradero de aquellos mundanos, que se estremecen ú solo e
 
 ¡ O mi Dios, y cuánto tiempo ha que estoy andando, y acaso que estoy andando fuera del camino de la salvacion! Por buscar el mas espacioso , me he descaminado. El dia va cayendo, y acaso estoy ya muy cerca del término de mi jornada. Pero pues ya conozco mi descamino por vuestra misericordia, haced que me aparte de él , y que entre en el camino real y esto es lo que ayudado de vuestra divina gracia voy á hacer desde este mismo dia.
 
+### Jaculatorias
+
 Erravi , sicul ovis que periit : quere servum fuumn, quia mandala tua non sum oblitus, Salm. 118.
 
 Erré, Señor, y descaminéme como una pobre oveja descarriada; pero vos, mi Dios, como buen pastor, buscadme, y reducidme al aprisco, porque resuelto estoy á no perder mas de vista vuestra santa ley.
@@ -1650,6 +1652,8 @@ tema nipor vanagloria; sino que con humildad cada uno tenga al olro por superior
 
 « Era Filipos una ciudad de Macedonia, donde san » Pablo irabia trabajado con tanta fatiga como fruto. » Había padecido mucho en ella; pero los grandes pro- » gresos que en la misma habia hecho la fe, y las cre- » cidas limosnas que el mismo Apóstol habia recibido » de muchos particulares, recompensaban abundan- » temente el trabajo que le habia costado aquella » conquista. El asunto principal de esta epistola es » dar las gracias á sus bienhecliores por los beneficios » recibidos; escribiosela desde Roma, por Epafrodito » su obispo, el año 62 de Cristo. »
 
+### Reflexiones
+
 Si qua consolatio in Christo : Si hay algun consuelo en Jesucristo, Inútilmente se busca en otra parte. Cualquiera otro objeto puede divertir y aun suspender los cnfados, Jas inquietudes, los cuidados que siempre nos acompañan; pero el manantial de ellos no hay cosa criada que sea capaz de cegarle. Este nace y brota, por decirlo así, de nuestro propio corazon. Los mayores enemigos e nuestra quietud somos nosotros inismos; nuestras pasiones son nuestros tiranos; cs menester domarlas, es preciso exterminarlas st queremos vivir contentos. Pero este secrelosolo Jesucristo hos le puede enseñar: el solo puede darnos el aliento y el valor que necesitamos para vencer á estos encmigos domésticos. A la verdad, como son tan frecuentes, tan comunes las cruces y las mortificaciones, no es posible gozar por mucho tiempo el fruto de nuestra victoria. ¿Qué condicion, qué estado hay cen esta miscrable vida sin adversidades? A falta de nuestras propias pasiones, nos ejercitan las de los otros. Pocos dias sercnos se logran en el mundo, y aun son muchos menos los de una perfecta calma; los misinos vientos que disipan las nieblas , suelen no pocas veces excitar las tempestades. Todo cs revoluciones, desgracias, pérdida de bienes, enfermedades, muertes y contratiempos. Luego que entró el pscado en el mundo, inficionó todas las fuentes : todas son amargas, y solo tiene virtud para endulzarias la cruz de Jesucristo : ella sola puede hacerlas potables, y en solas sus sagradas llagas hallaremos raudales puros para saciar nuestra sed : IHaurtetis aquas in gaudio de fontibus Sulvatoris (1). Esta es la verdadera fuente adonde debemos acudir para el consuelo, y es el único manantial que jamas se ciega ni se seca. Las demás son cisternas abiertas que no pueden contener el agua, O la que se halla en ellas es turbia y cenagosa. Solo Jesucristo es el que sana al criado del Centurion y á la suegra de sati Pedro, el que sosiega el mar alborotado, el que lanza
 
 (1) Isni. 13.
@@ -1703,6 +1707,8 @@ Sí, Señor, los mismos golpes de vuestra amorosa mano son los que me han consol
 Hee miht sit consolatio, ut afitigens me dolore, non parral, Jeb. E,
 
 £ca lo lo mi consuelo el que Dios me aflija, me castigue, y no me perdone en esta vida, para que me perdone en la otra.
+
+### Propósitos
 
 1\. Todo en este mundo está sembrado de cruces; las adversidades son la herencia de los cristianos ; pero el secreto de convertir en agua dulec el agua salobre y amarga, en su mano lo ticnen. Si lo ignoran, es por culpa suya. El mismo fruto de la cruz es remedio maravilloso para endulzar la amargura del mismo árbol. La sangre de Cristo que la regó ó la baño, bro esta maravilla, y comunicó esta virtud á las adversidades , con tal que se reciban con un espiritu cristiano. Comienza desde hoy a aprovecharte de un tesoro que estaba escondido en tu misma posesion, Acostúmbrate á recibir como venido de la mano de Dios todo lo adverso que te suceda en la vida. Los golpes de mano fan amorosa, auque parezcan pesados, siempre son cariños: no los consideres de otra manera, ¿Conoces que se te altera el mal humor, que seirrita la ira, que la melancolia se aumenta a vista de cesa mortificacion que te ltumilla, de ese lance que te escuece? Pues procura sercnar el semblante, y decirte A tí mismo interiormente : Dios se la servido enviarme esta mortificacion, esta enfermedad, este contratiempo; Dios juzga que conviene para mi salud espiritual el sufrir esta humillacion; Dios no quicre concederme alguna grande gracia, sino con la condicion de que lleve esla cruz: pues ¿de qué lengo que quejarme? No hahles ni de tu enfermedad, ni de tu pleito, ni de tu desgracia, ni de tu afrenta, sino siempre en este tono:
 
@@ -2296,6 +2302,8 @@ mas facilidad 4 la tierra dura, que al dorado lecho, Comparad los cuidados que d
 
 ¿Y tendra, no obstante esto, tanta fortuna el mundo, que tc cuente á tí en el número de sus partidarios? Si todo hombre aborrece la falsedad y la protervia, y basta cualquier defecto en este punto para cortar una amistad de muchos años, ¿serás tú tan estúpido que conozcas la traicion que se te hace, y ames y sirvas no obstante al traidor? Apenas has empleado tu vida en otra cosa que en seguir al mundo, y en proclamar su doctrina con tus obras. ¡Cuántos desasosiegos, cuantas amarguras por complacerle! ¿Y cuál ha sido el premio con que ha recompensado tus fatigas? ¿Qué tienes, qué posees por fruto de tus obsequios y trabajos? Llegó la hora de la muerte, dice el Espiritu Saito (1), y los varones de riquezas, los hombres del mundo se encontraron con las manos vacias, Tú, además de esta burla , estás hecho el juguete de tus descos, consumido de tus vanas esperanzas y mertificado de mil maneras. En vista de semejantes perfidias dejad de amar al mundo y á cuanto hay en el, que es el clamor de san Juan Evangelista (2).
 
+### Jaculatorias
+
 Mundus transit el concupiscentia ejus. 1. Joan, cap. 2.
 
 El mundo y sus placeres se desvanecen como una sombra,
@@ -2429,6 +2437,8 @@ Maldito es el hombre que pone su confianza en otro hombre, y se apoya en un braz
 Denedictus vir, qui confidit in Domino, el eril Dominus fiducia ejus. Jerem. 47.
 
 Bendito es aquel que confia en Dios, siendo el Señor toda su confianza,
+
+### Propósitos
 
 1\. El hombre no es mas que miseria. Dcl fondo mismo de nuestro corazon nacen el error , la oscuridad y las tinieblas; mi aun la razon cstá libre, porque las pasiones la ciegan y la arrastran. Sanson pierde juntamente con s11 fuerza la libertad y los ojos. Tan poco advertidos como él, decimos con demasiada confianza en nuestras propias fuerzas : Egrediar, ei me excutiam (1). Sabré lograr mis intentos por mi habilidad y por mi industria; saldré con esta idea, llevaré á cabo tal proyecto, concluiré felizmente tal negociacion, y yo mismo me fabricaré mi fortuna. Con esta vana confianza se aplican los medios, se hacen los mayores esfuerzos, se ponen en movimiento todas las máquirras, todos los artificios ; y al cabo, "qué es lo que se consigue? verse lastimosamente sepultado entre sus ruinas. Así se complace Dios, por decirlo así, en confundir nuestra amhicion. Aprovéchate de estas reflexiones, y en adelante no atribuyas cl mal éxito de tus negocios y pretensiones, ni a la multitud de concurrentes, ni a la malicia de los envidiosos, ni á la emulacion, interés ó mala fe de los que desbaratan tus medidas : el verdadero origen de tu
 
@@ -3422,6 +3432,8 @@ Redde mihi letitiam salutaris tui : el spiritu principal confirma me, Salm. 50.
 
 Restitúyceme, Señor, aquel espíritu de alegría que debe ser la prenda de mis pices con vos; pero dame al mismo tiempo el espirif 1 principal de la firmeza y de la perseverancia.
 
+### Propósitos
+
 4 Puesto que la conversion no es otra cosa que un volverse el alma a Dios, es de extrañar que haya tan pocas conversiones sinceras. ¿A quién se pretenderá engañar con esas resurrecciones aparentes, y qué fruto se sacara de esas hazañerias? Si la conversion es verdadera, ¿cómo no es constante? Y si el proposito es falso, ¿qué sera la penitencia? Tantas confesiones sin enmienda no pueden tranquilizar nuestra conciencia; pero ¿estará mas tranquila cuando se prosigue pecando sin confesarse? No dilates un punto el poner remedio á este inagotable manantial de remordimientos. Sea tu confesion en esta Pascua efecto de una conversion verdadera, Y para esto haz que tenga todas las señales. Detestas tus pecados; pero mira con horror todas las ocasiones de pecar, Es ¡lusion imaginar posible una voluntad séria de no pecar, sin una resuelta determinacion de romper toda comunicacion con el cómplice. ¿Estás resucito a llevar una vida cristiana? pues comienza desde hoy a modcrar esos excesos en las galas, esa refinada delicadeza, esos aparatos de profanidad ; comienza prohibiéndote esa frecuente asitencia al juego , esos cortejos en que se gasta el tiempo en algo mas que en cosas inútiles, esa vida regalona , esos dias ociosos y vacios. Sin reforma no hay conversion ; por aquella se conoce esta. Esc aire, esos modales, esa fantasia, toda esa conducta 10 correspynde a la santidad de tu estado. No se pase el dia de loy sin que des señales visibles de tu conversion verdadera. Comienza por la obscrvanciade esas reglas que quebrantas sin remordimiento; por deshacerte de ese espiritude propiedad y de propia voluntad, que algun dia te harán gemir, si no te reformas desde luego; no cuentes mucho con esas licencias vagas y generales, con esas dispensaciones abusivas, con esos estilos poca religiosos, que en la hora de la muerte sobresaltan justamente ala conciencia; comienza hoy á vivir como quisieras morir : esta es la resolucion mas importante.
 
 2\. La contricion es interior; pero la conversion debe cer visible. Jesucristo resucitó, decía el angel alas mujeres que le iban á buscar enel sepulcro; ya no está aquí : Surrezit, mon est hic, Este es el verdadero modelo de una alma verdaderamente convertida. Detes- (as ya los desórdenes de tu vida pasada, tu conducta poco regular, tus frecuentes recaidas, tu vida regalona, intitil, entretenida ; pues haz que despues de esta Jascua se pueda decir con verdad : Fulano resucitó : Surrexzit ; y asi no hay ya que buscarle en esas concurrencias del mundo, cnesas ocasiones próximas, cn
@@ -3753,6 +3765,8 @@ Pero concedamos á los cristianos tibios y cobardes que el negocio de la salvaci
 Buen Dios, aun cuando el negocio de la salvacion fuera tan fácil, como es dificultoso segun -el sentir delas mismasgentes “el mundo ; aun cuando no fuera do ninguna consecuencia este negocio, ¿se pudiera hacer menos caso del que se hace de él? ¿Qué negocio hay, qué hagatela que no nos merezca mas atencion y mas cuidado que este negocio decisivo de nuestra eternidad? Si se tratara de la fortuna de un extranjero, de la suerte, de la vida de un hombre desconocido, ¿Se pudiera mirar con mas indiferencia este negocio que con la que tantos y tantos miran el de su eterna salvacion? ; Y en vista de esto habrá quien se admire de que scan tan pocos los que se salvar !
 
 ¡Ah Señor, cuánta ha sido hasta aquí mi necedad! ¡y cuál sera mi suerte eterna si solo atendeis a mi infidelidad y a mi indiferencia! A vuestra misericordia me acojo; vuestra infinita bondad es todo mi refugio ; lleno de confianza en vuestra diviña gracia, voy desde luego a trabajar incesantemente en el negocio de mi eterna salvacion.
+
+### Jaculatorias
 
 Patientiam habe in me, el omnia reddam tibi. Mat, 48. Dadme tiempo, Señor, dadme tiempo, que yo procuraré pagaros todo lo que os debo.
 
@@ -4519,6 +4533,8 @@ La epistola es del cap. 5 del libro de la Sabiduria, y la misma que el dia x1v, 
 ### Nota
 
 « El libro de la Sabiduría está tan lleno de clla, » que lc llama san Agustin el libro de la Sabiduria » cristiana. Es de un estilo elevado y patético : ins- » pira un profundo respeto á Dios, y un gran menos- » precio de lo que en el mundo parece mas estimable. » llace un vivo y muy parecido retrato del infeliz » estado en que se hallarán los malos cuando com- » parezcan ante el tribunal de Dios. »
+
+### Reflexiones
 
 Estarán en pié los justos con gran constancia: Stabunt justi in magna constantia. En este mundo los malos por lo comun llevaron la palma, sobresalieron, brillaron ; mientraslos justos vivian abatidos, humillados en una triste oscuridad. Parece puesto en razon, que, habiéndose mudado la condicion de unos y otros, se mude tambien de tono, y que muden de Jugar. Es el mundo la region de las pasiones : estas reinan en él con fiereza y con imperio; too cede al poder de los mundanos. La virtud , como extranjera , no puede hacer fortuna; no se entiende su idioma, no se toma gusto á sus máximas, porque son enteramente contrarias a las del mundo ; parece que se la hace merced en acordarse de ella aun solo para ser asunto ' de zumba y de diversion. Se hace gran burla de su modestia, de su circunspeecion, de su recogimiento, deaquella regularidad de eostumbres, de aquella severidad, deaquella aspereza de vida. Todala defensa delos buenos se reduce á un religioso silencio, á una muda pacieneia. Ningun mundano se atreve á volver por ellos. A la verdad, su mismo porte es su mejor apología ; pero esta no se oye con el tumulto del mundo y con el ruido de las pasiones. La mayor parte de los escogidos de Dios vive entre el polvo y muere en la oscuridad, mientras un gran número de libertinos insulta á la virtud hasta el fin de la vida ; bien que en la postrera hora los mas la hacen justicia.
 

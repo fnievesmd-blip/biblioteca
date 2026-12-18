@@ -31,7 +31,7 @@ TITULOS = yaml.safe_load((Path(__file__).parent / "ano-cristiano-titulos.yml").r
 COMECO = {(2, 28): "# SAN ROMANO", (4, 5): r"MANE NL VEN REVES.*DIA QUINTO", (7, 22): "# DIA VEINTE Y DOS"}
 # Páginas que faltam no escaneado: (mês, dia) -> (páginas impressas, página do PDF que vem depois da falha).
 # None = a falha vai até o fim do dia; 0 = falta o começo. Nov. e dez. já trazem o aviso no texto.
-FALTAS = {(1, 1): ("16 y 17", 25), (1, 8): ("124 y 125", 138), (2, 13): ("257 a 267", 269), (2, 26): ("516", 519),
+FALTAS = {(2, 13): ("257 a 267", 269), (2, 26): ("516", 519),
           (3, 13): ("306", 309), (6, 9): ("160 a 173", None), (6, 18): ("378 a 392", None),
           (7, 12): ("268 a 271", 277), (8, 1): ("1 y 2", 0), (8, 5): ("116", 120), (8, 19): ("396 a 405", 404),
           (9, 1): ("1 y 2", 0), (9, 27): ("637 y 638", 649), (10, 2): ("38", 40), (10, 14): ("344 y 345", 345), (11, 2): ("23 a 26", 0)}
@@ -204,14 +204,14 @@ def montar_dia(m, d, corrigido, blocos):
     no_topo = True      # ainda na parte do título (DIA…, nome do santo)
     for b in blocos:
         b = re.sub(r"\s*\n\s*", " ", b).strip()
-        if re.match(r"\[Faltan? en el escaneo", b):
+        if re.match(r"\[(Faltan? en el escaneo|Las páginas .* faltan en el escaneo)", b):
             out.append(f"**{escapar(b)}**")
             no_topo = False
             continue
         tit = b.startswith("# ")
         t = b.lstrip("#").strip()
         s = simples(t)
-        if not s or (not corrigido and ornamento(t)):
+        if not s or (not corrigido and not secao(t) and ornamento(t)):
             continue
         maiusc = sum(c.isupper() for c in t) > sum(c.islower() for c in t)
         if no_topo:
