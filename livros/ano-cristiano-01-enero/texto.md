@@ -142,6 +142,8 @@ No hay cosa mas opuesta a la majestad y á la santidad divina, que la humillacio
 
 Considera que es cierto que el Hijo de Dios vino al mundo para salvar á los hombres. Esto es así:
 
+**\[Faltan en el escaneo las páginas 16 y 17 de la edición impresa.\]**
+
 Allí podemos repasar, como lo aconseja el profeta Isaías, todos los años pasados, y perdidos, en la amargura de nuestro corazon, suplicando fervorosamente al Señor que nos dé gracia para aprovecharnos mejor del que comienza. Este fin y este principio del año empleado tan santamente, no puede menos de producirnos mil bendiciones del cielo.
 
 3\. Aquellas personas que no pudieren vacar á estos piadosos ejercicios por la noche, podrán madrugar mas de lo ordinario por la mañana, adelantándose á bendecir al Señor desde que comienza á rayar el dia, que todo debe consagrársele con particular fervor. Rezarán tambien la letanía de la Virgen, por la mañana al fin de la misa, y por la tarde cuando hagan Ja estacion y visita del Sacramento. En levantándose, rezarán el salmo 62 : Deus, Deus metus, ad te de luce vigilo; y es admirable devocion rezarle todas las mañanas al tiempo de vestirse, por ser muy oportuno para aquel tiempo.
@@ -1013,6 +1015,8 @@ Haz reflexion á lo que pasó con los Magos. Buscan á Dios, y le buscan de buen
 ### Punto segundo
 
 Considera con qué bondad provee el Señor las netesidades de todos los que le sirven. ¡Qué maravillas no hizo en favor de su pueblo á la salida de Egiptc!
+
+**\[Faltan en el escaneo las páginas 124 y 125 de la edición impresa.\]**
 
 2\. Examina si cuidas como debes de tus criados y de tu familia, si velas sobre sus costumbres y sobre su salvacion, y siles das tiempo y lugar para que ellos tambien atiendan á ella. ¿Tienes cuidado de que sirvañ bien a Dios los que te sirven á ti? Si quieres que Dios te provea á ti en tus necesidades, provee tú en las suyas á los que te sirven; págalos exactamente sus salarios, y liaz lo mismo con todos los oficiales que trabajan para ti. No dejes pasar el dia sin haber cumplido con esta indispensable obligacion.
 

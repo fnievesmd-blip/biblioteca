@@ -2184,29 +2184,11 @@ La epistola es del cap. 4 de la segunda del apóstol san Pablo á Timoteo, y la 
 
 Con dificultad se pueden dar unas expresiones mas patéticas y vivas que las que usa el apóstol san Pablo para hacer entender á Timoteo las obligaciones de un superior. Te conjuro, dice, delante de Dios y de Jesucristo, el cual ha de juzgar los vivos y los muertos, por su venida y su reino, que prediques en tiempo y fuera de tiempo, oportuna é inportunamente , que reprendas, supliques, exhortes enseñando con toda paciencia. Estas instrucciones, aunque están dichas principalmente por el Apóstol para un obispo, con todo eso, dice el gran padre san Agustin en el lib. 4 contra Cresconio, que se las deben apropiar los sacerdotes , los ministros, y cuantos tienen responsabilidad por las almas de sus hermanos. De consiguiente los padres de familias, a quienes Dios ha cargado de hijos y de criados, deben tener entendido que son responsables de sus almas, y que para su buena direccion necesitan rumiar dia y noche las apostólicas sentencias.
 
-Nada está por demas en el gobierno de una familia : la experiencia ha acreditado muchas veecs que son diferentes los caminos por donde se ganan para Dios los corazones. Por tanto, el Apóstol no dice que se exhorte solamente, Ó que solamente se reprenda, sino que propone todos los medios que dicta la prudencia á un espíritu poseido de humanidad y de amor a sus prójimos, Un padre, una madre de famide santa Justa y Rufina, en un panteon que él mismo habia construido , y fué el depósito de los cuatro santos hermanos. Fué sentidisima su muerte por perder tan buen pastor y padre. Venéranse hoy en Sevilla sus reliquias con singular devocion y consuelo de los fieles,
+Nada está por demas en el gobierno de una familia : la experiencia ha acreditado muchas veecs que son diferentes los caminos por donde se ganan para Dios los corazones. Por tanto, el Apóstol no dice que se exhorte solamente, Ó que solamente se reprenda, sino que propone todos los medios que dicta la prudencia á un espíritu poseido de humanidad y de amor a sus prójimos, Un padre, una madre de fami
 
-### Martirologio romano
+**\[Falta en el escaneo la página 306 de la edición impresa.\]**
 
-En Nicomedia, el tránsito de los santos mártires Macedonio, Patricia su mujer, y Modesta su hija.
-
-En Nicea, los santos mártires Teusetas, Horres su hijo, Teodora, Ninfodora , Marco y Arabia, los cuales todos por confesar a Cristo fueron quemados.
-
-En Hermópolis en Egipto, san Sabino mártir, el cual, despues de muchos tormentos, siendo sumergido en un rio, alcanzó la palma de mártir.
-
-En Persia , santa Cristina , virgen y martir.
-
-En Córdoba, los santos Rodrigo, presbitero , y Salomon, mártires.
-
-En Constantinopla , san Nicéforo, obispo, el cual, defendiendo acérrimamente la tradicion de los santos padres, paró rostro firme a Leon Armenio, emperador iconoclasta, defendiendo el culto de las santas imagenes ; y asi fué desterrado por él, y en el destierro, al cabo de catorce años de un largo martirio , murió en el Señor.
-
-En Camerino, san Ansovino, obispo y confesor.
-
-En la Tebaida, la gloriosa muerte de santa Eufrasia, virgen.
-
-La misa en honor del santo es la de doctores : la oracion la siguiente.
-
-Pcus, qui arianam pravi- — ODios, que arrojaste de Estatem doctrina sancti confesso- paña la arriana pravedad con ris tui aque pontificis Leandri la doctrina de tu sanlo confesor ex Hispania propulisti: da plebi y pontifice Leandro : concede y de sus criados las pone Dios en sus manos; que los excesos que cometan corren por cuenta suya, y les ha de hacer Dios cargo de ellos; que á ellos les convienen no menos que á Timotéo las palabras de san Pablo; y finalmente, que nada es cuanta ciencia é instruccion puedan tener en órden á hacer un papel honorífico en el teatro del mundo, si les falta la instruccion que para gobernar bien su familia les da san Pablo. Hay casos en que el superior debe instruir a los inferiores ; otros en que los debe reprender, ya con suavidad , y ya con aspereza; otros en que atendidas las circunstancias de un genio delicado, temeroso y cobarde, convendrá mas bien el ruego, la insinuacion y la súplica, que la conminacion y la dureza. El discernir estos casos, el conocimiento de los medios, la eleccion de los mejores y mas oportunos, la resolucion, talento, moderación y arte para sáber manejarlos, ¡qué atencion, qué reflexion no requieren en aquellos á quienes la Providencia ha constituido en la clase de superiores! Si este es tu estado , ¡ cuánto no debes velar! y si no lo es, ¡cuánta lástima no deberas tener de tus superiores, y cuánto no deberás orar por ellos: -
+y de sus criados las pone Dios en sus manos; que los excesos que cometan corren por cuenta suya, y les ha de hacer Dios cargo de ellos; que á ellos les convienen no menos que á Timotéo las palabras de san Pablo; y finalmente, que nada es cuanta ciencia é instruccion puedan tener en órden á hacer un papel honorífico en el teatro del mundo, si les falta la instruccion que para gobernar bien su familia les da san Pablo. Hay casos en que el superior debe instruir a los inferiores ; otros en que los debe reprender, ya con suavidad , y ya con aspereza; otros en que atendidas las circunstancias de un genio delicado, temeroso y cobarde, convendrá mas bien el ruego, la insinuacion y la súplica, que la conminacion y la dureza. El discernir estos casos, el conocimiento de los medios, la eleccion de los mejores y mas oportunos, la resolucion, talento, moderación y arte para sáber manejarlos, ¡qué atencion, qué reflexion no requieren en aquellos á quienes la Providencia ha constituido en la clase de superiores! Si este es tu estado , ¡ cuánto no debes velar! y si no lo es, ¡cuánta lástima no deberas tener de tus superiores, y cuánto no deberás orar por ellos: -
 
 El evangelio es del cap. 5 de san Mteo , y el mismo que el dia V1t, pag. 152. MEDITACION. SOBRE LA RESPONSABILIDAD DE LOS PICADOS AJENOS. PUNTO PRIMELO.
 

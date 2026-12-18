@@ -134,7 +134,7 @@ Quem magna multitud dulcedinis tue, Domine, quam abscondisti timentibus te '! Sa
 
 # Día 2. La conmemoracion de los fieles difuntos
 
-\[Al escaneo le faltan las primeras páginas de este dia.\]
+**\[Faltan en el escaneo las páginas 23 a 26 de la edición impresa.\]**
 
 muerte, y nacieron al cielo gloriosamente: pro naíatitiis annua die facimus; y lo mismo practicamos en el aniversario de los fieles difuntos, segun la venerable tradicion de los padres: ez majorum traditione; pro defunclis annua die facimus; quedando únicamente excluidos los excomulgados de estos sufragios y de estas oraciones. Predicando san Gregorio Nazianzeno la oracion fúnebre ócl panegírico de su hermano san Cesareo, promete hacerte las honras todos los años en el dia de su muerte: alía quidem persolvimus, alia vero dabimus, aniversarios honores, et commemoraliones offerentes. No habia cosa mas comun en los fieles de la primitiva Iglesia que honrar á los santos, hacer oracion á Dios por los difuntos, y ofrecer el sacrificio de la misa en reverencia de los unos, y por modo de sufragio para la libertad ó para alivio de los otros. Pero en esta piadosa costumbre de obligacion y de caridad se contentó la Iglesia por largo tiempo con rogar á Dios por los muertos en particular, sin señalar dia para la conmemoracion de todos en comun; determinacion que no tomó hasta despues que se estableció la solemne festividad de todos los santos, escogiendo el día mmediato para la memoria de todos los difuntos, y mandando que en él se celebrase el sacrificio de la misa por todas las almas justas que están penando en las carceles del purgatorio: piadosa obligacion fundada poco mas 6 menos en el mismo principio que se tuvo presente para decretar la fiesta de todos los santos.
 

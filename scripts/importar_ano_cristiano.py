@@ -29,10 +29,15 @@ TITULOS = yaml.safe_load((Path(__file__).parent / "ano-cristiano-titulos.yml").r
 
 # Dias cujo começo a divisão automática deixou no fim do dia anterior: trecho que abre o dia
 COMECO = {(2, 28): "# SAN ROMANO", (4, 5): r"MANE NL VEN REVES.*DIA QUINTO", (7, 22): "# DIA VEINTE Y DOS"}
-NOTAS = {(6, 9): "[Al escaneo le faltan las páginas siguientes de este dia.]",
-         (8, 1): "[Al escaneo le falta la primera página de este dia.]",
-         (9, 1): "[Al escaneo le falta la primera página de este dia.]",
-         (11, 2): "[Al escaneo le faltan las primeras páginas de este dia.]"}
+# Páginas que faltam no escaneado: (mês, dia) -> (páginas impressas, página do PDF que vem depois da falha).
+# None = a falha vai até o fim do dia; 0 = falta o começo. Nov. e dez. já trazem o aviso no texto.
+FALTAS = {(1, 1): ("16 y 17", 25), (1, 8): ("124 y 125", 138), (2, 13): ("257 a 267", 269), (2, 26): ("516", 519),
+          (3, 13): ("306", 309), (6, 9): ("160 a 173", None), (6, 18): ("378 a 392", None),
+          (7, 12): ("268 a 271", 277), (8, 1): ("1 y 2", 0), (8, 5): ("116", 120), (8, 19): ("396 a 405", 404),
+          (9, 1): ("1 y 2", 0), (9, 27): ("637 y 638", 649), (10, 2): ("38", 40), (10, 14): ("344 y 345", 345), (11, 2): ("23 a 26", 0)}
+# Páginas escaneadas duas vezes: (mês, dia) -> (1ª página do PDF da cópia, 1ª página depois dela)
+REPETIDAS = {(3, 13): (308, 309), (4, 9): (209, 211), (4, 10): (231, 232), (4, 15): (369, 371), (4, 17): (432, 434),
+             (4, 19): (490, 492), (5, 14): (379, 381), (8, 5): (119, 120), (10, 2): (39, 40)}
 SECOES = ["MARTIROLOGIO ROMANO", "MARTIROLOGIO", "NOTA", "NOTA DEL TRADUCTOR", "REFLEXIONES", "MEDITACION",
           "PUNTO PRIMERO", "PUNTO SEGUNDO", "PUNTO TERCERO", "JACULATORIAS", "PROPOSITOS"]
 BONITO = {"MARTIROLOGIO ROMANO": "Martirologio romano", "MARTIROLOGIO": "Martirologio romano", "NOTA": "Nota",
@@ -100,6 +105,60 @@ def paginas_soltas(base, mes, ini, fim):
     return [re.sub(r"\s*\n\s*", " ", p).strip() for p in re.split(r"\n\s*\n", texto) if p.strip()]
 
 
+def aviso(pags):
+    uma = " " not in pags
+    return (f"[Falta en el escaneo la página {pags} de la edición impresa.]" if uma
+            else f"[Faltan en el escaneo las páginas {pags} de la edición impresa.]")
+
+
+def achar(base, m, blocos, pag):
+    """(bloco, posição) onde começa a página do PDF; a última ocorrência, se houver cópia."""
+    letras, onde = [], []
+    for i, b in enumerate(blocos):
+        for j, c in enumerate(b):
+            if c.isalpha():
+                letras.append(c.lower())
+                onde.append((i, j))
+    tudo = "".join(letras)
+    pasta = next((base / "ocr").glob(f"{m:02d}-*"))
+    linhas = [x for x in (pasta / f"pg-{pag:03d}.txt").read_text(encoding="utf-8").split("\n") if x.strip()]
+    for k in range(1, 5):       # a linha 0 é o cabeçalho corrido
+        alvo = "".join(c.lower() for c in "".join(linhas[k:k + 2]) if c.isalpha())[:45]
+        pos = tudo.rfind(alvo) if len(alvo) >= 20 else -1
+        if pos >= 0:
+            return onde[pos]
+    raise ValueError(f"não achei a página {pag} do PDF no mês {m}")
+
+
+def cortar(blocos, onde):
+    i, j = onde
+    antes, depois = blocos[i][:j].rstrip(), blocos[i][j:]
+    if len(re.sub(r"\W", "", antes)) < 3:
+        return blocos[:i], blocos[i:]
+    return blocos[:i] + [antes], [depois] + blocos[i + 1:]
+
+
+def acertar_paginas(base, m, d, blocos):
+    """Tira as páginas repetidas e põe o aviso no lugar exato das que faltam."""
+    if (m, d) in REPETIDAS:
+        ini, fim = REPETIDAS[m, d]
+        resto = cortar(blocos, achar(base, m, blocos, fim))[1]
+        antes = cortar(blocos, achar(base, m, blocos, ini))[0]
+        meio = [aviso(FALTAS[m, d][0])] if (m, d) in FALTAS else []
+        if not meio and antes and resto and not antes[-1].startswith("#") and resto[0][:1].islower():
+            antes, resto = antes[:-1], [antes[-1] + " " + resto[0]] + resto[1:]
+        return antes + meio + resto
+    if (m, d) in FALTAS:
+        pags, pag = FALTAS[m, d]
+        if pag is None:
+            return blocos + [aviso(pags)]
+        if pag == 0:
+            return [aviso(pags)] + blocos
+        antes, depois = cortar(blocos, achar(base, m, blocos, pag))
+        return antes + [aviso(pags)] + depois
+    return blocos
+
+
 def separar(base, m):
     """{dia: (corrigido, blocos)} do mês, com o começo e o fim de cada dia acertados."""
     dias = {d: blocos_do_dia(base, m, d) for d in TITULOS[m]}
@@ -124,6 +183,9 @@ def separar(base, m):
         r"^#? ?[FT]IN DEL MES|T[IÍ]TULOS QUE SE CONTIENEN", b.upper())), None)
     if k is not None and not dias[ult][0]:
         dias[ult] = (False, bs[:k])
+    for d, (corrigido, bs) in dias.items():
+        if not corrigido:
+            dias[d] = (False, acertar_paginas(base, m, d, bs))
     if 8 in dias and m == 6 and not dias[8][0]:     # título colado no texto
         dias[8] = (False, [re.sub(r"^SAN MEDARDO, oBisro ", "", b) for b in dias[8][1]])
     return dias
@@ -138,12 +200,14 @@ def escapar(p):
 def montar_dia(m, d, corrigido, blocos):
     titulo = TITULOS[m][d]
     out = [f"# Día {d}. {titulo}"]
-    if (m, d) in NOTAS and not corrigido:
-        out.append(escapar(NOTAS[m, d]))
     alvo = set(simples(titulo).split())
     no_topo = True      # ainda na parte do título (DIA…, nome do santo)
     for b in blocos:
         b = re.sub(r"\s*\n\s*", " ", b).strip()
+        if re.match(r"\[Faltan? en el escaneo", b):
+            out.append(f"**{escapar(b)}**")
+            no_topo = False
+            continue
         tit = b.startswith("# ")
         t = b.lstrip("#").strip()
         s = simples(t)
@@ -175,7 +239,7 @@ def montar_dia(m, d, corrigido, blocos):
         else:
             # parágrafo partido pela quebra de página
             ant = out[-1]
-            if (not corrigido and not ant.startswith("#") and t[:1].islower()
+            if (not corrigido and not ant.startswith(("#", "**")) and t[:1].islower()
                     and not re.search(r"[.!?»:;)\]]$", ant)):
                 out[-1] = ant[:-1] + escapar(t) if ant.endswith("-") else f"{ant} {escapar(t)}"
             else:
@@ -192,7 +256,7 @@ def main():
             base = Path(tmp) / "ac"
             subprocess.run(["git", "clone", "-q", "--depth", "1", "--filter=blob:none", "--no-checkout", REPO, str(base)],
                            check=True)
-            subprocess.run(["git", "-C", str(base), "sparse-checkout", "set", "fiel", "fontes", "ocr/09-septiembre"],
+            subprocess.run(["git", "-C", str(base), "sparse-checkout", "set", "fiel", "fontes", "ocr"],
                            check=True)
             subprocess.run(["git", "-C", str(base), "checkout", "-q"], check=True)
         for pasta in sorted(LIVROS.glob("ano-cristiano-*")):

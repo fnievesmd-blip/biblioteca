@@ -1082,8 +1082,6 @@ Desmayó de dolor mi corazon, ó Dios y Señor mio, viendo el desprecio que hace
 
 # Día 9. San Primo y Feliciano, hermanos, mártires
 
-\[Al escaneo le faltan las páginas siguientes de este dia.\]
-
 San Primo y su hermano san Feliciano fueron romanos, de una familia muy visible entre la plebe por sus grandes bienes y riquezas. Nacieron y fueron criados en las supersticiones de la idolatría ; pero abriéndoles los ojos la gracia de Dios, conocieron su falsedad y detestaron sus extravagancias. Tuvieron la dicha de convertirse por el zelo del papa san Félix primero ; y fortaleciéndose su fe durante el tiempo de muchas persecuciones, se ocultaron a la crueldad de algunos emperadores gentiles, por socurrer con sus crecidas limosnas a gran número de cristianos.
 
 No es facil decir el zelo y la intrepidez con que alentaban a los santos confesores y martires, acompañáne doios hasta los mismos cadalsos. Todos sus bienes eran de los pobres ; pasaban los dias y 12 noches con los gloriosos confesores de Cristo en los calabozos ; animaban á unos, fortalecian en la fe á otros y hacian mucho bien a todos. Parecia que el furor de los gene tiles respetaba á aquellos dos héroes cristianos ; pues en medio de una declaracion tan pública y tan ruidosa de su fe, durante el fuego de la mascruel persecución, les dejaban entera libertad para asistir y para consolar á los fieles en la capital del paganismo y á vista de los mas mortales enemigos del nombre cristiano.
@@ -1091,6 +1089,8 @@ No es facil decir el zelo y la intrepidez con que alentaban a los santos confeso
 Pero al fin quiso el Señor premiar tan heróica caridad con el triunfo de su fe, y coronar sus trabajos con la gloria del martirio. Hacia el año de 286 asoció Diocleciano en el imperio á Maximiano Hercúleo, y se comenzóa declarar la guerra contra todos los cristianos. Resolvióse exterminarlos y se llenaron de sangre y de carniceria todas las provincias del imperio. Hallabanse en Roma los dos emperadores, y fué aquella capital el teatro mayor del heroismo de los mártires. Habia mas de treinta años que los dos santos hermanos desatiaban, por decirlo así, la barbaridad de los tiranos, y hacian que triunfase la caridad cristiana enla plaza nas fuerte de la idolatría, cuando los sacerdotes de los idolos, rabiosos de ver que cada dia se iba disminuyendo su crédito por los progresos que hacia en la ciudad la fe de Jesucristo , y teniendo noticia de Jas maravillas que obraba el zelo de nuestros santos despues de tantos años, publicaron en todas partes que, irritados los dioses, no querian dar oráculos hasta que Jos cristianos Primo y Feliciano fuesen castigados, ó se les obligase a ofrecerles sacriticios.
 
 Llegaron presto d oidos de los emperadores estas amenazas Ó denunciaciones de los dioses , y sublevaron toda la ciudad y toda la corte contra los dos hermanos. Prendiéronlos, y cargados de cadenas fueron
+
+**\[Faltan en el escaneo las páginas 160 a 173 de la edición impresa.\]**
 
 # Día 10. Santa Margarita, reina de Escocia
 
@@ -2361,6 +2361,8 @@ Las actas de estos dos esforzados adalides del cristianismo han padecido la mism
 Los emperadores Diocleciano y Maximiano, contemplando que la seguridad de su imperio consistia en exterminar radicalmente el nombre cristiano, suscitaron una persecucion tan cruel y violenta en todas las provincias sujetas al imperio, que en cl espacio de un mes dicrou su vida glorinsamente por la fe diez y sicte mil cristianos de todas calidades, edades y sexos; «e donde se puede inferir cuan copioso é inalculable seria el número de martires en el tiempo
 
 MUI NT TIO UC LMAD ERA ESATIOTA DeLUN CASETA EE Qe A DEN ES DT ASALTA A
+
+**\[Faltan en el escaneo las páginas 378 a 392 de la edición impresa.\]**
 
 # Día 19. San Gervasio y Protasio, mártires
 
