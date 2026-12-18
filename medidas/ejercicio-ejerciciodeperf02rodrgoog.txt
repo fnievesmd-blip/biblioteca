@@ -1,0 +1,1586 @@
+Google 
+
+
+This  is  a  digital  copy  of  a  book  that  was  prcscrvod  for  gcncrations  on  library  shclvcs  bcforc  it  was  carcfully  scannod  by  Google  as  parí  of  a  projcct 
+
+to  make  the  world's  books  discoverablc  onlinc. 
+
+It  has  survived  long  enough  for  the  copyright  to  expire  and  the  book  to  enter  the  public  domain.  A  public  domain  book  is  one  that  was  never  subject 
+
+to  copyright  or  whose  legal  copyright  term  has  expired.  Whether  a  book  is  in  the  public  domain  may  vary  country  to  country.  Public  domain  books 
+
+are  our  gateways  to  the  past,  representing  a  wealth  of  history,  culture  and  knowledge  that's  often  difficult  to  discover. 
+
+Marks,  notations  and  other  maiginalia  present  in  the  original  volume  will  appear  in  this  file  -  a  reminder  of  this  book's  long  journcy  from  the 
+
+publisher  to  a  library  and  finally  to  you. 
+
+Usage  guidelines 
+
+Google  is  proud  to  partner  with  libraries  to  digitize  public  domain  materials  and  make  them  widely  accessible.  Public  domain  books  belong  to  the 
+public  and  we  are  merely  their  custodians.  Nevertheless,  this  work  is  expensive,  so  in  order  to  keep  providing  this  resource,  we  have  taken  steps  to 
+prcvcnt  abuse  by  commercial  parties,  including  placing  lechnical  restrictions  on  automated  querying. 
+We  also  ask  that  you: 
+
++  Make  non-commercial  use  of  the  files  We  designed  Google  Book  Search  for  use  by  individuáis,  and  we  request  that  you  use  these  files  for 
+personal,  non-commercial  purposes. 
+
++  Refrainfivm  automated  querying  Do  nol  send  automated  queries  of  any  sort  to  Google's  system:  If  you  are  conducting  research  on  machine 
+translation,  optical  character  recognition  or  other  áreas  where  access  to  a  laige  amount  of  text  is  helpful,  picase  contact  us.  We  encouragc  the 
+use  of  public  domain  materials  for  these  purposes  and  may  be  able  to  help. 
+
++  Maintain  attributionTht  GoogXt  "watermark"  you  see  on  each  file  is essential  for  informingpcoplcabout  this  projcct  and  hclping  them  find 
+additional  materials  through  Google  Book  Search.  Please  do  not  remove  it. 
+
++  Keep  it  legal  Whatever  your  use,  remember  that  you  are  lesponsible  for  ensuring  that  what  you  are  doing  is  legal.  Do  not  assume  that  just 
+because  we  believe  a  book  is  in  the  public  domain  for  users  in  the  United  States,  that  the  work  is  also  in  the  public  domain  for  users  in  other 
+countries.  Whether  a  book  is  still  in  copyright  varies  from  country  to  country,  and  we  can'l  offer  guidance  on  whether  any  specific  use  of 
+any  specific  book  is  allowed.  Please  do  not  assume  that  a  book's  appearance  in  Google  Book  Search  means  it  can  be  used  in  any  manner 
+anywhere  in  the  world.  Copyright  infringement  liabili^  can  be  quite  severe. 
+
+About  Google  Book  Search 
+
+Google's  mission  is  to  organizc  the  world's  information  and  to  make  it  univcrsally  accessible  and  uscful.   Google  Book  Search  hclps  rcadcrs 
+discover  the  world's  books  while  hclping  authors  and  publishers  rcach  ncw  audicnccs.  You  can  search  through  the  full  icxi  of  this  book  on  the  web 
+
+at|http: //books.  google  .com/l 
+
+
+Google 
+
+
+Acerca  de  este  libro 
+
+Esta  es  una  copia  digital  de  un  libro  que,  durante  generaciones,  se  ha  conservado  en  las  estanterías  de  una  biblioteca,  hasta  que  Google  ha  decidido 
+
+cscancarlo  como  parte  de  un  proyecto  que  pretende  que  sea  posible  descubrir  en  línea  libros  de  todo  el  mundo. 
+
+Ha  sobrevivido  tantos  años  como  para  que  los  derechos  de  autor  hayan  expirado  y  el  libro  pase  a  ser  de  dominio  público.  El  que  un  libro  sea  de 
+
+dominio  público  significa  que  nunca  ha  estado  protegido  por  derechos  de  autor,  o  bien  que  el  período  legal  de  estos  derechos  ya  ha  expirado.  Es 
+
+posible  que  una  misma  obra  sea  de  dominio  público  en  unos  países  y,  sin  embaigo,  no  lo  sea  en  otros.  Los  libros  de  dominio  público  son  nuestras 
+
+puertas  hacia  el  pasado,  suponen  un  patrimonio  histórico,  cultural  y  de  conocimientos  que,  a  menudo,  resulta  difícil  de  descubrir. 
+
+Todas  las  anotaciones,  marcas  y  otras  señales  en  los  márgenes  que  estén  presentes  en  el  volumen  original  aparecerán  también  en  este  archivo  como 
+
+tesümonio  del  laigo  viaje  que  el  libro  ha  recorrido  desde  el  editor  hasta  la  biblioteca  y,  finalmente,  hasta  usted. 
+
+Normas  de  uso 
+
+Google  se  enorgullece  de  poder  colaborar  con  distintas  bibliotecas  para  digitalizar  los  materiales  de  dominio  público  a  fin  de  hacerlos  accesibles 
+a  todo  el  mundo.  Los  libros  de  dominio  público  son  patrimonio  de  todos,  nosotros  somos  sus  humildes  guardianes.  No  obstante,  se  trata  de  un 
+trabajo  caro.  Por  este  motivo,  y  para  poder  ofrecer  este  recurso,  hemos  tomado  medidas  para  evitar  que  se  produzca  un  abuso  por  parte  de  terceros 
+con  fines  comerciales,  y  hemos  incluido  restricciones  técnicas  sobre  las  solicitudes  automatizadas. 
+Asimismo,  le  pedimos  que: 
+
++  Haga  un  uso  exclusivamente  no  comercial  de  estos  archivos  Hemos  diseñado  la  Búsqueda  de  libros  de  Google  para  el  uso  de  particulares: 
+como  tal,  le  pedimos  que  utilice  estos  archivos  con  fines  personales,  y  no  comerciales. 
+
++  No  envíe  solicitudes  automatizadas  Por  favor,  no  envíe  solicitudes  automatizadas  de  ningún  tipo  al  sistema  de  Google.  Si  está  llevando  a 
+cabo  una  investigación  sobre  traducción  automática,  reconocimiento  óptico  de  caracteres  u  otros  campos  para  los  que  resulte  útil  disfrutar 
+de  acceso  a  una  gran  cantidad  de  texto,  por  favor,  envíenos  un  mensaje.  Fomentamos  el  uso  de  materiales  de  dominio  público  con  estos 
+propósitos  y  seguro  que  podremos  ayudarle. 
+
++  Conserve  la  atribución  La  filigrana  de  Google  que  verá  en  todos  los  archivos  es  fundamental  para  informar  a  los  usuarios  sobre  este  proyecto 
+y  ayudarles  a  encontrar  materiales  adicionales  en  la  Búsqueda  de  libros  de  Google.  Por  favor,  no  la  elimine. 
+
++  Manténgase  siempre  dentro  de  la  legalidad  Sea  cual  sea  el  uso  que  haga  de  estos  materiales,  recuerde  que  es  responsable  de  asegurarse  de 
+que  todo  lo  que  hace  es  legal.  No  dé  por  sentado  que,  por  el  hecho  de  que  una  obra  se  considere  de  dominio  público  para  los  usuarios  de 
+los  Estados  Unidos,  lo  será  también  para  los  usuarios  de  otros  países.  La  l^islación  sobre  derechos  de  autor  varía  de  un  país  a  otro,  y  no 
+podemos  facilitar  información  sobre  si  está  permitido  un  uso  específico  de  algún  libro.  Por  favor,  no  suponga  que  la  aparición  de  un  libro  en 
+nuestro  programa  significa  que  se  puede  utilizar  de  igual  manera  en  todo  el  mundo.  La  responsabilidad  ante  la  infracción  de  los  derechos  de 
+autor  puede  ser  muy  grave. 
+
+Acerca  de  la  Búsqueda  de  libros  de  Google 
+
+
+El  objetivo  de  Google  consiste  en  organizar  información  procedente  de  todo  el  mundo  y  hacerla  accesible  y  útil  de  forma  universal.  El  programa  de 
+Búsqueda  de  libros  de  Google  ayuda  a  los  lectores  a  descubrir  los  libros  de  todo  el  mundo  a  la  vez  que  ayuda  a  autores  y  editores  a  llegar  a  nuevas 
+audiencias.  Podrá  realizar  búsquedas  en  el  texto  completo  de  este  libro  en  la  web,  en  la  página|http :  /  /books  .  google  .  com| 
+
+
+CJ/^^:^L^i 
+
+
+AL  LECTOB. 
+
+
+Aunque  en  la  primera  y  segunda  parte  de  esta  obra  habernos  trata- 
+do materias  acomodadas  á  la  vida  y  profesión  religiosa,  en  esta  tercera 
+tratamos  mas  en  particular  las  cosas  que  propiamente  pertenecen  al  re- 
+ligioso,  y  otras  que  grandemente  nos  ayudarán  á  conseguir  el  fin  y  per- 
+fección que  en  la  Religión  profesamos  ;  por  lo  cual  la  intitulamos : 
+ejercicio  de  perfección  y  virtudes  religiosas.  Pero  con  todo  eso  están 
+de  tal  manera  dispuestas  y  declaradas,  que  pueden  también  ser  de  mu- 
+cho provecho  para  cualquiera  que  tratare  de  alcanzar  virtud  y  perfección 
+de  su  alma.  Porque  el  tratado  primero ,  del  instituto  y  fin  de  nuestra 
+Religión,  materias  generales  abraza,  cuales  son :  el  ejemplo  de  la  bue- 
+na vida,  el  celo  de  la  salvación  de  las  almas ,  el  desconfiar  de  nosotros, 
+y  poner  toda  nuestra  confianza  en  Dios.  También  el  corregir  y  desear 
+ser  corregido ,  y  dar  cuenta  de  la  conciencia  á  su  confesor  y  padre  es- 
+piritual, de  que  hacemos  otros  tratados,  á  todos  pertenece.  Y  general- 
+mente todas  las  demás  virtudes  de  que  en  esta  parte  hablamos ,  su  lu- 
+gar tienen  en  todos  estados ,  ó  bien  quitando  las  demasías  á  que  los  vi- 
+cios contrarios  inclinan ,  ó  bien  poseyéndolas  con  el  afecto  virtuoso  de 
+la  voluntad  y  cuando  no  dan  lugar  á  ponerlas  en  obra  las  obligaciones 
+particulares  del  estado  de  cada  uno.  Confio  en  el  Sefior  que ,  leyéndolas 
+el  religioso,  se  despertará  á  vivir  con  mas  aliento  y  cuidado  conforme 
+á  su  profesión ,  y  el  seglar  se  animará  á  imitarlo  en  cuanto  su  estado 
+le  diere  lugar,  creciendo  los  unos  y  los  otros  cada  dia  en  fervor,  y  sir- 
+viendo mas  de  veras  á  Dios  nuestro  Señor. 
+
+Alonso  Rodríguez. 
+
+
+EJERCICIO  DE  PERFECCIÓN 
+
+
+VIRTUDES  CRISTIANAS. 
+
+
+PARTE  TERCERA. 
+
+
+TRATADO  PRIMERO. 
+
+DBL  FIN  É  INSTITUTO  DE  LA  COMPAf^ÍA  DE  JESÚS,  Y  DE  ALGUNOS  MEDIOS  QUE 
+nos  AYUDARÁN  Á  CONSEGUIRLE ,  MUY  PROVECHOSOS  PARA  TODOS. 
+
+
+CAPITULO  I. 
+
+Cuál  sea  eljln  é  instituto  de  la  Conir. 
+pafíia  de  Jesús. 
+
+Atiende  tibi,  et  doctrina  :  ins- 
+ta in  illis ;  hoc  enim  /ocies ,  et 
+te  ipsum  salvum  /ocies ,  et  eos, 
+qm  te  audiunt  ( 1  ] :  Atiende  &  tí, 
+y  atiende  también  &  la  doctrina 
+y  enseñanza  de  los  prójimoB :  in- 
+siste con  todo  cuidado  en  lo  uno 
+y  en  lo  otro ,  porque  de  esta  ma- 
+nera te  salvarás  &  tí  y  también 
+á  los  que  te  oyen.  En  estas  dos 
+cosas  que  dice  aquí  el  após- 
+tol san  Pablo  consiste  el  fin  é 
+instituto  de  la  Compafila,  y  co- 
+mo nuestras  Constituciones  y  bu- 
+las apostólicas  lo  dicen  :  Fi- 
+nís hujm  Sodetatis  est  non  solum 
+
+(l)   ITlm.iv,16. 
+
+
+soluti,  et  per/ectioni  propriarum 
+onimamm,  cum  divina  grotia  vor- 
+core,  sed  cum  eadem  impense  in 
+solutem,  et  per/ectionem  proxi- 
+morum  incumbere  ( 1 } :  El  ñn 
+de  la  Compañía  es ,  no  solo  aten- 
+der &  sí  y  á  su  propio  aprove- 
+chamiento y  perfección  con  la 
+gracia  del  Señor,  sino  atender 
+también  á  la  salud  y  perfec- 
+ción de  los  prójimos ;  y  esto  no 
+como  quiera,  sino  impense,  que 
+es  palabra  de'  vehemencia,  efica- 
+cia y  fervor  intensamente.  Pide 
+la  Compañía  hombres  que  con 
+fervor,  conato  y  ahinco  traten  de 
+conseguir  el  fin  de  su  vocación. 
+De  donde  debemos  notar  que 
+así  como  nosotros  no  solamente 
+habemos  de  tratar  de  salvamos, 
+
+( l )   Cap.  l  Bxam.  $  i . 
+
+
+TRATADO  PRIMBROy   CAP.  I. 
+
+
+sino  procurar  salvarnos  con  per- 
+fección; así  quiere  y  nos  pi- 
+de nuestro  instituto  que  no  nos 
+contentemos  con  ayudar  á  que 
+nuestros  prójimos  se  salven ,  sino 
+que  procuremos  que  cada  dia  se 
+vayan  aprovechando  y  adelantan- 
+do en  virtud  y  perfección ;  y  asi 
+se  nos  avisa  que  no  pongamos  los 
+ojos  en  tener  mucho  número  de 
+penitentes ,  sino  en  que  los  que  tu- 
+viéremos y  tratáremos  estén  muy 
+aprovechados  (1).  Con  el  mismo 
+cuidado  y  diligencia  que  tratamos 
+de  nuestro  aprovechamiento  y  per- 
+fección habemos  de  tratar  del 
+aprovechamiento  y  perfección  de 
+los  prójimos. 
+
+Para  esto  fue  instituida  la  Com- 
+pañía en  estos  tiempos  tan  necesir 
+tados.  Yió  nuestro  bienaventura- 
+do Padre  san  Ignacio  (2}  la  Iglesia 
+de  Dios  por  una  parte  tan  proveí- 
+da de  religiones  que  atienden  á 
+su  espiritual  aprovechamiento ,  y 
+al  coro  y  culto  divino  ;  y  por 
+otra  tan  necesitada  y  afligida  con 
+herejías ,  pecados  y .  trabajos  :  é 
+inspirado  y  regido  por  el  Espíritu 
+Santo  instituyó  esta  Religión ,  es- 
+te escuadrón  y  compañía  de  sol- 
+dados, para  que  como  caballos 
+ligeros  (como  él  decía)  estemos 
+siempre  á  punto  para  acudir  á  los 
+rebates  de  los  enemigos ,  y  á  de- 
+fender y  ayudar  á  nuestros  her- 
+manos ;  y  para  eso  quiso  que  es- 
+
+
+(1)  Glaud.  AquaY.  instrnct.  pro  con- 
+fes.  10. 
+
+(2)  Lit).  8,  cap.  15  de  la  Tlda  de  san  Tor- 
+nado. 
+
+
+tuviésemos  libres  y  desembaraza- 
+dos de  coro  y  de  otros  oficios  y 
+observancias  semejantes  que  nos 
+pudiesen  impedir  este  fin :  Quo- 
+niam  messis  guidem  multa;  qperarii 
+autempauei :  La  mies  es  mucha,  y 
+los  obreros  pocos.  ¿Cómo  nos  sufri- 
+rá el  corazón  que  nuestros  próji- 
+mos perezcan,  y  sé  vayan  al  inro- 
+fundo  del  infierno,  pudiéndolos  so- 
+correr nosotros?  Dice  san  Juan  Cri- 
+sóstomo  ( 1  ] :  Si  veis  que  un  ciego 
+va  &  dar  consigo  en  alguna  hoya, 
+le  dais  luego  la  mano.  Pues  viendo 
+cada  dia  á  nuestros  hermanos  pues- 
+tos &  pique  de  despeñarse  en  el 
+abismo  del  infierno ,  ¿cómo  nos  po- 
+dremos contener  y  dejar  de  darles 
+la  mano? 
+
+Aun  de  aquellos  santos  Padres 
+del  desierto  que  los  había  Dios  lla- 
+mado á  la  soledad  leemos  en  las 
+historias  eclesiásticas  que  cuando 
+veían  la  Iglesia  afligida  y  perse- 
+guida de  tiranos  y  herejes,  y  los 
+fieles  necesitados  de  doctrina  y 
+socorro,  dejaban  el  reposo  del 
+yermo,  y  rodeaban  y  discurrían 
+por  las  ciudades  respondiendo  á 
+los  herejes,  y  enseñando  á  los  ca- 
+tólicos, y  animándolos  al  martirio. 
+Así  se  lee  haberlo  hecho  el  gran 
+Antonio  en  tiempo  de  Constanti- 
+no, y  otro  santo  varón  llamado 
+Acepsemas  (2),  el  cual  había  prime- 
+ro estado  encerrado  sesenta  años 
+sin  ver  ni  hablar  á  los  hombres 
+nacidos ;  y  de  otros  muchos  lee- 
+
+( 1 )   Chrysost.  homll.  16  ad  popul. 
+(2}   Euseb.  part.  2,  lib.  6,  cap.  3,  Anto- 
+nio Acepsezn. 
+
+
+DBL  FIN  i  INSTITUTO  DB  LA  COMPAÑÍA. 
+
+
+inos  lo  mismo ,  uno  de  los  cuales 
+llamado  Afraates  dio  al  empera- 
+dor Yalente  una  respuesta  mara- 
+villosa sobre  este  caso.  Habia  este 
+Emperador  mandado  echar  á  los 
+cristianos  y  no  solo  de  los  tem- 
+plos y  ciudades ,  sino  también  de 
+los  montes ;  porque  en  ellos  hacian 
+sus  procesiones ,  cantaban  sus  him- 
+nos ,  y  alababan  á  Dios.  Este  santo 
+Taron ,  posponiendo  su  reposo  á  la 
+salud  de  los  fieles ,  dejó  la  cueva 
+en  que  moraba ,  y  púsose  en  trar- 
+bajo  de  regir  y  guardar  el  ganado 
+del  Señor ,  y  estando  él  en  este  cui- 
+dado ,  pasó  un  dia  por  la  casa  del 
+Emperador  9  y  no  faltó  quien  le 
+dijo  :  Aquel  es  Afraates ,  de  quien 
+todos  los  fieles  hacen  tanto  cau- 
+dal. Mandóle  llamar  el  Emperador, 
+y  dljole  :  ¿Á  dónde  vas?  Respon- 
+dióle :.  Voy  á  hacer  oración  por  tu 
+imperio.  Entonces  dijo  el  Empera- 
+dor :  Mejor  fuera  que  en  tu  casa 
+oraras,  como  acostumbran  los  mon- 
+jes. Á  lo  cual  respondió  el  varón 
+prudentísimo  :  Por  cierto  tú  di- 
+ces bien  ;  que  así  con  venia  si  tú 
+dieses  lugar  para  ello,  y  así  lo  he 
+hecho  todo  el  tiempo  que  las  ove- 
+jas de  Cristo  han  gozado  pacífi- 
+camente de  sus  dehesas :  mas  ahora 
+que  están  puestas  en  gran  peligro 
+de  ser  robadas  ó  comidas  de  lobos 
+hay  necesidad  de  correr  á  todas 
+partes  para  librarlas  de  perdición. 
+Díme ,  serenísimo  príncipe :  si  yo 
+fuera  una  delicada  doncellf ,  y  es- 
+tando sentada  en  mi  estrado  labran- 
+do viera  arder  la  casa  de  mi  padre, 
+¿qué  fuera  justo  que  hiciera?  ¿Por 
+
+
+ventura  fuera  bien  estarme  queda, 
+y  por  mi  ternura  disimular  y  des- 
+preciar la  destrucción  de  la  casa  de 
+mis  padres ,  ó  correr  á  buscar  agua 
+para  apagar  la  llama?  Yo  creo  cier- 
+to dirás  que  esto  postrero  es  mas 
+razonable.  Pues  así  es  lo  que  aho- 
+ra pasa,  ó  Emperador,  porque  tú 
+has  puesto  fuego  á  la  casa  de  nues- 
+tro celestial  Padre ;  y  por  tanto  los 
+que  hasta  aquí  reposábamos ,  aho- 
+ra corremos  con  ansia  para  socor- 
+rer al  peligro. 
+
+San  Juan  Crisóstomo,  en  una  ho- 
+milía que  hace  del  cuidado  que  ha- 
+bemos  de  tener  de  la  salud  de  nues- 
+tros prójimos ,  trae  otra  compara- 
+ción buena  para  esto.  Los  marine- 
+ros que  navegan  por  ese  mar  gran- 
+de y  espacioso ,  aunque  ellos  va- 
+yan con  viento  próspero  y  con 
+gran  bonanza  y  seguridad ,  si  ven 
+á  otros  padecer  naufragio ,  aunque 
+sea  de  muy  lejos,  no  mirando  á 
+su  propia  utilidad  y  provecho ,  se 
+compadecen  de  ellos,  acércanse, 
+paran,  echan  áncoras  á  su  nave, 
+amainan  las  velas ,  y  comienzan  á 
+echar  cabos  y  tablas,  para  que 
+aquellos  que  se  van  á  anegar  pue- 
+dan asir  de  alguna  cosa  de  esas  y 
+salvarse.  De  esa  manera  habemos 
+de  hacer  nosotros ;  porque  todos  na- 
+vegamos por  el  mar  grande  y  espar- 
+cioso  de  esta  vida  presente ,  en  la 
+cual  hay  muchas  olas  y  tempesta- 
+des ,  muchas  rocas  y  bajíos ,  y  así 
+muchos  padecen  naufragio.  Pues 
+cuando  veréis ,  dice  el  Santo ,  que 
+algún  otro  navegante  peligra  en- 
+tre las  olas  y  tempestades  de  este 
+
+
+TRATADO  PRIMERO,  CAP.   I. 
+
+
+mar,  y  que  se  va  &  hundir  y  ane- 
+gar, dejad  luego  vuestros  negocios, 
+y  socorred  y  remediad  á  vuestro 
+prójimo ,  porque  no  sufre  dilación 
+la  necesidad  del  que  se  comienza  & 
+anegar. 
+
+Pues  para  esto  levantó  Dios  nues- 
+tro Señor  la  Compañía  en  tiempos 
+tan  calamitosos,  para  socorrer  y 
+ayudar  á  la  particular  necesidad 
+que  la  Iglesia  tenia,  con  grandísi- 
+ma providencia  y  singular  pruden- 
+cia suya.  Los  escritores  de  la  histo- 
+ria eclesiástica  notaron  y  advirtie- 
+ron ,  y  con  mucha  razón ,  que  el 
+mismo  dia  que  en  la  Inglaterra  na- 
+ció Pelagio  para  pervertir  y  os- 
+curecer con  sus  errores  al  mundo, 
+ese  mismo  dia  nació  en  África 
+aquel  gran  sol  de  la  Iglesia  cató- 
+lica Agustino  ( 1 ) ,  para  deshacer 
+con  sus  rayos  y  resplandor  las  ti- 
+nieblas del  malvado  ,y  perverso 
+hereje.  Así  nota  muy  bien  el  es- 
+critor (2)  de  la  vida  de  nuestro 
+bienaventurado  Padre  san  Ignacio 
+que  el  mismo  año  en  que  aquel 
+monstruo  infernal  de  Martin  Lute- 
+ro,  quitada  ya  la  máscara ,  comen- 
+zó descubiertamente  á  publicar 
+guerra  contra  la  Iglesia  católica, 
+predicando  sus  blasfemias  y  here- 
+jías ,  que  fue  el  año  de  1521 ,  este 
+mismo  año  Dios  nuestro  Señor  que- 
+bró la  pierna  á  san  Ignacio  en  el 
+castillo  de  Pamplona,  para  sanar- 
+le,  y  de  soldado  desgarrado  y  vano, 
+hacerle  su  capitán ,  caudillo  y  de- 
+
+(i)   El  P.  Pedro  de  Ribadeneira,  lib. 2, 
+c.  IB  de  la  Ylda  de  nuestro  P.  san  lernacio. 
+( 2 )   Cocleus ,  Surius ,  Fontanus ,  et  allí. 
+
+
+fensor  de  su  Iglesia  contra  Lutero: 
+para  que  por  aquí  se  vea  la  provi- 
+dencia y  clemencia  del  Señor  que 
+siempre  tuvo  cuidado  de  enviar 
+nuevos  socorros  y  refrescos  á  su 
+Iglesia  en  tiempo  de  sus  mayores 
+necesidades. 
+
+Prosigue  allí  muy  bien  y  muy 
+largamente  este  discurso  el  mis- 
+mo autor,  y  va  mostrando  como 
+cuando  los  albigenses  y  otros 
+herejes  mas  desapoderadamente 
+turbaban  la  paz  de  la  Iglesia  de 
+Dios,  y  las  espinas  de  los  vicios  y 
+maldades  estaban  mas  crecidas,  y 
+ahogaban  la  buena  semilla  que 
+habia  sembrado  el  sembrador  ce- 
+lestialy  envió  Dios  al  mundo  aque- 
+llos dos  Serafines  y  lumbreras  del 
+cielo,  santo  Domingo  y  san  Fran- 
+cisco, para  que  por  sí  y  por  sus 
+hijos  y  discípulos  resistiesen  á  los 
+herejes,  desarraigasen  los  erro- 
+res, corrigiesen  los  pecados,  re- 
+formasen las  costumbres,  alum- 
+brasen y  santificasen  el  universo 
+con  su  admirable  ejemplo  y  doc- 
+trina, como  lo  hicieron  los  santos 
+Padres,  y.  hasta  ahora  lo  hacen  sus 
+hijo^.  Las  Religiones  de  caballería 
+y  militares  envió  Dios  nuestro  Se- 
+ñor á  su  Iglesia  al  tiempo  que  por 
+estar  ella  oprimida  de  sus  enemi- 
+gos era  menester  defenderla  con 
+las  armas  en  las  manos ;  y  lo  mismo 
+habemos  de  entender  de  las  demás 
+Religiones ,  y  particularmente  de 
+la  Compañía  de  que  ahora  vamos 
+tratando  ;  porque  en  el  mismo 
+tiempo  que  comenzó  la  herejía  de 
+Lutero,  que  quitaba  la  obedien- 
+
+
+DEL  FIN  é  INSTITUTO  DE  LA  COMPAÑÍA. 
+
+
+cia  al  Papa ,  y  negaba  la  verdad 
+del  santísimo  Sacramento  del  al- 
+tar,  y  quitaba  la  confesión  sacra- 
+mental ;  en  ese  mismo  levantó 
+Dios  la  Compañía,  que  particular- 
+mente profesa  obedecer  al  Papa, 
+y  hacen  los  profesos  particular 
+voto  de  eso,  y  que  tienen  tam- 
+bién especial  cuidado  de  predicar 
+estos  santos  sacramentos  de  Con- 
+fesión y  Comunión ,  y  de  exhortar 
+al  pueblo  á  la  frecuencia  de  ellos 
+y  á  la  reformación  de  sus  costum- 
+bres. Así  como  el  capitán  general 
+de  un  ejército ,  trabada  ya  la  ba- 
+talla con  el  enemigo ,  de  algún  al- 
+to mira  con  atención  el  peso  de  la 
+batalla ,  y  en  dónde  y  cuándo  ve  el 
+peligro  allí  provee ,  entre  ahora  por 
+el  costado  derecho  una  banda  de 
+caballos  ligeros,  entre  ahora  por  el 
+izquierdo  una  manga  de  arcabuce- 
+ría ;  así  Cristo  nuestro  Señor  j  ca- 
+pitán general  de  esta  milicia  cris- 
+tiana, por  todos  los  tiempos  ha  ido 
+mirando  de  lo  alto  del  cielo  las  ne- 
+cesidades de  su  Iglesia,  y  confor- 
+me á  ellas  ha  ido  enviando  refresco 
+de  doctores  y  capitanes  de  Reli- 
+giones para  reforzar  su  ejército.  En 
+lo  cual  resplandece  mucho  la  pro- 
+videncia y  misericordia  del  Señor, 
+que  con  una  mano  da  ó  permite  la 
+Uaga,  y  con  otra  da  la  medici- 
+na. Pues  este  es  el  fin  é  instituto 
+de  la  Compañía ;  y  para  esto  nos 
+ha  llamado  Dios  á  ella ,  como  jdice 
+la  bula  apostólica  de  su  confirma- 
+ción ,  para  defender  nuestra  santa 
+fe  católica  entre  los  herejes ,  para 
+dilatarla  y  extenderla  entre  los 
+
+
+gentiles ,  y  para  conservarla  jun- 
+tamente con  buenas  obras  entre  los 
+cristianos. 
+
+
+CAPITULO  II. 
+
+De  la  excelencia  de  esta  empresa  de 
+ganwr  alfnas,  y  de  su  grande  mé- 
+rito y  foalor. 
+
+Esta  empresa  de  atender  á  la 
+salvación  de  las  almas  es  tan  alta 
+y  tan  subida ,  que  para  ella  bajó 
+el  Hijo  de  Dios  del  cielo,  y  se 
+hizo  hombre,  y  para  ella  esco- 
+gió los  Apóstoles ,  haciéndolos  de 
+pescadores  de  peces  pescadores  de 
+hombres:  no  hay  oficio  mas  alto 
+que  este ,  dice  s&n  Dionisio  Areopagi- 
+ta  (1) :  Omnium  divinorum  divinis- 
+simum  est  cooperari  Deo  in  salutem 
+animarum :  El  oficio  y  ministerio 
+mas  alto  y  mas  divino  que  hay, 
+es  ayudar  y  cooperar  juntamente 
+con  Dios  á  la  salvación  de  las  al- 
+mas. Y  san  Juan  Crisóstomo  di- 
+ce (2):  Nihil  ita  gratum  est  DeOy 
+et  ita  CfwrtBy  ut  animarum  salus: 
+No  hay  cosa  mas  agradable  á  Dios, 
+ni  de  que  él  tenga  mas  cuidado, 
+que  de  la  salvación  de  las  almas, 
+como  el  Apóstol  clama  y  da  vo- 
+ces ( 3 )  :  Q,ui  amnes  homines  vult 
+salvos  fieri,  et  ad  agnitionem  veri- 
+tatis  venire ;  y  el  profeta  Ezequiel, 
+c.  xviii,í>.23,  dice :  Numquidvolun- 
+tatis  mem  est  mors  impii,  dicit  Do- 
+
+( 1 )  De  coBlest.  hlerar.  cap.  a 
+( 2 }  Homll.  2  et  40  8up.  Genes. 
+(3)    ITim.11,4. 
+
+
+TBATADO  PRIMBROy  CAP.  U. 
+
+
+minus  Deus,  et  non  ut  c(mvertatur 
+á  viis  suiSy  et  vivatf  No  quiere 
+Dios  la  muerte  del  pecador ,  sino 
+que  se  convierta  y  viva  para  siem- 
+pre. Todos  querría  el  Señor  que 
+se  salvasen  ;  y  asi  el  que  ayuda  & 
+esto  hace  la  cosa  mas  alta  y  mas 
+agradable  á  Dios  de  cuantas  los 
+hombres  pueden  hacer  en  esta  vi- 
+da: FCsi  immeTisas  pecunias  paupe- 
+ribus  eroges,  dice  san  Juan  Grisósto- 
+mo  {\),plustanienefeceriSySiwnam 
+can/ver teris  animam :  Aunque  deis 
+á  los  pobres  toda  vuestra  hacienda, 
+y  ella  sea  mas  que  las  riquezas  del 
+rey  Salomón  y  los  tesoros  de 
+Creso ,  mas  es  convertir  una  sola 
+ánima  que  todo  eso.  San  Grego- 
+rio dice  que  es  mayor  milagro 
+convertir  un  pecador  con  la  pre- 
+dicación y  con  la  oración ,  que  re- 
+sucitar un  muerto  ( 2 ) :  Áfajus  est 
+miraculum  pradicationis  verbo,  ai- 
+que  orationis  solatio,  peccatorem 
+convertere,  quam  carne  mortuum 
+suscitare;  y  mas  es ,  y  mas  lo  esti- 
+ma Dios,  que  criar  los  cielos  y  la 
+tierra.  Sino  vedlo  por  el  coste ; 
+porque  criar  los  cielos  y  la  tierra 
+na  le  costó  á  Dios  sino  decirlo  ( 3  ] : 
+Ipse  dixit,  et  /acta  sunt:  ipse 
+mandavit,  et  creata  sunt;  pero 
+esotro  costóle  mas  que  palabras: 
+hízolo  á  costa  de'  su  sangre  y  vi- 
+da. El  apóstol  san  Juan  nos  de- 
+clara de  cuánta  estima  es  delante 
+de  Dios  el  emplearse  en  ganar  al- 
+mas ,  ó  por  mejor  decir ,  el  mismo 
+
+(1)  Chrysost.  homil.  3  in  I  Cor.  i. 
+
+( 2 )  Oregor.  1. 8  Dlalog.  c.  7 ,  et  homll.  29. 
+( 8 }  Oenes.  x ;  Psalm.  xxxxii ,  5. 
+
+
+Cristo  en  aquellas  palabras  que  de 
+sí  mismo  dijo  (1):  Propterea  me 
+diligit  Pater  ;  quia  ego  pono  ani- 
+mam meam,  utiterwm  sumam  eam : 
+Por  eso  me  ama  mi  Padre;  por- 
+que doy  y  pongo  mi  vida  por  los 
+hombres  para  tomarla  á  tomar  re- 
+sucitado, para  que  ellos  también 
+resuciten   y  vivan  para  siempre 
+conmigo.  Ponderan  aquí  los  San- 
+tos que   no  dijo   como  pudiera : 
+Propterea  me  diligit  Pater ,  quia 
+in  principio  omnia  per  me  creavit: 
+Por  eso  me  ama  mi  Padre ,  porque 
+en  el  principio  crió  por  mí  todas  las 
+cosas ;  sino  dice  que  por  eso  le  ama 
+su  Padre ,  porque  ponía  su  vida  por 
+la  salud  de  las  ánimas  :  para  dar- 
+nos á  entender  que  no  hay  obra 
+mas  acepta  y  agradable   á  Dios 
+que  esta.  En   esta  misma  razón 
+declara  santo  Tomás  aquello  que 
+un  poco  antes  dijo  el  mismo  Cris- 
+to ( 2 ) :  Sicut  novit  me  Pater ,  et 
+ego  agnosco  Patrem,  et  animam 
+meam  pono  pro  ovibus  meis  ;  dice 
+que  no  solo  quiere  decir :  Conozco 
+yo  á  mi  Padre  con  pleno  conoci- 
+miento, como  él  á  mí ;  porque  eso 
+ya  lo  había   dicho,  como  pare- 
+ce en  el  cap.  xi  de  san  Mateo,  « 
+V.  27  :  Nemo  novit  Filium  nisi  Pa- 
+ter y  ñeque  Patrem  quis  novit  nisi 
+Filius ;  sino  así  como  si  pregun- 
+táis acá  á  un  buen  hijo  la  razón  de 
+lo  que  hace ,  responde :  To  conoz- 
+co á  mi  padre  :  yo  sé  ( como  si 
+dijese )  su  gusto  y  voluntad  ;  así 
+Cristo  nuestro  Redentor  había  di- 
+
+( 1 )  Joan.  X ,  17. 
+
+(2)  Ibld.  15. 
+
+
+DEL  FIN  Ú  INSTITUTO  DE  Lk  COMPAÑÍA. 
+
+
+cho    un    poco   antes    que    como 
+buen  pastor  moriría  por  sus  ove- 
+jas ;  y  como  si  le  pregxintaran :  ¿Por 
+qué,  Señor,  ofrecéis  vuestra  vida 
+tan  preciosa  por  cosa  de  tan  poco 
+valor  y  precio?  Besponde  ( 1 ) :  Fffo 
+agnosco  Patrem :  Yo  conozco  *  á  mi 
+Padre ;  como  si  dijera  :  Yo  sé  muy 
+bien  la  voluntad  y  gusto  de  mi 
+Padre ,  y  el  amor  que  tiene  &  estas 
+ovejas  ;    y  por  eso  doy  de  muy 
+buena  gpana  mi  vida  por  ellas ,  por- 
+que sé  que  ese  es  el  gusto  y  vo- 
+luntad de  mi  Padre.  Pues  esto  nos 
+ha  de  hacer  también  á  nosotros 
+que  nos  empleemos  de  buena  ga- 
+na en  la  salud  de  las  almas ,  saber 
+que  ese  es  el  gusto  y  contento  de 
+Dios,  y  que  ama  su  divina  ma- 
+jestad  mucho  al  que  se  emplea  en 
+eso.  San  Juan  Grisóstomo  (2)  ponde- 
+ra también  á  este  propósito  lo  que 
+dijo  Cristo  nuestro  Señor  á  san  Pe- 
+dro, quien  habiéndole  pregunta- 
+do tres  veces  si  le  amaba,  todas 
+tres  le  replicó :  Si  me  amas ,  apa- 
+cienta mis  corderos  y  mis  ovejas, 
+que  fue  decirle :  Quiero  que  ejerci- 
+tes y  declares  el  amor  que  me  tie- 
+nes en  ayudarme  en  este  negocio 
+de  salvar  las  almas  que  yo  redimí 
+con  mi  sangre. 
+
+Entender&se  también  la  exce- 
+lencia y  alteza  de  esta  obra ,  y  lo 
+mucho  que  adrada  á  Dios ,  por  el 
+premio  grande  que  le  correspon- 
+de :  lo  cual  se  puede  ver  primera- 
+mente en  el  mismo  Cristo ;  por- 
+
+(1)  Joan. X,  11. 
+
+(2)  Serm.  de  Beato  ^hllo^ono,  et  de 
+NattT.  Domin.,  Joan,  xxi ,  15. 
+
+
+que  por  esta  obra  de  dar  su  vida 
+por  los  iioinbres,  dice  el  apóstol 
+san  Pablo  (1),  que  le  levantó,  glo- 
+riñcó  y  ensalzó  el  Padre  eterno 
+sobre  todas  las  cosas :  PropíBr  quad 
+et  Deus  exaltavit  ilhim ,  et  donavit 
+illi  nomen,  quod  est  super  omne  no- 
+men:  ut  in  nomine  Jesu  omne  gemí, 
+Jlectatwr,  cwlestium,  terrestrivm, 
+et  in/emorwn,  et  omnis  ling%a  conr- 
+^teatítr,  guia  Dominus  Jesús  Chris- 
+tus  in  gloria  est  Dei  Patris :  Dióle 
+un  nombre  que  es  sobre  todo 
+nombre ,  al  cual  se  arrodillan  los 
+cíelos,  la  tierra  y  los  iafiernos. 
+Lo  mismo  dice  el  profeta  David, 
+Psalm.  cix  ,9.7:  De  torrente  in  via 
+bidet,  prqpterea  exaltabit  caput ;  y 
+el  profeta  Isaías,  luí,  i?.  10:  Sipo- 
+sueritpro  peccato  animam  sUam,  vir 
+debit  semen  longavum;  porque  pu- 
+so su  vida  por  los  pecadores,  y  pa- 
+deció tantos  trabajos  por  ellos ,  por 
+eso  le  ensalzó  y  glorificó  tanto  el 
+Padre  eterno. 
+
+San  Gregorio  sobre  aquellas  pa- 
+labras del  apóstol  Santiago  (2): 
+Qui  converti  /ecerit  peccatorem  áb 
+errore  via  sua,  salvaMt  animam 
+ejus  á  morte,  et  operiet  multitudi- 
+nem  peccatorum,  dice :  Si  librar  & 
+un  hombre  de  la  muerte  corporal, 
+que  aunque  ahora  no  muere  ha  de 
+morir  mañana,  merece  grande 
+premio  y  galardón ;  ¿qué  premio 
+y  galardón  merecerá  el  que  libra 
+una  almfa  de  la  muerte  eterna ,  y  es 
+causa  para  que  viva  en  la  gloria 
+
+(1)  PhUlp.  11,8. 
+
+(2)  Oreeror.  llb.  19  Moral,  cap.  13;  Ja- 
+cob, v,  20. 
+
+
+8 
+
+
+TRATADO* PRIMERO,   CAP.   II. 
+
+
+para  siempre  sin  jamás  poderla 
+perder?  Y  así  la  Escritura  divina 
+no  se  contentó  con  decir  que  ten- 
+drán la  vida  eterna  los  que  predi- 
+can á  Cristo  y  enseñan  á  los  hom- 
+bres* el  camino  de  su  salvación  (1): 
+Qui  ehicidant  me,  vilam  (tternam 
+habébv/tit;  sino  añade :  Q^i  adjusiir 
+tiam  erudiunt  multas,  fulgébvmt, 
+guasistella,  in  perpetuas  mterniton 
+tes:  Resplandecerán  como  estrellas 
+en  aquella  eterna  perpetuidad  :  se- 
+rán allá  en  el  cielo  como  una  luna 
+ó  como  un  sol ;  y  por  el  profeta  Je- 
+remías, V,  «.  18,  dice  Dios:  Si 
+separatieris  pretiosum  á  vili,  quasi 
+osmeum  eris:  Si  apartareis  lo  pre- 
+cioso de  lo  vil ,  si  apartareis  las  al- 
+mas que  yo  tanto  aprecio  de  la  vi- 
+leza y  bajeza  del  pecado,  seréis  co- 
+mo mi  boca;  esfrasis  que  suelen  co- 
+munmente decir  :  Quiérole  como  á 
+mis  ojos  y  como  á  mi  vida.  Pues  de 
+esa  manera  quiere  Dios  al  que 
+trata  de  convertir  las  almas  y  sa- 
+carlas de  pecado.  Es  cosa  muy  pre- 
+ciosa ante  Dios  un  alma,  y  por  eso 
+estima  tanto  el  ayudará  las  almas. 
+De  santa  Catalina  de  Sena  se  es- 
+cribe en  su  vida  que,  cuando  veia 
+pasar  por  la  calle  alg^n  predicador, 
+salia  de  su  casa,  y  buscaba  con  gran 
+devoción  la  tierra  que  el  predicador 
+habia  hollado.  T  preguntada  por 
+qué  hacia  esto,  respondió :  Que  le 
+había  dado  Dios  nuestro  Señor  co- 
+nocimiento de  la  hermosura  de  las 
+almas  que  estaban  en  gracia ,  y  por 
+esto  tenia  por  tan  dichosos  á  los 
+que  entendían  en  este  negocio ,  que 
+
+( 1 }  BccU.  zxiv,  31 ;  Daniel,  ii ,  3. 
+
+
+no  podía  dejar  de  poner  la  boca  don- 
+de ellos  ponían  los  píes,  y  besar  la 
+tierra  que  hollaban. 
+.    Pues  á  esta  dignidad  y  alteza 
+nos  ha  levantado  el  Señor,  para 
+esto  nos  ha  llamado  y  traído  á 
+la  Compañía,  este  es  nuestro  fin 
+é  instituto,  ser  cooperadores  de 
+Dios  en  la  cosa  mas  alta  y,  mas 
+divina,  que  es  la  salvación  de  las 
+almas :  Dei  enim  sumus  adjutores, 
+dice  san  Pablo  (f).  Sic  nos  existimet 
+homo ,  ut  ministros  Christi,  et  dis- 
+pensatores  mysteriorum  Dei:  Oficio 
+apostólico,  oficio  á  que  bajó   del 
+cielo  el  mismo  Dios ,  y  por  el  cual 
+dio  por  bien  empleada  su  sangre  y 
+su  vida  ;  oficio  por  el  cual  somos 
+llamados  hijos  de  Dios  (2):  Beati 
+padjíci,  quoniamfilii  Dei  vocaiun- 
+tur :  estos  son  los  pacíficos   que 
+aquí   dice  el  sagrado  Evangelio 
+que  son  bienaventurados,  porque 
+serán  llamados  hyos  de  Dios.  Di- 
+ce   allí   san   Jerónimo,  Teofilato 
+y  otros,  que  pacíficos  son  no  solo 
+los  que  tienen  paz  consigo,  alcan- 
+zada la  victoria  de  sus  pasiones, 
+y  los  que  hacen  paces  y  amista- 
+des entre  los  prójimos ;  sino  tam- 
+bién aquellos  que  hacen  paces  y 
+amistades  entre  Dios  y  los  hom- 
+bres ,  convirtiendo  con  su  doctrina 
+los  pecadores ,  y  reconciliándolos 
+con  Dios.   Pues   bienaventurados 
+estos  pacíficos ,  porque  serán  lla- 
+mados hijos  de  Dios  ;  porque  ese 
+fue  el  oficio  del  Hijo  de  Dios  :  Pa- 
+cijícansper  sanguinem  crucis  ejus, 
+
+(1)  ICor.  111,9;  et  XV,  1. 
+
+(2)  Matth.v,9. 
+
+
+DEL   FIN   E   INSTITUTO  DE   LA  COMPAÑÍA. 
+
+
+sive  gua  in  terris,  me  qua  in  ca- 
+lis sunt,  dice  el  apóstol  san  Pa- 
+blo ( 1 ).  Para  eso  bajó  el  Hijo  de 
+Dios  del  cielo  á  la  tierra  para  recon- 
+ciliar los  hombres  con  Dios,  para 
+hacer  paces  y  amistades  entre  Dios 
+y  los  hombres;  por  eso  le  cantaron 
+loa  Ángeles  en  naciendo  (2) :  Gloria 
+in  exceUis  Deo,  et  in  térra  pax  ho- 
+miniius  baña  volwitatis  :  Gloria 
+sea  á  Dios  en  los  cielos ,  y  en  la 
+tierra  paz  ¿  los  hombres  de  buena 
+voluntad. 
+
+De  aquí  habernos  de  sacar  nos- 
+otros para  nuestro  aprovechamien- 
+to,  lo  primero,  mucha  afición  y 
+aplicación  á  nuestros  ministerios ; 
+pues  son  tan  altos  y  tan  agorada- 
+bles  á  Dios,  y  de  tanto  provecho 
+para  los  prójimos  :  lo  segundo, 
+una  confusión  grande  de  que  nos 
+haya  llamado  Dios  ¿  una  cosa  tan 
+subida  y  levantada,  siendo  nos- 
+otros los  que  somos ;  viendo  que 
+aun  de  mi  solo  no  doy  buena  cuen- 
+ta, que  sobre  eso  me  haya  encar- 
+gado Dios ,  y  puesto  en  las  manos 
+la  salud  y  perfección  de  otros.  Es- 
+te es  un  consejo  maravilloso  que 
+nos  da  aquel  varón  apostólico ,  el 
+Padre  san  Francisco  Javier ,  como 
+soldado  viejo  y  bien  experimen- 
+tado ,  en  una  carta  que  escribió  ¿ 
+los  Padres  y  Hermanos  de  Portu- 
+gal. Díceles  :  Avisóos ,  hermanos 
+mios,  que  no  echéis  mano  del  ofi- 
+cio y  misterios  altos  que  tenéis, 
+ni  de  la  buena  opinión  y  estima  en 
+que  el  mundo  os  tiene ,  sino  para 
+
+(1)    COlOSS.  1,90. 
+iV    LUC.II,14. 
+
+
+vuestra  confusión,  conforme  áaque- 
+11o  del  Profeta,  Psalm.  lxxxvii, 
+V.  16 :  Bxaltatus  autem  humiUatus 
+sum,  et  conturbatus.  Cuanto  á  mas 
+alto  estado  y  oficio  os  ha  llamado 
+Dios,  tanto  mas  os  habéis  de  humi- 
+llar. Decía  un  Padre  muy  antiguo 
+y  muy  señalado  en  letras  y  vir- 
+tud (1),  que  cuando  él  consideraba 
+el  fin  tan  alto  de  la  Compañía,  y  se 
+miraba  á  sí,  se  hallaba  tan  confuso 
+viéndose  tan  insuficiente  y  tan  in- 
+digno para  aquello ,  que  no  solo  no 
+le  ensoberbecía  el  haberle  llamado 
+para  oficio  tan  levantado,  sino  que 
+antes  le  era  causa  de  confundirse 
+y  humillarse  mas.  Pues  así  lo  ha- 
+bernos de  hacer  nosotros :  de  esa 
+manera  nt)  nos  dañará  el  estado  al- 
+to que  tenemos ,  ni  la  opinión  de 
+santidad  que  tuviere  de  nosotros  el 
+mundo ,  ni  la  honra  que  por  eso 
+nos  hiciere.  Lo  tercero  ,  habemos 
+de  sacar  de  aquí  atender  muy  de 
+veras  á  nuestro  propio  aprovecha- 
+miento ;  porque  para  tratar  con  los 
+prójimos  y  aprovecharlos  es  menes- 
+ter grande  fundaníbnto  de  virtud, 
+como  diremos  después ,  cap.  4  et  5. 
+
+
+CAPITULO  III. 
+
+Que  esta  empresa  es  de  todos  los  de 
+la  CompafUa,  y  todos  tienen  mu- 
+cAa  parte  en  ella,  aunque  tio  sean 
+sacerdotes. 
+
+Porque  podría  por  ventura  algu- 
+no desconsolarse ,  pareciéndole  que 
+
+(1)  P.M.Nadal. 
+
+
+10 
+
+
+TRATADO  PBIBfBBOy  CAP.  ni. 
+
+
+este  fin  que  habernos  dicho  es 
+solo  de  los  sacerdotes  que  confie- 
+san y  predican  y  y  tratan  inme- 
+diatamente estos  ministerios  con 
+los  prójimos  :  para  consuelo  de 
+los  que  sirven  y  ayudan  en  los  ofi- 
+cios temporales  y  exteriores,  de- 
+clararemos aquí  como  este  fin  y  em- 
+presa es  de  todos  los  que  están  en 
+la  Compañía,  y  no  solo  de  los  sa- 
+cerdotes y  de  los  que  estudian, 
+para  que  entiendan  todos  ¿  qué  se 
+ordenan  sus  trabajos,  cualesquiera 
+que  sean,  y  el  valor  y  méritos  de 
+ellos ,  y  así  se  animen  mas  &  ellos. 
+Todos  nosotros  hacemos  un  cuer- 
+po,  una  Religrion  y  compañía,  y 
+el  fin  de  todo  este  cuerpo  y  com- 
+pañía es  el  que  habemos  dicho; 
+que  es ,  no  solo  atender  ¿  sí  y  á  su 
+propio  aprovechamiento  y  perfec- 
+ción con  la  gracia  del  Señor ,  si- 
+no atender  también  &  la  salud  y 
+perfección  de  los  prójimos.  Pues 
+para  poder  conseguir  y  alcanzar 
+este  fin  propio  de  nuestra  Religión 
+es  menester  que  unos  se^n  pre- 
+dicadores, otros  confesores,  otros 
+lectores,  y  otros  coadjutores  que 
+ayuden  en  los  oficios  exteriores: 
+como  en  la  guerra ,  para  alcanzar 
+la  victoria  es  menester  que  unos 
+peleen  y  otros  queden  con  el  ba- 
+gaje, y  estos  ayudan  ¿  otros  á  pe- 
+lear y  alcanzar  la  victoria ,  y  no 
+merecen  menor  premio  ó  galardón 
+que  los  que  están  peleando,  sino 
+que ,  como  dijo  David  ( 1 ) :  JEqua 
+pars  erit  descendentis  adpréBlium,  et 
+remanentis  ad  sarcifuis,  et  sifniliter 
+
+(1)  iReff.xzx.M. 
+
+
+dipident)  Igual  parte  dé  los  despo- 
+jos se  ha  de  dar  al  que  queda  guar- 
+dando el  bagaje,  como  al  que  pe- 
+leó. T  dice  allí  la  divina  Escritura 
+que  quedó  aquello  por  ley  en  Israel 
+hasta  el  dia  de  hoy  ;  y  con  razón, 
+porque  todo  es  un  ejército ,  y  tan 
+necesarios  son  para   alcanzar  la 
+victoria  los  unos  como  los  otros ; 
+porque   no   pudieran    pelear   los 
+unos    si    los  otros    no  quedaran 
+guardando  el  bagaje.  Pues  así  es 
+también  acá :    todos  hacemos  un 
+cuerpo ,  un   ejército  ,    tina  com- 
+pañía y  escuadrón  de  soldados  de 
+Cristo  para  esta  empresa  de  la 
+conversión  de  las  almas  ;  y  no  pu- 
+diera este  predicar ,  ni  aquel  con- 
+fesar ,  ni  el  otro  leer ,  ni  estudiar, 
+sino  hubiera  quien  quedara  con  el 
+cuidado  de  lo  temporal :  y  así  el 
+que  atiende  á  esto  ayuda  también 
+á  predicar  y  á  confesar ,  y  ganar 
+almas ,  y  tiene  parte  en  la  victoria 
+y  fruto  que  se  hace.  San  Agustín 
+dice  ( 1 ) :  que  cuando  apedrearon 
+los  otros  á  san  Esteban,  primer 
+mártir,  san  Pablo  guardaba  sus 
+vestiduras,  que  hacia  mas  que  to- 
+dos ,  porque  guardaba  las  vestidu- 
+ras de  todos.  No  se  contentó ,  di- 
+ce ,  con  apedrearle  él  con  sus  ma- 
+nos, sino  para  apedrearle  con  las 
+manos  de  todos  quiso  guardar  las 
+vestiduras  de  todos :  Uú  mim  e^et 
+in  omndum  lapidanümí  manibM, 
+ipse  omnviitm  vestimenta  servabat, 
+magis  saviens,  amnes  adjuifando, 
+guam  suis  manibus  lapidando.  Pues 
+
+( 1 )  Auerust.  serm.  14  de  Sanotis ,  pxlmus 
+de  conven.  S.  Paali. 
+
+
+DBL  FIN  i  INSTITUTO  DB  hk  COMPAÑÍA. 
+
+
+11 
+
+
+si  para  el  mal  decimos  esto ,  mejor 
+lo  podemos  decir  para  el  bien ;  por- 
+que mas  inclinado  es  Dios  á  pre- 
+miar que  á  castigar. 
+
+El  P.  M.  Ávila,  tom.  3  de  sus 
+Cartas,  en  una  carta  que  escribió 
+á  dos  sacerdotes  que  estaban  pa- 
+ra entrar  en  la  Compañía ,  con  ser 
+ellos  ya  operarios  y  venir  ¿  la 
+Compañía  que  profesa  esto,  les 
+dice :  que  no  pongan  los  ojos  en 
+ayudar  á  los  prójimos,  ni  se  in- 
+quieten aunque  no  los  pongan  en 
+esos  ministerios :  y  da  la  razón 
+que  habernos  dicho ;  porque  en  la 
+Compañía  todo  lo  que  se  hace ,  el 
+fregar  escudillas  en  la  Compañía, 
+dice  es  ganar  almas ;  porque  como 
+el  fin  de  esta  Religión  es  ganar 
+almas,  y  de  su  conservación  y  au- 
+mento depende  grande  provecho 
+de  ellas ,  todo  lo  que  va  ordenado 
+para  conservación  y  aumento  de 
+esta  Compañí  a ,  aunque  sea  ejer- 
+citar los  oficios  mas  humildes ,  es 
+convertir  almas  ;  y  se  debe  hacer 
+con  grande  consuelo.  De  manera 
+que,  como  miembros  que  somos  de 
+este  cuerpo  y  de  esta  Beligion ,  ha- 
+ciendo cada  uno  su  oficio  y  miniS'^ 
+terio ,  ayuda  al  fruto  y  provecho 
+que  se  hace  en  eUa;  y  asi  es  parti- 
+cipante de  todas  las  conversiones 
+y  buenas  obras  que  se  hacen  en 
+toda  la  universal  Compañía.  T 
+lo  declara  nuestro  Padre,  cap.  6 
+£x&m.,  §  3,  expresamente  de  los 
+coadjutores  temporales  en  las  Cons- 
+tituciones ;  y  así  cada  uno  ha  de 
+estar  muy  contento  y  consolado  en 
+su  oficio,   teniendo   por  grande 
+
+2 
+
+
+merced  del  Señor  ser  miembro  de 
+este  cuerpo  de  la  Compañía,  en  la 
+cual  él  es  tan  servido  y  las  almas 
+tan  ayudadas.  De  manera  que  en  la 
+Compañía  todo  es  convertir  almas : 
+el  ser  cocinero ,  el  ser  portero ,  el 
+ser  sacristán,  etc. ;  porque  el  fin  de 
+ella  es  convertir  almas,  y  cual- 
+quiera que  ayuda  ¿  la  Compañía, 
+ayuda  á  este  fia. 
+
+Yéráse  esto  mas  claramente,  por- 
+que si  solos  los  que  predican ,  con- 
+fiesan y  tratan  inmediatamente  con 
+los  prójimos  se  llevasen  esta  glo- 
+ria,  y  á  ellos  solos  se  les  hubie- 
+ra de  atribuir  el  fruto  que  se  ha- 
+ce en  los  prójimos ,  los  que  te- 
+nían mas  razón  de  vivir  desconso- 
+lados en  la  Compañía  fueran  los 
+superiores  ;  porque  son  los  que 
+menos  pueden  atender  á  esos  -  mi- 
+nisterios pfurticulares ,  como  el  ge- 
+neral y  provinciales,  que  tienen 
+bien  que  hacer  en  visitar  las  pro- 
+vincias, responder  á  cartas  y  ne- 
+gocios, sin  que  les  quede  tiempo 
+para  emplearse  en  el  bien  y  utili- 
+dad de  los  prójimos.  Pero  mas  hace 
+el  superior  en  ayudar  á  los  pró- 
+jimos, en  hacer  bien  su  oficio,  y 
+en  tener  superintendencia  sobre  los 
+obreros  que  están  á  su  cargo,  pa- 
+ra que  todos  procedan  como  de- 
+ben ,  que  si  confesara  ó  predicara 
+como  un  particular :  como  el  maes- 
+tro ó  superintendente  de  una  obra, 
+mas  hace  que  ningún  oficial 
+particular  en  tener  cuidado  que 
+todos  hagan  su  deber,  y  el  ca- 
+pitán en  la  guerra  mas  hace  en 
+dar  orden  en  16  que  se  ha  de  ha- 
+
+PARTB  m. 
+
+
+12 
+
+
+TRATADO  PRníBRO,  CAP.  III. 
+
+
+cer  y  que  si  peleara  como  un  sol- 
+dado particular :  antes  hace  lo  que 
+estos,  porque  está  ayudando  y  en- 
+derezando á  todos ;  así  se  le  atri- 
+buye á  él  la  victoria.  Pues  &  este 
+modo ,  el  que  está  en  la  sacristía ,  y 
+el  que  está  hn  la  poi;tería  y  en  los 
+demás  oficios  gana  también  las 
+almas  que  gana  el  predicador 
+y  el  confesor ;  porque  les  ayudan 
+&  ello,  desocupándoles  para  que 
+puedan  ejercitarse  en  esos  ministe- 
+rios, que  de  otra  manera  no  pu- 
+dieran. 
+
+Esto  es  ser  un  cuerpo,  y  ser  to- 
+dos miembros  de  este  cuerpo.  Asi 
+como  los  miembros  del  cuerpo  no 
+tienen  todos  un  mismo  oficio,  sino 
+cada  uno  el  suyo  ;  pero  ese  oficio 
+que  hace  cada  miembro  no  le  ha- 
+ce para  sí  solo,  sino  para  todo  el 
+hombre  :  los  pies  no  andan  para  sí 
+solos ,  las  manos  no  trabajan  para 
+sí  solas ,  la  boca  no  come  para  sí 
+sola,  sino  para  todo  el  hombre ,  y 
+así  de  todos  los  demás ;  de  esa  ma- 
+nera es  este  cuerpo  místico  de 
+la  Religión.  Esta  es  una  metáfora 
+y  semejanza  que  trae  el  apóstol 
+san  Pablo  (1)  para  este  mismo  fin 
+tratando  de  la  Iglesia.  Así  como  el 
+cuerpo,  siendo  uno,  tiene  muchos 
+miembros ,  y  todos  esos  miembres 
+hacen  un  cuerpo  ;  y  no  porque  el 
+pié  no  sea  mano,  ni  la  oreja  ojo, 
+por  eso  dejan  de  ser  miembros 
+del  cuerpo,  antes  fue  necesario 
+que  fuese  así ,  porque  si  todo  el 
+cuerpo  fuera  ojos ,  dice  san  Pablo, 
+
+(1)   ICor.zii,12. 
+
+
+¿dónde  estuviera  el  oido?  y  si  todo 
+fuera  oidos,  ¿dónde  estuviera  el  ol- 
+fato? Empero  de  tal  manera  orde- 
+nó Dios  los  miembros,  que  el  uno 
+ha  de  menester  al  otro ,  los  ojos  han 
+de  menester  á  la  mano;  y  la  cabeza 
+al  pié,  y  no  les  puede  decir :  quitaos 
+allá ,  que  no  tengo  necesidad  de 
+vosotros  :  Non  potest  autem  oculus 
+dicere  manui,  opera  tua  non  indi- 
+geo :  aut  iterum  caput  pedtbus ,  non 
+estis  miAi necessarii ; Hsi  dicesan 
+Pablo  es  en  el  cuerpo  místico  de  la 
+Iglesia.  A  unos  hizo  Dios  apósto- 
+les ,  á  otros  profetas',  á  otros  doc- 
+tores ,  á  otros  prelados  y  superio- 
+res ,  á  otros  les  dio  gracia  de  sani- 
+dad, á  otros  don  de  lenguas.  Es 
+menester  que  en  la  Iglesia  haya 
+diversos  oficios  y  diversos  grados ; 
+pero  todo  es  un  espíritu  de  Dios, 
+y  todo  se  ordena  para  un  mismo 
+fin,  que  es  para  provecho  délos 
+prójimos.  Pues  así  es  también  en 
+el  cuerpo  de  la  Religión  :  no  todos 
+pueden  ser  ojos ,  ni  lenguas ,  ni 
+oidos ;  no  pueden  ser  todos  supe- 
+riores, ni  predicadores,  ni  confe- 
+sores: es  menester  que  haya  tam- 
+bién en  el  cuerpo  manos  y  pies ;  y 
+no  pueden  decir  los  ojos  á  la  ma- 
+no ,  ni  la  cabeza  al  pié ,  no  tengo 
+necesidad  de  tí ,  porque  todos  esos 
+oficios  son  necesarios  para  conse- 
+guir nuestro  fin  ;  y  así  el  fruto  que 
+se  hace  en  la  ciompañía  todos  le 
+hacen. 
+
+Lo  segundo,  ayudan  y  han  de 
+ayudar  todos  los  de  la  Compafiia, 
+así  Hermanos  como  Padres,  á  la 
+salvación  de  las  almas,  no  sola- 
+
+
+DBL  FIN  i  INSTITUTO  DB  LA  COMPAÍ^Ía; 
+
+
+13 
+
+
+mente  de  la  maDera  dicha,  y  con 
+el  ejemplo  de  su  buena  y  santa 
+vida,  que  como  diremos  después, 
+cap.  8,  es  un  medio  muy  principal  y 
+muy  eficaz  para  esto,  sino  también 
+con  sus  palabras,  conversando  y 
+tratando  familiarmente  con  los  pró- 
+jimos cosas  buenas  y  provechosas 
+para  la  salud  de  las  almas,  que  es 
+uno  de  los  medios  con  que  se  ha- 
+ce mucho  fruto  en  los  prójimos. 
+T  asi  nuestro  Padre  en  la  sépti- 
+ma parte  de   las  Constituciones, 
+cap.  4,  §  8,  donde  trata  de  los  me- 
+dios con  que  habemos  de  ayudar  á 
+los  prójimos ,  pone  este  por  uno  de 
+los  principales ,  y  pónele  por  g-ene- 
+ral ,  de  que  todos  los  de  la  Compa- 
+ñía han  de  procurar  usar,  aunque 
+sean  hermanos  legos,  y  de  ellos 
+lo  especificó  expresamente :  y  para 
+que  lo  entendiésemos  y  practicá- 
+semos mejor  se  nos  puso  en  las 
+reglas  (1).  «Todos^  dice,  confor- 
+me á  su  estado,  ofreciéndose  oca- 
+sión, se  esfuercen  á  aprovechar 
+con  pias  conversaciones  al  prójimo, 
+y  aconsejar  y  exhortarlo  á  buenas 
+obras,  especialmente  á  la  confe- 
+sión. :»  De  manera  que  no  solo  el 
+predicador  y  el  confesor,  sino  el 
+comprador  y  el  procurador ,  y  el 
+portero ,  y  el  que  acompaña ,  han 
+de  procurar  ayudar  á  los  prójimos 
+con  buenas  conversaciones,  tratán- 
+doles luego  de  cosas  provechosas 
+para  sus  almas :  al  uno  de  la  devo- 
+ción del  Rosario,   al  otro  que  no 
+jure ,  al  otro  que  se  confiese ,  al 
+
+( l }   cap.  6  Exam.  8  4 ,  regnl.  48  commu- 
+ninin. 
+
+2* 
+
+
+otro  que  va  un  poco  mas  adelante 
+que  examine  cada  noche  su  con- 
+ciencia. Y  así  sabemos  de  algunos 
+hermanos  legos  que  han  hecho 
+mucho  fruto  en  los  que  trataban 
+con  sus  buenas  pláticas  y  conver- 
+saciones, y  que  han  traido  muchos 
+á  la  confesión ,  y  ganado  muchas 
+almas  para  Dios ,  por  ventura  mas 
+que  algunos  predicadores  y  confe- 
+sores. 
+
+Lo  tercero ,  ayudan  también  to- 
+dos á  las  conversiones  de  las  al- 
+mas con  oraciones,  que  es  uno  de 
+los  medios  principales  para  esto, 
+como  diremos  después ;  y  este  me- 
+dio es  también  de  todos.  Muchas 
+veces  pensará  el  predicador  y  el 
+confesor ,  y  el  que  va  á  ayudar  á  mo- 
+rir,  que  él  hace  el  fruto ;  y  hácele 
+por  ventura  el  compañero  que  le 
+está  encomendando  á  Dios,  ó  elco^ 
+cinero  que  se  disciplinó  la  noche 
+antes  del  sermón ,  pidiendo  á  Nues- 
+tro Señor  se  convirtiese  alguna  al- 
+ma. ¡Oh  cuántos  hijos  espiritua- 
+les han  de  quitar  los  coadjutores 
+á  los  predicadores  y  confesores 
+que  ellos  piensan  que  son  suyos ; 
+y  el  dia  del  juicio  de  Dios  se  ve- 
+rá que  no  son  suyos,  sino  de  los 
+coadjutores!  Que  no  es  José  pa- 
+dre del  Niño,  sino  putativo  (1): 
+Ut  putdbatur  JPilius  Joseph,  Pare- 
+cen hijos  espirituales  del  predi- 
+cador y  confesor,  y  piensan  los 
+hombres  que  aquellos  son  sus  pa- 
+dres espirituales ;  y  hallaráse  des- 
+pués que  son  hijos  de  lágrimas  é 
+hijos  de  oración  del  hermano  coad- 
+
+(1}    LUC.m,23. 
+
+
+14 
+
+
+TRATADO  PRIMBBO,  CAP.  III. 
+
+
+jutor  ( 1 ) :  Doñee  sterilis  peperit 
+plurimos,  et  qua  mullos  habebatfi- 
+lios,  irkprmata  est:  £1  que  parecía 
+estéril  tendrá  muchos  hijos;  y  el 
+que  tenia  nombre  de  padre ,  y  pa- 
+recía que  tenia  muchos  hijos,  por 
+ventura  se  hallarár  sin  ninguno  (2). 
+Lmtaresterilis,  guanonparis  lerum- 
+pe,  et  clama,  qua  nonparturis;  quUt 
+multifilii  deserta  m^gis,  quamejus, 
+qua  hdbetvirum:  Gózaos  y  alegraos 
+los  que  parecéis  estériles,  que  si 
+hacéis  lo  que  debéis,  podrá  ser 
+que  tengáis  mas  hijos  espirituales 
+que  los  predicadores  y  confeso- 
+res ;  y  os  espantaréis  después  de 
+hallaros  con  tantos  hijos.  Bt  dices 
+in  corde  tuo,  dice  el  profeta  Isaías, 
+c.  xLix ,  t>.  21 :  Quis  genuit  miki 
+istosí  Ego  sterilis  f  et  non  pariens, 
+et  istos  quis  enutrivit?  Y  diréis: 
+¿quién  me  engendró  estos  hijos?  Yo 
+no  soy  predicador ,  yo  no  soy  con- 
+fesor, yo  no  soy  letrado;  y  estos 
+¿quién  me  los  dio?  ¿Sabéis  quién? 
+La  oración ,  los  suspiros ,  las  lágri- 
+mas y  gemidos  ( 3  j :  Desiderium 
+pauperum  exaudivit  Dominus  :  f>o- 
+luntatem  timentium  se/aciet,  et  de- 
+precationem  eorum  exaudiet:  Oye 
+Dios  los  deseos  y  suspiros  de  los 
+pobres  :  la  oración  de  los  humil- 
+des penetra  los  cíelos  :  condes- 
+ciende Dios  con  la  voluntad  de  los 
+que  le  temen,  y  concédeles  lo 
+que  piden.  Esto  es  lo  que  da  tan- 
+tos hijos  al  que  parecía  estéril  y 
+no  tenia  nombre  de  padre.  De  es- 
+
+(1}  iReg.  11,5. 
+
+(2)  Oalat.  IV,  77;  Isal.  liv,  1. 
+
+(8)  Psalm.  iz,8B;cxLiv,l9. 
+
+
+to  decía  el  Padre  san  Francisco  Ja- 
+vier ( 1 )  que  se  hablan  de  ayudar 
+los  predicadores  y  confesores  :  lo 
+uno ,  para  no  estimarse  en  mas  que 
+sus  hermanos,  pareciéndoles  que 
+hacen  y  trabajan  mas;  lo  otro,  pa- 
+ra tener  mayor  unión  y  caridad  en- 
+tre si. 
+
+Mas ,  tienen  otra  ventaja  los  her- 
+manos en  esto ,  y  es  que,  haciendo 
+ellos  fruto  y  provecho  en  las  al- 
+mas de  la  manera  que  habernos 
+dicho,  están  mas  seguros  que  los 
+predicadores,  confesores  y  lec- 
+tores ;  porque  el  predicador  y 
+lector  tienen  gran  peligro  de  vani- 
+dad ,  y  el  confesor  de  si  yerra  ó 
+acierta :  y  fuera  de  esto,  estos  mi- 
+nisterios traen  consigo  grandes 
+cuidados  y  embarazos,  tanto,  que 
+algunas  veces  por  cumpUr  con 
+ellos  se  olvida  y  descuida  uno 
+de  sí  y  de  su  propio  aprovecha- 
+miento ;  pero  los  hermanos  tienen 
+su  negocio,  y  su  mérito ,  y  ganan- 
+cia segura,  porque  están  libres  de 
+esa  vanidad,  y  también  de  esos  cui- 
+dados y  escrúpulos  ;  de  manera 
+que  entran  siempre  con  nosotros 
+en  la  ganancia,  y  muchas  veces 
+tienen  en  ella  la  mayor  parte ;  y 
+no  entran  con  nosotros  en  la  pér^ 
+dida,  sino  que  esa  es  toda  para 
+nosotros.  Plegué  al  Sefior  que  no 
+acontezca  algunas  veces  que  el 
+predicador  se  lleve  la  vanagloria, 
+y  el  hermano  todo  el  provecho  y 
+fruto  que  se  hace ;  porque  no  seria 
+esa  buena  partición ,  sino  que  go- 
+
+(1)  Lib.  6,  cap.  19  de  la  Tlda  del  Padre 
+san  Francisco  Javier. 
+
+
+MEDIOS  PABÁ   CONSEGUIR  NUESTRO  FIN. 
+
+
+15 
+
+
+cemos  todos  del  fruto  de  nuestro 
+trabaja,  haciendo  siempre  todas  las 
+cosas  á  mayor  gloria  suya. 
+
+CAPÍTULO  IV^ 
+
+Cuan  necesario  sea  para  este  jm 
+fundarnos  primero  muy  Uen  en 
+virtud. 
+
+Estas  dos  cosas  que  habernos 
+dicho,  aprovecharse  &  sí,  y  ayu- 
+dar y  aprovechar  al  prójimo ,  ha- 
+cen un  mismo  fin  en  la  Compa- 
+fíia ;  porque  de  tal  manera  están 
+juntas  y  trabadas  entre  si ,  que  la 
+una  se  ordena  para  la  otra ,  y  ayu- 
+da y  es  necesaria  para  ella :  y  asi 
+vemos  que  usa  la  Compañía  de  di- 
+ferentes medios  para  el  aprovecha- 
+miento de  los  suyos,  de  los  que 
+asan  otras  Religiones  que  no  tie- 
+nen por  instituto  ayudar  &  los  pró- 
+jimos. Decia  nuestro  bienaventu- 
+rado Padre  san  Ignacio  (1)  que 
+si  él  mirara  solo  á  Dios  y  á  nues- 
+tro aprovechamiento  particular, 
+que  ordenara  algunas  cosas  en  la 
+Compañía,  las  cuales  dejaba  de 
+ordenar,  por  el  respeto  que  tenia 
+&  los  prójimos  por  amor  del  mis- 
+mo Dios ;  y  si  él  mirara  &  sí  solo, 
+dice ,  lib.  5 ,  c.  3,  que  se  anduviera 
+TfOT  esas  calles  desnudo,  y  emplu- 
+mado y  lleno  de  lodo ,  para  ha- 
+cer burla  del  mundo,  y  que  el 
+mundo  la  hiciera  de  él.  Pero  el  de- 
+seo grande  que  tenia  de  ayudar 
+á  los  prójimos  reprimía  en  él  es- 
+te afecto  de  humildad ,  y  le  hacia 
+
+( 1 }  Lib.  5 ,  cap.  10  de  la  vida  de  san  Ig- 
+nacio. 
+
+
+que  se  tratase  con  la  autoridad 
+y  decencia  que  k  su  oficio  y  per- 
+sona convenia,  y  que  dejase  estas 
+mortificaciones  extraordinarias :  y 
+si  él  siguiera  su  gusto  é  inclinación 
+natural,  y  el  provecho  espiritual 
+que  sacaba  del  canto ,  dice ,  lib  5, 
+cap.  5,  que  pusiera  coro  en  la  Com- 
+pañía :  mas  dejóle  de  poner ;  por- 
+que decia  que  le  había  enseñado 
+el  Señor  que  se  quería  servir  de 
+nosotros  en  otros  ministerios  y 
+ejercicios  diferentes.  Como  la  Com- 
+pañía pretende  no  solo  el  aprove- 
+chamiento propio,  sino  también 
+el  de  los  prójimos ;  de  tal  manera 
+nos  da  los  medios  necesarios  pa- 
+ra nuestro  particular  aprovecha- 
+miento, que  estos  mismos  nos 
+dispongan  y  habiliten  mas  para 
+ayudar  y  aprovechar  á  los  próji- 
+mos ;  y  también  quiere  j  capítu- 
+lo 6,  que  de  tal  manera  entenda- 
+mos y  nos  ocupemos  en  ayudar 
+&  los  prójimos,  que  esos  mis- 
+mos ministerios  sean  medio  para 
+nxiestro  aprovechamiento,  y  que 
+entendamos  que  en  hacerlos  bien 
+estA  nuestro  medrar  y  crecer  en 
+virtud  y  en  perfección ;  de  mane- 
+ra que  los  ministerios  que  ejerci- 
+tamos con  los  prójimos  los  ha- 
+bemos  de  tomar  como  medio  para 
+nuestro  aprovechamiento ,  y  la  gra- 
+cia y  ayuda  que  nos  da  Nuestro 
+Señor  para  que  medremos  y  nos 
+aprovechemos  es  en  orden  á  los 
+prójimos,  para  que  de  esa  manera 
+nos  podamos  mejor  ayudar  y  apro- 
+vechar ;  y  si  no  nos  empleamos  en 
+eso ,  mereceremos  que  se  seque  la 
+
+
+16 
+
+
+TRATADO  PRIMERO  y   CAP.  IV. 
+
+
+fuente  y  comente  de  los  dones  de 
+Dios,  porque  para  eso  corre,  y 
+esa  es  la  gracia  de  la  vocación. 
+Como  el  levantar  Dios  á  José,  y 
+entronizarle  en  la  silla  de  Egipto, 
+y  darle  los  dones  que  le  dio ,  no 
+fue  para  su  propia  autoridad  y  pro- 
+vecho ,  bino  para  bien  y  provecho 
+de  sus  hermanos  y  de  su  pueblo  (1) : 
+Pro  salute  enim  vestra  misit  me 
+Detcs  ante  vos ;  asi  también  á  nos- 
+otros nos  ha  llamado  Dios  á  este 
+estado,  y  en  él  nos  hace  tantas 
+mercedes,  para  bien  y  provecho  de 
+nuestros  hermanos ;  y  por  eso  nos 
+compara  Cristo  á  la  luz  y  á  la  ciu- 
+dad ^  que  todo  su  provecho  es  para 
+otros. 
+
+Pero  digamos  de  cada  parte  de 
+estas  por  sí,  aunque  siempre  en 
+orden  &  la  otra.  Cuanto  á  lo  prime- 
+ro, cierta  cosa  es  que  para  que 
+uno  pueda  ayudar  y  aprovechar 
+mucho'  á  los  prójimos  es  necesa- 
+rio que  primero  se  ayude  y  apro- 
+veche mucho  ár  sí  mismo ;  y  así 
+el  Apóstol  eso  pone  en  primer  lu- 
+gar como  fundamento  de  lo  de- 
+m  jis  [  2 ) :  A  tiende  tiH,  Lo  pri- 
+mero ha  de  ser  mirar  .cada  uno 
+por  sí,  y  tratar  muy  de  veras  de 
+su  propio  aprovechamiento.  Dios 
+nuestro  Señor  ordena  las  obras 
+espirituales  y  de  gracia  confor- 
+me á  las  obras  de  naturaleza  ( 3 ) : 
+Attingit  hfine  usque  ai  finemftyr- 
+titer,  et  disponit  omnia  suaviter  : 
+Dispone  todas  las  cosas  suavemen- 
+
+fl)   Genes. XLV, 5. 
+
+(2)  ITlm.iv,  16. 
+
+(3)  sapient.  viii,l. 
+
+
+te ;  y  para  mostrar  que  él  es  el 
+autor  de  las  unas  y  de  las  otras, 
+quiere  que  en  las  obras  de  gra- 
+cia se  guarde  el  mismo  orden  que 
+en  las  de  naturaleza,  en  las  cuales 
+dicen  los  filósofos,  que  omne  si- 
+mile  generat  sibi  simile :  Un  seme- 
+janteengendraotro  semejante.  Fue- 
+ra de  las  causas  generales,  como  el 
+sol  y  los  cielos ,  vemos  que  para 
+la  producción  de  las  cosas  natura- 
+les se  requiere  otra  causa  urgen- 
+te inmediata  de  la  misma  especie, 
+para  que  así  tenga  la  forma  que 
+ha  de  transfundir  &  otros  sujetos : 
+un  fuego  produce  otro  fuego,  una 
+luz  otra  luz.  

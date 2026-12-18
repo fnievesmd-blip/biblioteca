@@ -1,0 +1,1536 @@
+Google 
+
+
+This  is  a  digital  copy  of  a  book  that  was  prcscrvod  for  gcncrations  on  library  shclvcs  bcforc  it  was  carcfully  scannod  by  Google  as  parí  of  a  projcct 
+
+to  make  the  world's  books  discoverablc  onlinc. 
+
+It  has  survived  long  enough  for  the  copyright  to  expire  and  the  book  to  enter  the  public  domain.  A  public  domain  book  is  one  that  was  never  subject 
+
+to  copyright  or  whose  legal  copyright  term  has  expired.  Whether  a  book  is  in  the  public  domain  may  vary  country  to  country.  Public  domain  books 
+
+are  our  gateways  to  the  past,  representing  a  wealth  of  history,  culture  and  knowledge  that's  often  difficult  to  discover. 
+
+Marks,  notations  and  other  maiginalia  present  in  the  original  volume  will  appear  in  this  file  -  a  reminder  of  this  book's  long  journcy  from  the 
+
+publisher  to  a  library  and  finally  to  you. 
+
+Usage  guidelines 
+
+Google  is  proud  to  partner  with  libraries  to  digitize  public  domain  materials  and  make  them  widely  accessible.  Public  domain  books  belong  to  the 
+public  and  we  are  merely  their  custodians.  Nevertheless,  this  work  is  expensive,  so  in  order  to  keep  providing  this  resource,  we  have  taken  steps  to 
+prcvcnt  abuse  by  commercial  parties,  including  placing  lechnical  restrictions  on  automated  querying. 
+We  also  ask  that  you: 
+
++  Make  non-commercial  use  of  the  files  We  designed  Google  Book  Search  for  use  by  individuáis,  and  we  request  that  you  use  these  files  for 
+personal,  non-commercial  purposes. 
+
++  Refrainfivm  automated  querying  Do  nol  send  automated  queries  of  any  sort  to  Google's  system:  If  you  are  conducting  research  on  machine 
+translation,  optical  character  recognition  or  other  áreas  where  access  to  a  laige  amount  of  text  is  helpful,  picase  contact  us.  We  encouragc  the 
+use  of  public  domain  materials  for  these  purposes  and  may  be  able  to  help. 
+
++  Maintain  attributionTht  GoogXt  "watermark"  you  see  on  each  file  is essential  for  informingpcoplcabout  this  projcct  and  hclping  them  find 
+additional  materials  through  Google  Book  Search.  Please  do  not  remove  it. 
+
++  Keep  it  legal  Whatever  your  use,  remember  that  you  are  lesponsible  for  ensuring  that  what  you  are  doing  is  legal.  Do  not  assume  that  just 
+because  we  believe  a  book  is  in  the  public  domain  for  users  in  the  United  States,  that  the  work  is  also  in  the  public  domain  for  users  in  other 
+countries.  Whether  a  book  is  still  in  copyright  varies  from  country  to  country,  and  we  can'l  offer  guidance  on  whether  any  specific  use  of 
+any  specific  book  is  allowed.  Please  do  not  assume  that  a  book's  appearance  in  Google  Book  Search  means  it  can  be  used  in  any  manner 
+anywhere  in  the  world.  Copyright  infringement  liabili^  can  be  quite  severe. 
+
+About  Google  Book  Search 
+
+Google's  mission  is  to  organizc  the  world's  information  and  to  make  it  univcrsally  accessible  and  uscful.   Google  Book  Search  hclps  rcadcrs 
+discover  the  world's  books  while  hclping  authors  and  publishers  rcach  ncw  audicnccs.  You  can  search  through  the  full  icxi  of  this  book  on  the  web 
+
+at|http: //books.  google  .com/l 
+
+
+Google 
+
+
+Acerca  de  este  libro 
+
+Esta  es  una  copia  digital  de  un  libro  que,  durante  generaciones,  se  ha  conservado  en  las  estanterías  de  una  biblioteca,  hasta  que  Google  ha  decidido 
+
+cscancarlo  como  parte  de  un  proyecto  que  pretende  que  sea  posible  descubrir  en  línea  libros  de  todo  el  mundo. 
+
+Ha  sobrevivido  tantos  años  como  para  que  los  derechos  de  autor  hayan  expirado  y  el  libro  pase  a  ser  de  dominio  público.  El  que  un  libro  sea  de 
+
+dominio  público  significa  que  nunca  ha  estado  protegido  por  derechos  de  autor,  o  bien  que  el  período  legal  de  estos  derechos  ya  ha  expirado.  Es 
+
+posible  que  una  misma  obra  sea  de  dominio  público  en  unos  países  y,  sin  embaigo,  no  lo  sea  en  otros.  Los  libros  de  dominio  público  son  nuestras 
+
+puertas  hacia  el  pasado,  suponen  un  patrimonio  histórico,  cultural  y  de  conocimientos  que,  a  menudo,  resulta  difícil  de  descubrir. 
+
+Todas  las  anotaciones,  marcas  y  otras  señales  en  los  márgenes  que  estén  presentes  en  el  volumen  original  aparecerán  también  en  este  archivo  como 
+
+tesümonio  del  laigo  viaje  que  el  libro  ha  recorrido  desde  el  editor  hasta  la  biblioteca  y,  finalmente,  hasta  usted. 
+
+Normas  de  uso 
+
+Google  se  enorgullece  de  poder  colaborar  con  distintas  bibliotecas  para  digitalizar  los  materiales  de  dominio  público  a  fin  de  hacerlos  accesibles 
+a  todo  el  mundo.  Los  libros  de  dominio  público  son  patrimonio  de  todos,  nosotros  somos  sus  humildes  guardianes.  No  obstante,  se  trata  de  un 
+trabajo  caro.  Por  este  motivo,  y  para  poder  ofrecer  este  recurso,  hemos  tomado  medidas  para  evitar  que  se  produzca  un  abuso  por  parte  de  terceros 
+con  fines  comerciales,  y  hemos  incluido  restricciones  técnicas  sobre  las  solicitudes  automatizadas. 
+Asimismo,  le  pedimos  que: 
+
++  Haga  un  uso  exclusivamente  no  comercial  de  estos  archivos  Hemos  diseñado  la  Búsqueda  de  libros  de  Google  para  el  uso  de  particulares: 
+como  tal,  le  pedimos  que  utilice  estos  archivos  con  fines  personales,  y  no  comerciales. 
+
++  No  envíe  solicitudes  automatizadas  Por  favor,  no  envíe  solicitudes  automatizadas  de  ningún  tipo  al  sistema  de  Google.  Si  está  llevando  a 
+cabo  una  investigación  sobre  traducción  automática,  reconocimiento  óptico  de  caracteres  u  otros  campos  para  los  que  resulte  útil  disfrutar 
+de  acceso  a  una  gran  cantidad  de  texto,  por  favor,  envíenos  un  mensaje.  Fomentamos  el  uso  de  materiales  de  dominio  público  con  estos 
+propósitos  y  seguro  que  podremos  ayudarle. 
+
++  Conserve  la  atribución  La  filigrana  de  Google  que  verá  en  todos  los  archivos  es  fundamental  para  informar  a  los  usuarios  sobre  este  proyecto 
+y  ayudarles  a  encontrar  materiales  adicionales  en  la  Búsqueda  de  libros  de  Google.  Por  favor,  no  la  elimine. 
+
++  Manténgase  siempre  dentro  de  la  legalidad  Sea  cual  sea  el  uso  que  haga  de  estos  materiales,  recuerde  que  es  responsable  de  asegurarse  de 
+que  todo  lo  que  hace  es  legal.  No  dé  por  sentado  que,  por  el  hecho  de  que  una  obra  se  considere  de  dominio  público  para  los  usuarios  de 
+los  Estados  Unidos,  lo  será  también  para  los  usuarios  de  otros  países.  La  l^islación  sobre  derechos  de  autor  varía  de  un  país  a  otro,  y  no 
+podemos  facilitar  información  sobre  si  está  permitido  un  uso  específico  de  algún  libro.  Por  favor,  no  suponga  que  la  aparición  de  un  libro  en 
+nuestro  programa  significa  que  se  puede  utilizar  de  igual  manera  en  todo  el  mundo.  La  responsabilidad  ante  la  infracción  de  los  derechos  de 
+autor  puede  ser  muy  grave. 
+
+Acerca  de  la  Búsqueda  de  libros  de  Google 
+
+
+El  objetivo  de  Google  consiste  en  organizar  información  procedente  de  todo  el  mundo  y  hacerla  accesible  y  útil  de  forma  universal.  El  programa  de 
+Búsqueda  de  libros  de  Google  ayuda  a  los  lectores  a  descubrir  los  libros  de  todo  el  mundo  a  la  vez  que  ayuda  a  autores  y  editores  a  llegar  a  nuevas 
+audiencias.  Podrá  realizar  búsquedas  en  el  texto  completo  de  este  libro  en  la  web,  en  la  página|http :  /  /books  .  google  .  com| 
+
+
+J^.^J^J'  /^ 
+
+
+EJEB€I€IO  DE  PERFECCIÓN 
+
+
+VIRTUDES  CRISTIANAS 
+
+
+PARTE  II 
+
+
+Varios  Preladas  de  Sspaña  hofi  concedido  2400  dios  dfi  indulgencia  á 
+todos  los  que  leyeren  ú  oyeren  leer  un  capitulo  ó  página  de  cualquiera 
+de  las  publicaciones  de  la  Libbebía  religiosa. 
+
+
+EJERCICIO  DE  PERFECCIÓN 
+
+¥mTIIDES  CRISTIANAS. 
+
+su  ACTOR 
+
+EL  T.  PADRE  ALONSO  RODRIODEB, 
+
+BE  LA  GOHFATÍÍA  OE  lESlJS,  NATDRAL  DE  TALLADOLID. 
+
+PARTE  SEeVNDA. 
+
+DE  VARIOS  MEDIOS  PARA  ALCANZAR  LA  VIRTUD  Y  PERFECCIÓN. ' 
+
+
+Nuera  imprerion. 
+
+
+BARCELONA.— 1861. 
+
+LIBBERÍA  BEUGIOSA.— IMPRENTA.  DE  PABLO  BtEBA, 
+CAILB  DIN  BOMiMim,  ittM.  84  T  96. 
+
+
+UNIVER61TY 
+18  DEC  1990 
+
+OF  OXFOBD 
+
+
+AL  LECTOR. 
+
+
+>>•>>■ 
+
+
+Aunque  mi  principal  intento  en  esta  obra  fue  servir  á  los  religiosos  ; 
+pero  con  todo  eso  va  dispuesta  de  tal  manera ,  que  será  de  mucho  pro- 
+vecho para  todo  género  de  gente  que  trata  de  virtud ,  como  dijipaos  en 
+la  primera  parte.  Y  especialmente  esta  segunda  es  muy  acomodada  pa- 
+ra los  seglares  que  desean  de  veras  servir  á  Dios ,  porque ,  si  bien  se 
+considera,  los  tales  al  principio  como  buenos  labradores  han  de  rom- 
+per y  arar  la  tierra  de  su  corazón  con  la  mortificación  de  sus  pasiones 
+y  apetitos  desordenados ,  refrenando  en  particular  la  lengua  y  los  de- 
+más sentidos,  humillándose  delante  de  Dios  para  conseguir  el  fruto  de- 
+seado de  la  buena  semilla  que  en  ella  se  sembrare  de  buenas  obras.  T 
+asi  tratamos  en  los  tres  primeros  tratados  de  la  mortificación ,  modes- 
+tia, silencio  y  humildad,  que  son  las  virtudes  en  que  mas  se  debe  ejer- 
+citar un  cristiano  desde  el  principio  de  su  conversión.  Y  porque  en  apli- 
+cándonos al  servicio  de  Nuestro  Señor,  es  consejo  del  Espíritu  Santo 
+que  vivamos  con  temor  y  nos  preparemos  para  resistir  á  las  tentacio- 
+nes, decimos  en  el  cuarto  tratado  los  bienes  y  provechos  que  de  ellas 
+se  siguen,  y  damos  medios  para  vencerlas ;  y  en  el  quinto  y  sexto  ex- 
+plicamos algunos  impedimentos  y  estorbos  que  suelen  recrecerse  á  los 
+siervos  de  Dios ;  y  declararemos  de  cuánta  importancia  sea  el  andar 
+alentados ,  contentos  y  alegres  en  el  camino  de  la  virtud ;  efectos  ad- 
+mirables que  redundan  en  el  alma  del  que  conoce  el  tesoro  y  bienes 
+grandes  que  tenemos  en  Cristo  nuestro  Redentor  y  en  su  sagrada  pa- 
+sión, de  lo  cual  decimos  en  el  séptimo  tratado,  donde  se  pone  el  modo 
+que  habemos  de  tener  en  la  meditación  de  estos  soberanos  misterios,  y 
+el  fruto  que  habemos  de  sacar  de  ellos ;  y  al  fin ,  por  remate  de  esta  se- 
+gunda parte ,  se  enseña  cómo  nos  debeinos  preparar  para  recibir  el  san- 
+tísimo sacramento  de  la  Comunión ,  y  cómo  nos  habemos  de  aprovechar 
+de  ella.  Todo  lo  cual  se  trata  muy  prácticamente,  para  que  cada  uno, 
+
+
+VI  AL  LECTOR. 
+
+según  su  estado,  lo  pueda  mejor  ejercitar  y  poner  por  obra,  que  es  lo 
+que  principalmente  pretendemos  en  este  libro.  Reciba,  pues,  el  cris- 
+tiano lector  este  pequeño  trabajo ,  con  el  cual ,  y  con  un  buen  deseo  fa- 
+vorecido de  Dios,  alcanzará  victorias  de  sus  pasiones,  recato  en  sus 
+palabras ,  modestia  en  sus  acciones ,  consuelo  y  remedio  en  sus  tenta- 
+ciones ,  riqueza  grande  en  Jesucristo ,  devoción  en  su  recogimiento ,  y 
+grande  fruto  en  su  alma. 
+
+Alonso  Rodríguez. 
+
+
+EJERGI€IO  DE  PERFECCIÓN 
+
+
+VIRTUDES  CRISTIANAS. 
+
+
+«4i 
+
+
+PARTE  mmu. 
+
+
+TMATADO  PltlMBBO. 
+
+DE  LA  MORTIFICACIÓN. 
+
+
+CAPÍTULO  I. 
+
+Qm  es  iMnester  j%mtañr  la  moriijl^ 
+eaeion  can  la  oración,  y  que  estas 
+dos  cosas  se  han  de ayuda/r  launa 
+á  la  otra. 
+
+• 
+Bona  est  oratio  cum  jejit/nio, 
+Tob.  xn,  f'.  8  :  Bueno  es  juntar  la 
+oración  con  el  ayuno ,  dijo  el  &n- 
+Spel  Bafael  á  Tobías ,  cuando  se  le 
+descubrió.  Por  nombre  de  ayuno 
+entienden  comunmente  los  Santos 
+todo  género  de  penitencias  y  mor- 
+tificación de  la  carne.  Estas  dos 
+cosas  y  mortificación  y  oración ,  son 
+dos  medios  de  los  mas  principales 
+que  tenemos  para  nuestro  aprove- 
+ehamientOy  los  cuales  couTiene  que 
+anden  juntos  y  acompafiados  el  uno 
+con  el  otro.  El  bienaTenturado  san 
+Bernardo  ( 1 )  sobre  aquellas  palabras 
+de  los  Cantares :  Qfua  estista,qum  as- 
+
+(1)   Bemard.  serm.  59  ex  parvls;  Can- 
+tic.  III ,  6. 
+
+
+eenditper  deseríum  sicut  wrg%laf¥r 
+mi  ex  aromatidusmyrrha,  ettkurisf 
+¿Quién  es  esta  que  sube  por  el  de- 
+sierto, como  un  pebete ,  compuesto 
+de  diversas  especies  aromáticas ,  de 
+mirra  é  incienso,  que  va  echando 
+grrande  olor  de  si?  dice  que  estas 
+dos  cosas,  la  mirra  y  el  incienso,  por 
+las  cuales  son  significadas  la  mor- 
+tificación y  la  oración,  nos  han  de 
+acompañar  siempre ,  y  nos  han  de 
+hacer  subir  &  lo  alto  de  la  perféo* 
+cion,  y  dar  buen  olor  de  nosotros  á 
+Dios ,  y  que  la  una  sin  la  otra  po- 
+co ó  nada  aprovecha  ;  porque  si 
+uno  trata  de  mortificar  la  carne ,  y 
+no  trata  de  oración ,  será  soberbio, 
+y  á  ese  se  le  podrá  muy  bien  decir 
+aquello  del  Profeta ,  Psalm.  XLrx, 
+1?.  13  :  NwnfMid  manducabo  carnes 
+tawforwn,  aut  sanffwinem  Aircorum 
+potabof  No  agradan  á  Dios  esos  sa- 
+crificios de  carne  y  sangre  á  solas.  T 
+si  uno  se  diere  á  la  oración ,  y  se  ol- 
+vidare de  la  mortificación,  oirá  lo 
+
+
+TRATADO  PRIMERO,  CAP.   I. 
+
+
+que  dice  Jesucristo  en  el  Evange- 
+lio :  Quid  autem  vocatis  me.  Domi- 
+ne, Domine,  etnonfacitisque  éicoí 
+Luc.  VI,  V.  46.  Y  aquello  del  Sabio : 
+Q,ui  decUnat  awres  suas,  ne  audiat 
+legem,  oratio  ejus  erit  ewicrabiUs. 
+Prov.  XXVIII,  V.  9.  ¿Para  qué  me  lla- 
+máis con  la  oración.  Señor,  Señor,  y 
+no  hacéis  lo  que  os  digo  ?  No  agrada- 
+rá á  Dios  vuestra  oración,  si  no  po- 
+néis por  obra  su  voluntad.  San 
+Agustín  (1)  dice,  que  así  como  en 
+el  templo  que  edificó  Salomón  hizo 
+dos  altares ,  uno  allá  fuera  donde  se 
+mataban  los  animales  que  se  hablan 
+de  sacrificar,  otro  dentro  el  Sancta 
+Sanctorum ,  donde  se  ofrecía  incien- 
+so, compuesto  de  diversas  especies 
+aromáticas ;  así  también  ha  de  ha- 
+ber en  nosotros  dos  altares,  uno 
+allá  dentro  en  el  corazón,  donde 
+se  ofrezca  el  incienso  de  la  oración, 
+conforme  aquello  de  san  Mateo :  Tu 
+mttem  cum  ora/veris,  intr^i  i/n  cuMci^ 
+Ivm  tuum,  et  clauso  ostio  ora  P<¡r- 
+trem  tw/rn  in  ab^condito,  Matth.  vi, 
+V.  6 ;  otro  acá  fuera  en  el  cuerpo, 
+que  ha  de  ser  mortificación :  de  ma^ 
+ñera  que  siempre  han  de  andar  jun- 
+tas y  hermanadas  estas  dos  cosas,  y 
+la  una  ha  de  ayudar  á  la  otra,  por- 
+que la  mortificación  es  disposición 
+necesaria  para  la  oración ,  y  la  orar 
+clon  es  medio  para  alcanzar  la  per- 
+fecta mortificación. 
+
+Cuanto  á  lo  primeroi  que  la  mor- 
+tificación sea  disposición  y  medio 
+necesario  para  la  oración ,  todos  los 
+Santos  y  maestros  de  la  vida  es- 
+
+• 
+
+(1)  Atierust.  8erm.2e6<leteinp. 
+
+
+piritual  lo  enseñan,  y  dicen  que 
+asi  como  en  un  pergamino  no  se 
+puede  escribir  si  no  está  muy  bien 
+raido  y  quitada  la  carne ,  así  'Si 
+nuestra  ánima  no  está  desarraiga- 
+da y  apartada  de  las  aficiones  que 
+nacen  de  la  carne,  no  está  dispuesta 
+para  que  el  Señor  escriba  é  impri- 
+ma en  ella  su  sabiduría  y  dones  di- 
+vinos. Quem  docebiú  sdentiam?  Et 
+quem  intelligere  faciet  auditumf 
+Áblactatos  á  lacte,  avulsos  ab  uberi- 
+tui :  ¿Á  quién  enseñará  Dios  su  sa- 
+bidiiria,  dice  el  profeta  Isaías ,  capí- 
+tulo xxviii,  t?.  9,  y  á  quién  dará  oí- 
+dos y  entendimiento  para  entender 
+sus  misterios  ?  Á  los  destetados  de  la 
+leche ,  y  á  los  apartados  de  los  pe- 
+chos .:  quiere  decir,  á  los  que  por  su 
+amor  se  apartaren  y  desterraren  de 
+los  regalos  y  placeres  del  mundo,  y 
+de  los  apetitos  y  deseos  de  la  carne. 
+Quiere  Dios  quietud  y  reposo  para 
+entrar  en  nuestro  corazón ,  y  que 
+haya  mucha  paz  y  sosiego  en  nues- 
+tra alma :  Fi/actus  est  inpaoe  locus 
+ejus.  Psalm.  lxxv,  t?.  3.  Esto  enten- 
+dieron aun  los  filósofos  gentiles;* 
+porque  todos  confiesan  que  nuestra 
+ánima  se  hace  sabía  cuando  está 
+quieta  y  sosegada ,  que  es  cuando 
+las  pasiones  y  apetitos  sensuales  es- 
+tán mortificados  y  quietos;  porque 
+en  este  tiempo  no  hay  pasiones  ve- 
+hementes, que  con  sus  desordena- 
+dos movimientos  perturben  la  paz 
+del  ánimo  y  cieguen  los  ojos  de  la 
+razón ,  como  lo  hacen  las  pasiones 
+cuando  están  alteradas ,  que  eso  es 
+propio  de  la  pasión,  cegar  la  razón, 
+y  disminuir  la  libertad  de  nuestro 
+
+
+DB  LA  MORTIFICACIÓN. 
+
+
+albedrio,  como  se  ve  en  un  hombre 
+airado,  que  la  ira  parece  que  le  ha- 
+ce perder  el  juicio,  y  parece  furioso 
+y  frenético.  8i  le  preguntáis  cómo 
+dijisteis  ó  hicisteis  aquello,  res- 
+ponde :  no  estaba  en  mi.  Pero  cuan- 
+do las  pasiones  est&n  mortificadas  y 
+sosegadas ,  el  entendimiento  queda 
+claro  para  conocer  lo  bueno,  y  la 
+voluntad  libre  para  abrazarlo,  y  de 
+esta  manera  viene  el  hombre  &  ha-r 
+cerse  sabio  y  virtuoso.  Pues  esta  paz 
+y  quietud  quiere  también  Dios  nues- 
+tro Seik)r  para  reposar  en  el  alma,  é 
+infundir  en  ella  su  sabiduría  y  do- 
+nes divinos ,  y  el  medio  para  alcan- 
+zar esta  pa¿  es  la  mortificación  de 
+nuestras  pasiones  y  apetitos  desor- 
+denados, y  así  la  llama  Isaías  fruto 
+7  efecto  de  la  justicia :  Bt  erit  opus 
+jusHtia  pax.  Isai.  xxxn,  v.  1?. 
+
+Declara  esto  muy  bien  san  Agus- 
+tín, sobre  aquello  del  Profeta,  Psal- 
+moLxxxrv,  i?.  IL:  JustUia,  etpax 
+osciüatm  sfmt;  dice :  Fac  justitiam, 
+et  kahébis  pacem,  %t  oseulentur  se 
+JMsHtía,  etpax.  Sinonamawrís  jus- 
+titiam, pacem  non  haibebis,  qma  dua 
+(micm  suntfustitía,  etpax,  ipsa  se 
+osculantur :  si  amicamjustitiain  non 
+amoíieris,  non  te  amabit  ipsa  pax, 
+neeveiUetad  te :  Tú  quieres  la  paz,  y 
+no  haces  justicia :  haz  justicia,  y  ha* 
+liarás  la  paz ,  porque  están  unidas 
+y  abrazadas  entre  si  estas  dos  cosas, 
+que  no  sabe  andar  la  una  sin  la  otra : 
+y  asi,  si  no  amares  la  justicia ,  no  te 
+amará  á  tí^  la  paz,  ni  vendrá  á  tí.  Con 
+la  guerra  se  alcanza  la  paz ,  y  si  no 
+queréis  tener  guerra  con  vos,  mortí- 
+fici&doos,  contradiciéndoos  y  ven- 
+
+
+ciéndoos, no  alcanzaréis  esa  paz 
+tan  necesaria  para  la  oración  (1). 
+^¿  Quién  mas  te  impide  y  enoja,  di- 
+ce aquel  Santo,  que  la  afición  de  tu 
+corazón  no  mortificada?)»  Esas  pa- 
+siones ,  esos  apetitos  é  inclinaciones 
+malas  que  tenéis ,  os  desasosiegan, 
+y  no  os  dejan  entrar  en  la  oración ; 
+eso  es  lo  que  os  inquieta  en  ella,  y 
+lo  que  hace  tanto  ruido  y  estruen- 
+do en  vuestra  ánima,  que  os  dispier- 
+ta  de  ese  dulce  sueño,  ó  por  mejor 
+decir,  no  os  deja  entrar  ni  reposar 
+en  él.  Cuando  uno  ha  cenado  dema- 
+siado no  puede  dormir  ni  sosegar 
+de  noche,  porque  aquellas  crudezas 
+del  estómago,  y  aquellos  vapores 
+gruesos  que  se  levantan ,  le  inquie- 
+tan de  tal  manera,  que  le  hacen  es- 
+tar toda  la  noche  dando  vuelcos  de 
+una  parte  á  otra  sin  poder  sosegar. 
+Eso  mismo  acontece  en  la  oración, 
+tenemos  muy  pesado  y  cargado  el 
+corazón ;  porque  el  amor  propio  des- 
+ordenado, la  afición  de  cumplir 
+nuestros  apetitos,  el  deseo  de  ser 
+tenidos  y  estimados,  la  ^na  grande 
+que  tenemos  de  que  se  cumpla  nues- 
+tra voluntad,  embarazan  tanto  el  co- 
+razón, y  levantan  tantos  vapores, 
+y  producen  tantas  y  tales  figuras  y 
+representaciones ,  que  no  nos  dejan 
+recoger  ni  tener  el  corazón  fijo  en 
+Dios.  De  esta  manera  declaran  aque- 
+llo que  dijo  Cristo  nuestro  Reden- 
+tor en  el  Evangelio  :  Attendite  au- 
+tem  wbis ,  ne  forte  grwoentwr  corda 
+vestra  in  crápula,  et  eirietate,  et 
+cutís  hujusfnte.  Luc.  xxi,t^.  34.  Que 
+
+(.1 )   Thom.  de  Kemp.  11b.  1  de  eont^ 
+mundl ,  cap.  8.  w^ 
+
+
+w^^^C\ 
+
+
+TRATADO  PRIMERO  y  CAP.   I. 
+
+
+se  entienda,  no  solamente  de  la  em- 
+briagfuez  del  vino,  sino  de  las  demás 
+cosas  del  mundo ,  conforme  á  aque- 
+llo del  profeta  Isaías ,  li,  i?.  21 ;  Au- 
+di  hoc  pauperculdj  et  ebria  non  á  í>ir- 
+no  :  Oye ,  embriagfada ,  y  no  de  vi- 
+no. Del  corazón  inmortificado  sale 
+una  niebla  oscura,  que  impide  y 
+quita  lapresenciadel  Señorón  nues- 
+tra alma ;  y  eso  es  lo  que  dice  el 
+apóstol  san  Pablo :  Animalis  autem 
+homo  nonpercipit  ea  qua  suntspirir- 
+tus  Dei.  I  ad  Cor.  ii,  i?.  14.  El  hom- 
+bre animal  no  percibe  ni  entiende 
+las  cosas  del  espíritu  de  Dios ;  por- 
+que son  muy  delicadas ,  y  él  está 
+muy  material  y  muy  grosero,  y  ha 
+menester  desbastarse  y  adelgazar- 
+se con  la  mortificación. 
+
+De  aquí  se  entenderá  la  solución 
+de  una  duda  principal :  ¿qué  es  la 
+causa,  que  siendo  la  oración  por 
+una  parte  tan  suave  y  gustosa,  por- 
+que orar  es  conversar  y  tratar  con 
+Dios ,  cuya  conversación  y  trato  no 
+trae  consigo  amargura  ni  enfado 
+alguno,  sino  grande  gozo  y  ale- 
+gría :  Non  enim  hábet  amoHtudinem 
+conversatio  illius,  nec  tmdivm  con-- 
+mctus  illius,  sed  laHtíam,,  etgau- 
+dium,  Sap.  viii,.t?.  16;  y  siéndonos 
+por  otra  parte  tan  provechosa  y  ne- 
+cesaria, con  todo  eso  se  nos  hace  tan 
+dificultosa,  y  vamos  con  tanta  pesa- 
+dumbre &  ella ,  y  hay  tan  pocos  da* 
+dos  &  la  oración  ¥  Dice  san  Buenaven- 
+tura (1) :  Quasi  ligaH  catuli  ad  sti- 
+pitem,  renitenti  animo  cogitar  esse 
+in  dioinis :  Hay  algunos  que  están 
+
+(1)   Bonav.  Ub.  1  de  profect.  ReU^oso- 
+rum  y  cap.  16. 
+
+
+en  la  oración  y  ejercicios  espiritua- 
+l,es  como  por  fuerza ,  como  los  ca- 
+chorros que  est&n  atados  á  la  estaca. 
+La  causa  de  esto  es  la  que  vamos  di- 
+ciendo. La  oración  de  suyo  no -es  di- 
+ficultosa ;  pero  eslo  y  mucho  la  mor- 
+tificación ,  que  es  la  disposición  ne- 
+cesaria para  ella :  y  porque  no  tene- 
+mos esta  disposición,  por  eso  se  nos 
+hace  tan  pesada  y  dificultosa  la  ora- 
+ción ;  como  vemos  acá  en  lo  natu- 
+ral ,  que  la.  dificultad  no  está  en  in- 
+troducir la  forma,  sino  en  disponer 
+el  sujeto  para  ella.  Sino,  miradlo 
+en  un  leño  verde,  la  obra  que  pone 
+el  fuego  para  quitarle  aquel  verdor, 
+la  humareda  que  se  levanta,  qué  de 
+tiempoesmenester  paradisponerle ; 
+pero  dispuesto,  en  un  instante  se  en- 
+tra el  fuego  como  en  su  casa,  sin 
+ninguna  dificultad.  Asi  es  en  nues- 
+tro propósito ;  la  dificultad  está  en 
+quitar  el  verdor  de  nuestras  pasio- 
+nes ,  en  mortificar  nuestros  apetitos 
+desordenados ,  en  desarraigamos  y 
+desaficionarnos  de  las  cosas  de  la 
+tierra ;  que  esto  hecho,  con  grande 
+facilidad  y  ligereza  se  irá  el  ¿nímo 
+&  Dios ,  y  gustará  de  tratar  y  con- 
+versar con  él.  Cada  uno  gusta  de 
+conversar  y  tratar  con  sus  semejan- 
+tes, y  asi  el  hombre  mortificado, 
+como  ya  se  ha  espiritualizado  y  he- 
+cho semejante  á  Dios  con  la  morti- 
+ficación ,  gusta  de  conversar  y  tra- 
+tar con  Dios,  y  Dios  también  gusta 
+de  conversar  y  tratar  con  él :  Deli- 
+cia  mea  esse  cum  Jlliís  Aominum. 
+Prov.  vm,  f?.  31.  Pero  cuando  uno  es- 
+tá lleno  de  pasiones  y  apetitos  des- 
+ordenados, y  tira  de  él  la  honrilla, 
+
+
+DB  LA  MOBTIFICACION. 
+
+
+la  aficioncillay  el  gusto ,  el  entrete- 
+nimiento j  el  regalo  y  ese  tal  siente 
+mucha  dificultad  en  tratar  y  con- 
+Tersar  con  Dios,  porque  le  es  muy 
+desemejante  en  la  condición,  y  gus- 
+ta de  tratar  con  sus  semejantes  de 
+cosas  terrenas  y  bajas :  Facii  sunt 
+ühmnaiües,  sieuú  ea  qw  dilewe- 
+rmt.  Osee,  ix ,  v.  10. 
+
+Decía  uno  de  aquellos  santos  Pa^ 
+dres :  asi  como  cuando  est&  turbia 
+el  agua  es  imposible  que  uno  vea 
+sa  rostro  en  ella  ni  otra  cosa  algu- 
+na ;  asi  si  no  está  el  corazón  purga- 
+do y  purificado  de  las  aficiones  de 
+la  tierra ,  que  le  turban  é  inquie- 
+tan, y  sosegado  de  vanos  é  imper- 
+tinentes cuidados,  no  podrá  ver  en 
+la  oración  el  rostro  de  Dios,  niel  Se- 
+ñor se  le  descubrirá :  Beaü  mundo 
+cwrde,  quaniam  ipsi  Deumvidehenú. 
+Matth.  V,  ü.  8.  Bienaventurados  los 
+limpios  de  corazón,  porque  ellos 
+verán  áDios.  Laoracion.es  una  vis- 
+ta espiritual  de  los  misterios  y  obras 
+divinas;  y  asi  como  para  ver  bien 
+con  los  ojos  del  cuerpo  es  menester 
+tenerlos  limpios  y  claros ,  así  para 
+ver  bien  las  obras  de  Dios  con  los 
+ojos  del  alma  es  menester  tener 
+limpio  el  corazón.  Dice  san  Agus- 
+tin  sobre  estas  palabras  ( 1 ) ,  Deum 
+uniere  vis  í  Prws  ergo  cogita  de 
+cordemundandOfetqmdqmdiüvi- 
+d^s,  quod  Deo  displicet,  tolle.  Si  que- 
+réis ver  y  contemplar  á  Dios ,  tra- 
+tad primero  de  limpiar  el  corazón, 
+7  quitar  del  todo  lo  que  le  desagra- 
+da. El  abad  Isaac  ^  como  refiere  Ga- 
+
+f l)  An^st.  serm.  3 de  Ascens.  Dominl, 
+W  est  175  de  tempere. 
+
+
+siano  ( 1 ) ,  declaraba  esto  con  una 
+comparación :  decia,  que  era  en  es- 
+to nuestra  ánima  como  una  pluma 
+muy  liviana ,  la  cual  si  no  está  mo- 
+jada, ni  pegada  con  otra  cosa,  sino 
+pura  y  limpia  de  toda  viscosidad, 
+con  cualquier  aire,  por  pequefio 
+que  sea ,  luego  se  levanta  de  la  tier- 
+ra y  sube  á  lo  alto,  y  anda  volan- 
+do y  revoloteando  por  el  aire ;  pe- 
+ro si  está  mojada ,  ó  tiene  pegada 
+alguna  viscosidad ,  aquel  peso  no 
+la  deja  levantar  ni  subir  á  lo  alto, 
+sino  antes  la  tiene  soterrada  y  hun- 
+dida en  el  cieno :  asi  nuestra  áni- 
+ma, si  está  pura  y  limpia,  luego  se 
+levanta  y  sube  á  Dios  con  la  ma- 
+rea suave  y  ligera  de  la  considera- 
+ción y  meditación ;  pero  si  está  pe- 
+gada y  aficionada  á  las  cosas  de  la 
+tierra,  y  cargada  con  pasiones  y 
+apetitos  desordenados,  esos  la  agra- 
+van y  tienen  tan  oprimida ,  que  no 
+la  dejan  levantar  á  las  cosas  del 
+cielo ,  ni  tener  bien  oración.  Decia 
+el  santo  abad  Nilo  (2) :  si  á  Moisés 
+se  le  prohibió  llegar  á  la  zarza  has- 
+ta que  se  descalzase  los  zapatos, 
+¿cómo  queréis  vos  llegar  á  ver  á 
+Dios ,  y  á  tratar  y  conversar  con  él, 
+lleno  de  pasiones  y  aficiones  de  co- 
+sas muertas  ? 
+
+En  el  cuarto  libro  de  los  Reyes 
+tenemos  un  ejemplo ,  que  declara 
+bien  esta  paz  y  sosiego  que  habe- 
+mos  de  tener  de  nuestros  afectos  y 
+pasiones,  para  entrar  en  la  oración 
+y  tratar  con  Dios.  Cuenta  la  sagra- 
+
+( 1 )  Cassian ,  coUat.  9 ,  cap.  4  Abb,  Isaac. 
+( a )    Nilus  Abb.  et  martyr.  de  orat.  cap.  3 
+In  Biblloth.  sanct.  Patr.  tom.  8. 
+
+
+6 
+
+
+TRATADO  PBIMBBOy  CAP.  I. 
+
+
+da  Escritura  (1),  que  yendo  el  rey 
+délsraelJoram,  y Josafat  rey  de 
+Judi  f  y  el  rey  de  Edom ,  &  pelear 
+contra  el  rey  de  Moab,  caminan- 
+do por  el  desierto  les  faltó  el  agrua, 
+y  perecía  de  sed  todo  el  ejército. 
+Fueron  &  consultar  al  profetaEliseo, 
+y  dicele  el  rey  de  Israel,  que  era  ma- 
+lo é  idólatra:  ¿Qué  es  esto?  ¿Cómo 
+nos  ha  juntado  aqui  Dios  á  tres  re- 
+yes para  entregramos  &  los  moabi- 
+tas  ¥  Respondió  Elíseo :  Qicid  mihi, 
+eú  tíM  esúf  Vade  ad  propheias  pa- 
+tris  tui  et  matris  iva :  vvoit  Domi- 
+nus  ewercitmím ,  in  cujus  conspeciu 
+sto,  quodsinaniDultumJosa^hatB^ 
+gis  JíuUseruibescerem,  non  attendiS" 
+semqmdemte,nec  respexissem;nunc 
+auUm  addudte  mihipsaltem.  Le  re- 
+prendió con  un  celo  y  coraje  san- 
+to ,  dándole  en  rostro  con  sus  pe- 
+cados é  idolatrías ;  pero  al  fin ,  por 
+respeto  del  rey  Josafat,  que  era 
+bueno  y  santo ,  quísoles  declarar 
+las  mercedes  que  el  Señor  les  habia 
+de  hacer  en  aquella  jornada ,  dán- 
+doles luego  abundancia  de  agua,  y 
+después  victoria  de  sus  enemigos. 
+Empero  porque  cOn  aquel  coraje  y 
+celo,  aunque  santo,  se  había  desaso- 
+segado y  turbado  algo ,  para  quie- 
+tarse y  sosegarse ,  y  así  recibir  la 
+respuesta  de  Dios ,  manda  que  le 
+traigan  un  músico ,  y  venido ,  quie- 
+to y  sosegado  con  la  música ,  co- 
+mienza á  decir  las  maravillas  que  el 
+Señor  habia  de  obrar  con  ella.  Pues 
+si  de  una  turbación  buena  y  santa 
+fue  menester  que  el  que  era  santo  se 
+quietase  y  sosegase  para  tratar  con 
+
+(1}   IV  Reg.  111 ,  13-15. 
+
+
+Dios,  y  recibir  su  respuesta;  ¿qué 
+será  de  la  turbación  y  desasosiegue 
+que  no  es  santo  ni  bueno ,  sino  im- 
+perfecto y  malof 
+
+Cuanto  á  lo  seg^undo,  que  la. 
+oración  sea  medio  para  alcanzar 
+la  mortificación ,  dijímoslo  larga- 
+mente tratando  de  la  oración  ( 1 ), 
+y  ese  es  el  fruto  que  habernos  de  sa- 
+car de  ella ;  y  la  oración  que  no  tie- 
+ne por  hermana  y  compañera  á  la 
+mortificación,  la  tienen  los  Santos 
+por  sospechosa :  y  con  razón ,  por- 
+que así  como  para  labrar  el  hierro 
+no  basta  ablandarle  con  el  calor  de 
+la  fragua ,  sino  acudimos  con  el  gol- 
+pe del  martillo ,  para  darle  la  figu- 
+ra que  queremos;   así  no  basta 
+ablandar  nuestro  corazón  con  el  ca- 
+lor de  la  oración  y  devoción ,  sino 
+acudimos  con  el  martillo  de  la  mor- 
+tificación ,  para  labrar  nuestra  áni- 
+ma, y  quitarle  lossiniestros  que  tie- 
+ne, y  figurar  en  ella  las  virtudes 
+que  ha  menester ;  y  para  eso  ha  de 
+ser  la  dulzura  de  la  oración ,  y  la 
+suavidad  del  amor  de  Dios ,  para 
+facilitar  el  trabajo  y  dificultad  que 
+hay  en  la  mortificación ,  y  animar- 
+nos y  esforzarnos  con  eso  á  negar 
+nuestra  voluntad ,  y  vencer  nuestra 
+mala  condición.  T  no  habemos  de 
+parar  en  la  oración  hasta  alcanzar 
+con  la  gracia  del  Señor  esta  perfecta 
+mortificación  de  nuestras  pasiones, 
+de  que  tanta  necesidad  tenemos,  y 
+que  los  Santos  y  toda  la  Escritura 
+divina  tanto  nOs  encomiendan. 
+
+San  Agustín,  c.  21,  t?.8,  sobre 
+aquello  del  Génesis:  Crevitigitur 
+
+( 1 )    Part.  1 ,  tract.  5. 
+
+
+DB  LA  ICOKTIFICACION* 
+
+
+ptefy  etailaeiatusest:/eciúgueAbrar 
+hangrande  canmmm  i%  die  áblac- 
+tatúmis  ejus:  GFeció  el  niño  Isaac,  y 
+destetáronle ,  é  hizo  Abrahan  un 
+grrande  convite  en  el  día  que  le  des- 
+tetaron ;  prégrunta,  ¿qué  es  la  causa 
+que  cuenta  la  sagrí^^  Escritura,  que 
+nació  el  niño  Isaac,  aquel  niño  tan 
+prometido  y  deseado,  en  el  cual  ha- 
+bían de  ser  benditas  todas  las  gen- 
+tes, y  no  se  hace  fiesta  en  su  naci- 
+miento ,  y  dice  que  le  circuncidan 
+al  octavo  día ,  que  era  como  ac&  el 
+día  del  bautismo  solemne ,  y  tam- 
+poco se  hace  fiesta,  y  después 
+cuando  le  destetan ,  cuando  ponen 
+acíbar  &  los  pechos  de  la  madre,  y 
+el  niño  llora  porque  le  quitan  la 
+leche ,  entonces  dice  que  hizo  fiesta 
+su  padre  y  un  banquete  muy  gran- 
+de? ¿Qué  quiere  decir  esto?  Dice  el 
+Santo ,  que  es  menester  que  lo  re- 
+firamos &  algún  sentido  espiritual, 
+para  poder  dar  la  solución ;  y  que 
+lo  que  nos  quiere  dar  á  entender  en 
+esto  el  Espíritu  Santo  es ,  que  en- 
+tonces ha  de  ser  la  fiesta  y  regocijo 
+espiritual,  cuando  uno  va  creciendo 
+yhaciéndose  varón  perfecto,  y  yano 
+es  de  aquellos  que  dice  el  Apóstol : 
+Tamquam  parvulis  in  Christo  loe 
+vobispotum  dedí,  non  escam.  I  ad 
+Cor.  III,  17. 1.  Como  á  niños  os  he 
+dado  leche ,  y  no  manjar  sólido.  T 
+aplic&ndolo  mas* &  nosotros,  lo  que 
+nos  quiere  decir  es ,  que  no  es  el 
+gozo  y  regocijó  de  la  Religión ,  ni 
+de  los  superiores,  que  son  nuestros 
+padres  espirituales ,  cuando  nacéis 
+^n  la  Religión  entrando  en  ella,  ni 
+cuando  al  cabo  del  noviciado  os  re- 
+
+
+ciben en  ella;  sino  cuando  ven  que 
+os  vais  destetando  y  dejando  de  ser 
+niño,  y  que  yano  gustáis  delosman- 
+jares  y  entretenimientos  de  los  ni- 
+ños ,  sino  que  sabéis  comer  pan  con 
+corteza,  y  os  pueden  tratar  como 
+&  hombre  espiritual  y  mortificado. 
+I^uera  de  esto  tiene  la  oración 
+otra  trabazón  y  hermandad  parti- 
+cular con  la  mortificación ,  que  no 
+solamente  es  medio  para  alcanzarla, 
+sino  ella  misma  en  sí  es  grande  mor^ 
+tificacion  de  la  carne.  Así  lo  dice  el 
+Espíritu  Santo  por  el  8&bio:  Vigilia 
+Aonestatis  tábefaciet  carnes,  Ec- 
+cli.  XXXI ,  t>.  1 ;  y  en  otra  parte :  Fre^ 
+quens  meditatioy  camis  aJUetio  est, 
+Eccli.  xn,  V.  12:  Las  vigilias  y  lafre- 
+cuente  meditación  y  consideración 
+maceran  y  amortiguan  la  carne. 
+T  esto  nos  da  también  á  entender  la 
+Escritura  divina  (1)  en  aquella  lu- 
+cha que  tuvo  el  patriarca  Jacob  con 
+el  Ángel  toda  la  noche ,  de  la  cual 
+dice  que  quedó  cojo.  Y  por  expe- 
+riencia vemos  que  los  que  se  dan 
+mucho  &  estos  ejercicios  mentales 
+andan  fiacos ,  descoloridos  y  enfer- 
+mos; porque  son  una  lima  sorda 
+que  debilita  y  amortigua  la  carne, 
+y  gasta  las  fuerzas  y  salud ;  y  así 
+por  todas  partes  ayuda  mucho  la 
+oración  para  la  mortificación. 
+
+•     CAPÍTULO  n. 
+
+Sn  qué  consiste  tamorHJlcacion,  y  de 
+la  necesidad  que  de  ella  tenemos. 
+
+Para  que  llevemos  esto  de  raíz, 
+es  menester  presuponei;  lo  primero, 
+
+(1)   Genes.  XXXI  t ,  16. 
+
+
+8 
+
+
+TRATADO  PBIME&Oy   CAP.  II. 
+
+
+que  en  nuestra  &nima  hay  dos 
+partes  principales  y  que  los  teólo- 
+gos llaman  porción  superior  y  por-* 
+cion  inferior :  por  otros  términos 
+mas  claros ,  razón  y  apetito  sensi- 
+tivo :  y  antes  del  pecado ,  en  aquel 
+dichoso  estado  de  la  inocencia  y 
+justicia  original  en  que  Dios  crió 
+al  hombre ,  esta  porción  inferior  es- 
+taba perfectamente  sujeta  á  la  supe- 
+rior ,  el  apetito  á  la  razón ,  como  co- 
+sa menos  noble  &  la  mas  noble ,  y 
+como  natural  siervo  á  su  señor :  jP^- 
+citDem  Aominem  rectam.  Eccles.  vii 
+V.  3.  No  crió  Dios  al  hombre  desor- 
+denado ,  como  ahora  estamos  :  en- 
+tonces,  sin  ninguna  dificultad  ni 
+contradicción ,  antes  con  mucha  fa- 
+cilidad y  suavidad,  obedecía  el  ape- 
+tito ¿  la  razón ,  y  se  iba  el  hombre 
+¿  amar  &  su  Criador ,  y  emplear  to- 
+do en  su  servicio,  sin  haber  cosa  que 
+le  impidiese  ni  estorbase.  Estaba 
+entonces  tan  sujeto  y  rendido  el 
+apetito  sensitivo  á  la  razón ,  que  no 
+se  podia  levantar  movimiento  ni 
+tentación  alguna  de  la  carne ,  sino 
+es  que  el  mismo  hombre  libremente 
+lo  quisiese.  No  fuéramos  entonces 
+tentados  de  ira,  ni  de  envidia ,  ni  de 
+gula,  ni  de  lujuria,  ni  de  otro  mal  de- 
+seo, sino  es  que  nosotros  por  nuestra 
+voluntad  le  quisiéramos  t^er.  Em- 
+pero por  el  pecado ,  como  la  razón 
+se  rebeló  contra  Dios,  se  rebeló 
+también  el  apetito  sensitivo  contra 
+la  razón :  Non  mim  quod  voló  bo- 
+num,  Ao€/acio;sedgnodnolomaimt, 
+hoc  agOy  ad  Rom.  vii,  t?.  19,  decia 
+el  apóstol  san  Pablo.  Contra  toda 
+vuestra  voluntad ,  aunque  os  pese. 
+
+
+se  levantarán  en  vuestro  apetito 
+sensitivo  movimientos  y  aficiones 
+contrarias.  T  mas ,  si  el  hombre  no 
+pecara,  el  cuerpo  estuviera  dispues- 
+to para  cualquier  obra  que  el  alma 
+quisiera  ejercitar,  que  no  sintiera 
+en  él  ningún  impedimento;  pero 
+ahora,  corpus,  quodcorrumpitur,  ag^ 
+gravat animam, Sap. rx^v.  15,  para 
+muchas  cosas ,  para  que  el  alma  se 
+siente  hábil  y  deseosa,  le  es  estor- 
+bo el  cuerpo :  á  la  manera  que  cuan- 
+do caminamos  en  una  bestia  de  mal 
+paso ,  y  nos  lleva  molidos ,  tropie- 
+za á  menudo ,  cánsase ,  y  á  veces  no 
+la  podemos  menear,  espántase  de  la 
+sombra,  échase  al  mejor  tiempo ;  tal 
+es  ahora  este  nuestro  cuerpo.  Ese 
+fue  el  castigo  y  justo  juicio  de  Dios, 
+dice  san  Agustín  (1) :  Hec  est  mim 
+ptjsna  inobedienti  homim  reddita  in 
+semetipso,  ut  ei  ticissim  non  obedia-^ 
+twr  ñeque  k  senteHpso :  Esta  es  la 
+pena  y  la  justicia  que  mandó  hacer 
+la  majestad  de  Dios  nuestro  Sefior 
+contra  el  hombre  desobediente,  que 
+pues  él  no  quiso  obedecer  á  su  Cria- 
+dor y  Señor ,  que  tampoco  le  obe- 
+dezca á  él  su  carne  y  apetito ,  sino 
+que  sienta  en  sí  una  continua  guer- 
+ra y  rebelión. 
+
+Dicen  los  teólogos  con  Beda, 
+que  el  hombre,  por  el  pecado  ,/teíí 
+spoliatus  graHitis ,  etvulneratusin 
+TMíturalibus :  no  solo  quedó  despo- 
+jado de  la  justicia  original,  y  déla 
+gracia  y  de  otros  dones  sobrena- 
+turales que  habia  recibido,  sino 
+que  quedó  llagado  y  estragado  en 
+
+(1)  Angrnst.  llb.  1  contra  advera,  legis, 
+et  Prophetar.  cap.  14« 
+
+
+DB  LA  MOBTIFICACION. 
+
+
+9 
+
+
+lo  natural ;  porque  el  entendimien- 
+to quedó  oscurecido  para  entender 
+las  cosas  de  Dios ,  el  libre  albedrío 
+enfermo ,  la  voluntad  para  lo  bue- 
+no flaca,  el  apetito  para  lo  malo 
+fuerte  y  desenfrenado,  la  memoria 
+derramada ,  la  imaginación  tan  in- 
+quieta 7  desasosegada,  que  apenas 
+podemos  rezar  un  Pater  noster  con 
+el  pensamiento  fijo  en  Dios ,  sin 
+que  luegOy  c¿si  sin  sentirlo,  nos  hur- 
+te el  cuerpo,  ó  se  salga  de  casa ,  y 
+corra  por  todos  estos  mundos  sin 
+parar:  los  sentidos  curiosos,  la  car- 
+ne sucia  y  mal  inclinada.  Final- 
+mente quedó  nuestranaturaleza  tan 
+llagada  y  estragada  por  el  pecado, 
+que  ya  no  camina  como  antes  ca- 
+minaba, ni  puede  lo  que  antes  po- 
+día, sino  qué  el  que  antes  del  peca- 
+do amaba  á  Dios  mas  que  &  si,  des- 
+pués del  pecado  ama  &  si  mas  que 
+&DÍOS,  y  anda  siempre  aficionado 
+y  enamorado  de  si  mismo,  y  deseo- 
+so de  bacer  su  propia  voluntad,  in- 
+clinado &  cumplir  sus  apetitos,  y 
+i  dejarse  llevar  de  sus  pasiones  y 
+deseos,  aunque  sea  contra  la  ra- 
+zón y  contra  Dios. 
+
+Mas  habemos  de  notar  ( 1 ) ,  que 
+aunque  por  el  Bautismo  se  nos  qui- 
+ta el  pecado  original ,  que  fue  cau- 
+sa de  este  desconcierto ;  empero  no 
+se  nos  quita  esta  exención  y  rebel- 
+día de  nuestro  apetito  contra  la  ra- 
+zón y  contra  Dios ,  que  llaman  los 
+teólogos  y  los  Santos,  /ornes  pee-- 
+(^ti.  Quiso  Dios  nuestro  Señor  por 
+s4  justo  y  alto  juicio  y  disposición 
+
+m  Bonav.  llt).  8  de  profect.  Rellglosor. 
+
+
+que  nos  quedase  esta  rebeldía  y 
+contradicción ,  para  reprimir  nues- 
+tra soberbia,  y  en  pena  de  ella ,  pa- 
+ra que  anduviésemos  siempre  humi- 
+llados, viendo  nuestra  miseria  y  ba- 
+jeza: Bamo  cum  in  honore  tsset^  non 
+intelle^t,  comparattM  estjumentis 
+inHpientiius ,  et  HmUis  faeius  est 
+illis,  Psalm.  XLvín,  v,  21.  Crió  Dios 
+al  hombre  en  grande  honra  y  dig- 
+nidad ,  adorn&ndole  y  hermoseán- 
+dole con  muchos  dones  y  gracias 
+sobrenaturales ,  y  él  no  lo  supo  co- 
+nocer ni  agradecer ;  y  asi  mereció 
+que  Dios  le  despojase  y  privase  de 
+todo  eso,  y  quedase  hecho  seme- 
+jante á  las  bestias ,  sintiendo  en  si 
+deseos  y  apetitos  bestiales ,  para 
+que  asi  se  conozca  y  humille ,  y  no 
+tenga  ya  ocasión  de  ensoberbecer- 
+se ,  que  no  tenemos  ninguna ,  si  nos 
+supiésemos  conocer ,  sino  muy  mu- 
+chas para  andar  siempre  confun- 
+didos y  humillados. 
+
+Lo  segundo ,  habemos  de  suponer 
+otro  fundamento  principal  en  esta 
+materia,  que  se  sig^ue  de  lo  dicho, 
+que  este  nuestro  apetito  asi  descon- 
+certado y  desordenado  ,<esta  nues- 
+tra carne  y  sensualidad ,  con  este 
+/ornes  peccati  qué  habemos  dicho, 
+es  el  mayor  impedimento  y  estorbo 
+que  tenemos  para  caminar  en  el  ca- 
+mino de  la  virtud.  Esto  es  lo  que  de- 
+cimos comunmente,  que  la  carne  es 
+el  mayor  enemigo  que  tenemos, 
+porque  de  ahí  nacen  todas  nuestras 
+tentaciones  y  caldas ,  como  dice  el 
+apóstol  Santiago  en  su  Canónica : 
+Unde  Mía,  et  lites  m  voüsf  Non^ 
+ne  ex  concupiscentiis  vesíris ,  qua 
+
+
+10 
+
+
+TRATADO  PBUfBBO,  CAF.  II. 
+
+
+miliUmt  in  membris  vestrisf  Jacob, 
+c.  lY  f  "ü.  1.  Esa  nuestra  sensualidad 
+y  concupiscencia ,  ese  amor  propio 
+desordenado  que  nos  tenemos  á  nos- 
+otros mismos  f  es  causa  de  todas 
+nuestras  guerras,  de  todos  nuestros 
+pecados ,  y  de  todas  cuantas  &ltas 
+é  imperfecciones  hacemos ;  y  así  es- 
+ta es  la  mayor  dificultad  que  bay  en 
+el  camino  de  la  virtud :  esto  los 
+mismos  filósofos  con  la  luz  y  razón 
+natural  lo  conocierolí.  Aristóteles 
+dijo  (1),  que  toda  la  dificultad  de 
+ser  un  hombre  bueno  y  virtuoso 
+está  en  refrenar  y  moderar  los 
+deleites  y  las  tristezas.  Epicteto 
+reduela  toda  la  suma  de  la  filo- 
+sofía á  estas  dos  breves  palabras: 
+Sustine,  et  obstine :  Sufre ,  y  abs- 
+tente ;  porque  toda  la  dificultad  de 
+la  virtud  está  en  dos  cosas ,  en  aco- 
+meter y  sufrir  el  trabajo ,  y  abs- 
+tenemos del  deleite  y  gusto.  T 
+bien  lo  experimentamos  todos ;  por- 
+que ningún  hombre  peca ,  sino,  ó 
+por  huir  alguna  dificultad  y  trabar- 
+jo,  ó  por  conseguir  algún  gusto  y 
+deleite ,  ó  no  abstenerse  de  él.  El 
+uno  peca  por  el  amor  y  codicia  de 
+la  hacienda;  el  otro  por  la  codicia 
+y  ambición  de  la  honra.  Este  por 
+conseguir  el  deleite  camal  y  sen- 
+sual ,  aquel  por  huir  la  dificultad 
+y  traDajo  que  siente  en  el  cumpli- 
+miento de  los  mandamientos  de 
+Dios  y  de  su  Iglesia ,  porque  tiene 
+mucha  dificultad  en  amar  á  su  ene- 
+migo y  Ó  en  ayunar  y  confesar  sus 
+pecados  vergonzosos  y  ocultos.  To- 
+dos los  pecados  nacen  de  aquí,  y 
+
+(1)   ArlBtoteI.Ub.7iEtliic.cap.7. 
+
+
+no  solo  los  pecados,  sino  todas 
+cuantas  faltas  é  imperfecciones  ha- 
+cemos en  el  camino  de  la  virtud, 
+como  diremos  después. 
+
+Con  esto  se  entenderá  bien  en  qué 
+consiste  la  mortificación ,  que  es  en 
+concertar  y  moderar  nuestras  pa- 
+siones y  malas  inclinaciones ,  y  el 
+amor  propio  desordenado.  Dice  san 
+Jerónimo  sobre  aquellas  palabras 
+de  Cristo  nuei^tro  Redentor  (1) :  Qai 
+vuUpost  me  venire,  aímeget  semet- 
+ipsum,  et  tollat  crucem  suam,  et 
+sequatv/rme :  Aquel  se  niega  á  sí  mis- 
+mo ,  y  lleva  su  cruz ,  que  antes  no 
+era  honesto ,  y  se  hace  casto  y  ho- 
+nesto :  antes  no  era  templado,  y  se 
+hace  muy  abstinente :  antes  era  tí- 
+mido y  fiaco ,  y  se  hace  fuerte  y 
+constante.  Eso  es  negarse  á  sí  mis- 
+mo ,  hacerse  otro  del  que  antes  era ; 
+y  esa  es  también  la  necesidad  que 
+de  la  mortificación  tenemos.  T  aña- 
+de san  Basilio  ( 2 } :  Advertid  que 
+primero  dijo :  Niegúese  á  si  mismo ; 
+y  luego  dice :  Y  sígame ;  porque  si 
+no  hacéis  primero  eso  de  negar  y 
+quebrantar  vuestra  propia  volun- 
+tad ,  y  mortificaif  vuestras  malas 
+inclinaciones  y  apetitos  ,  hallaréis 
+muchas  ocasiones  y  estorbos  que 
+08  impedirán  el  seguir  á  Cristo.  Es 
+menester  allanar  primero  el  camino 
+con  la  mortificación*;  por  eso  pone 
+él  la  mortificación  por  fundamento, 
+no  solo  de  la  perfección ,  sino  de  la 
+vida  cristiana.  Esta  es  la  cruz  que 
+habemos  de  llevar  siempre  á  cues- 
+
+(1)  Hleronymus,  epist.  ad  Algaclan.; 
+Matth.  ZVI  y  14 ;  LUC.  XZ ,  2S. 
+
+(2)  Basil.  II  Cor.  IV,  10. 
+
+
+BB  LA  MosariFiCACicm. 
+
+
+U 
+
+
+tas,  si  queronoB  ae^irá  Cristo. 
+II  ad  Cor.  iv :  S$mp$f  morU/ieatio*' 
+nem  /esu  m  corpare  nosttó  tvreim^ 
+ferentes.  Esto  es  también  lo  que  di- 
+jo Job ,  que  la  irida  dd  hombre  es 
+una  continua  ^erra  :  MiKtia  t$t 
+wta  iaminis  super  ierram ;  porque, 
+como  dice  el  apóstol  san  Pablo: 
+Cwro  eoTunípiscitadffersw  spvritwm, 
+spiriius  autem  adtersns  camem: 
+kee  enim  sün  in/üieem^  adfiowwiUWi 
+%t  non  guacwngue  tnrfói^,  illa  fa- 
+eiaiis.  Ad  Oalat.  v,  v.  17.  La 
+carne  desea  contra  el  espíritu ,  y  el 
+espíritii  contra  la  carne,  porque 
+son  do6  contrarios  «enemigos.  Esta 
+es  la  guerra  continua  que  traemos 
+con  «nosotros;  7  el  que  venciere 
+y  sujetare  mejor  su  carne  y  ape* 
+titos  y  ese  será  mejor ,  y  mas  f  uer-^ 
+te  y  valeroso  soldado  de  Cristo. 
+T  así  dicen  los  gloriosos  padres 
+y  doctores  de  la  Iglesia ,  Oregorio 
+y  Ambrosio  (1),  que  esta  es  la  ver- 
+dadera fortaleza  de  los  siervos  de 
+Dios,  la  cual  no  consiste  en  las  fuer- 
+zas y  brazos  del  cuerpo,  sino  en 
+la  virtud  del  ánimo,  en  vencer  su 
+carne ,  en  contradecir  sus  apetitos 
+y  deseos ,  ea  menospreciar  los  de- 
+leites y  contentos  de  esta  vida,  y 
+en  llevar  bien  los  trabajos  y  ^ver- 
+sidades  que  se  ofrecen.  Y  afiaden, 
+que  mas  es  regirse  uno  á  sí ,  y  ser 
+sefior  de  sí ,  y  de  sus  pasiones  y 
+sentidos,  que  regir  y  sujetar  á 
+otros ,  conforme  á  aquello  del  Sá^ 
+bio,  Prov.  XVI,  f>.  32:  Melior  est 
+patiens  viro/orti,  et  qm  daminaúur 
+
+(1)   Oregror.  Ub.  7  lior.  cap.  8;  Ambros. 
+Ub.  5  de  ofBc.  oap.  80. 
+2 
+
+
+Mimo  sno ,  easp^naiare  w^Num.  Y 
+da  la  raaom  san  Ambrosio  (1);  por*^ 
+que,  &raf(Mr9S  inimici  símú  pram 
+mores  fmm  kostos  én/S^H :  Mayores 
+enemigos  son  nuestras  malas  incli- 
+naciones y  pasiones ,  que  los  ene*' 
+migos  exteriores.  Y  tratando  de  lo 
+mucho  que  vino  á  valer  José ,  di* 
+ce  (2) ,  que  mas  fue ,  y  mas  hizo  en 
+regirse  y  ser  señor  de  sí ,  no  con- 
+sintiendo con  su  ama  en  el  adulte- 
+rio, que  en  regir  y  gobernar  des- 
+pués todo  el  reino  de  Egipto.  Y 
+san  Crísóstomo  ( 3 )  dice ,  que  mas 
+hizo  David  venciéndose  y  mortifi- 
+cándose en  no  querer  vengarse  de 
+Saúl,  cuando  le  pudiera  matar  en 
+la  cueva,  que  cuando  venció  al  gi- 
+gante Goliat;  y  los  despojos  de  esta 
+victoria,  dice,  no  los  puso  en  la  ciu- 
+dad de  Jerusalen  la  del  suelo ,  sino 
+en  aquella  soberana  Jerusalen  del 
+cielo :  y  no  le  salen  aquí  al  encuen- 
+tro cantando  alabanzas  las  mujeres 
+de  Israef,  como  cuando  venció  ¿Go- 
+liat, sino  el  ejército  de  ios  Ángeles 
+se  regocijaba  de  lo  alto ,  y  se  mara- 
+villaba de  su  virtud  y  fortaleza. 
+
+CAPÍTULO  III. 
+
+Que  es  de  los  mayores  castigos  de 
+Dios  el  entregar  d  uno  á  sus  ape- 
+
+'  titos  y  deseos,  dejándole  que  'oa- 
+ya  tras  ellos. 
+
+Para  que  se  entienda  mejor  la  ne- 
+cesidad que  tenemos  de  mortificar 
+
+{ 1 )   Ambros.  serm.  8f7  de  Elíseo. 
+
+(2J   AmbroB.  Ub.de  Palrlar.J0Beph.c.S; 
+Genes,  xxxix,  7  et  seq. 
+
+(8)   Chrysost.hom.  de  David  et  Saúl,  t.l;   * 
+I  Reír,  xxiv,  •?;  xviii ,  6. 
+
+PARTE  n. 
+
+
+12 
+
+
+TRATADO  PBIHnO,  CAP.  IH. 
+
+
+nuestra  carae  y  apetitos ,  y  así  nos 
+animemos  á  tomar  las  armas  con- 
+tra este  enemigx) ,  importa  mucho 
+que  conozcamos  bien  cuan  gran 
+contrario  y  enemigo  es  este.  Eslo 
+tanto,  que  dicen  los  Santos,  que  uno 
+de  los  mayores  castigos  de  Dios ,  y 
+donde  él  muestra  mas  su  ira,  es  en- 
+tregar al  pecador  en  manos  de  este 
+enemigo ,  entregándole  á  sus  apeti- 
+tos y  deseos ,  como  en  manos  de 
+crueles  sayones ;  y  traen  para  esto 
+muchos  lugares  de  la  sagrada  Escri- 
+tura, como  aquello  del  Profeta,  Psal- 
+moLxxx,  t?.  12 et  13:  Btnon  wudi- 
+vitpapulus  meus  vocem  meam,  et 
+Israel  non  mtendit  mihi.  Bt  dimiH 
+eos  seeundumdesideriacordiseorum, 
+ibunú  m  adinventionibus  suis :  No 
+me  quiso  obedecer  mi  pueblo ,  ni  oir 
+mis  consejos;  déjeles  que  se  fuesen 
+tras  sus  apetitos  y  deseos,  y  siguie- 
+sen sus  invenciones  y  antojos.  Y  el 
+apóstol  san  Pablo  dice ,  que  este  es 
+el  castigo  que  envió  Dios  ¿  aquellos 
+soberbios  filósofos  gentiles  por  su 
+altivez  y  soberbia :  Quia  cum  cogno^ 
+vissenú  Denm,  non  sicut  Deumfflorir 
+ficwotmmtj  <mt  gratias  egerunt,  sed 
+evanuerunt in  cogitaúionibus  suis: 
+propter  quod  tradidit  tilos  Deus  in 
+desideria  cordis  eorum ,  in  immumdi- 
+iiam,  utcontumeliisajtciantcorpora 
+sua  in  semetipsis.  Ad  Rony  i,  v.  21 
+et  24.  El  castigo  con  que  Dios  los 
+castigó  fue ,  que  los  entregó  á  sus 
+apetitos  y  deseos,  como  en  manos 
+de  crueles  verdugos.  Nota  san  Am- 
+brosio, que  por  este  entregar  de 
+Dios,  que  aquí  y  en  otrosmuchos  lu- 
+gares de  la  sagrada  Escritura  lee- 
+
+
+mos, no  se  ha  dp  entender  que  Dios 
+incite  k  mal  i  nadie,  ni  le  haga  caer 
+en  pecado ,  sino  es  permitir  que 
+esos  apetitos  y  deseos  malos  que  ha^ 
+bian  concebido  allá  dentro  en  su  co- 
+razón vengan  á  salir  á  la  luz ,  y 
+ayudados  é  instigados  del  demonio 
+los  vengan  á  poner  por  obra . 
+
+Yeráse  bien  cuan  grande  castigo 
+sea  este,  por  lo  que  se  sigue  de  ahí*. 
+Va  ponderando  el  glorioso  y  bien- 
+aventurado apóstol  san  Pablo  có- 
+mo les  fué  con  este  castigo  á  aque- 
+llos soberbios  filósofos ,  y  cómo  les 
+trató  este  cruel  eaemigo ,  á  quien 
+Dios  los  entregó*  No  se  puede  decir 
+ni  encarecer  con  palabras  á  qué 
+extremo  de  males  los  llevó :  llevó- 
+los por  todo  género  de  pecados ,  y 
+no  paró  hasta  dar  con  ellos  en  peca* 
+dos  sucios,  feos,  abominables  y  ne- 
+fandos :  TradidUillos  Deminpassuh 
+nes  ignominia.  Ad  Bom.  i,  9.26.  ¡Ay 
+de  vos ,  cuál  os  parará  ese  vuestro 
+enemigo,  esa  bestia  fiera,  indómi- 
+ta, si  os  dejais  caer  en  sus  manos! 
+Dice  san  Ambrosio  ( 1 } :  Qui  dominoH 
+nescit  cupiditatibus ,  is  quasi  equ/us 
+raptatwr  indomitus,  vohitwr,  oite^ 
+ritur,  laniatur,  qfiigitíir.  ¿  Queréis 
+que  os  diga  de  qué  manera  os  tratará, 
+y  cuál  os  parará?  Como  un  caballo 
+desbocado  y  furioso ,  que  lleva  al 
+que  va  encima  de  lodazal  en  loda- 
+zal, y  de  barranco  en  barranco, 
+hasta  dar  con  él  en  un  despeñadero ;  - 
+de  esa  manera  os  trataráese  vuestro 
+apetito,  si  no  le  sabéis  domar  y 
+mortificar ,  y  ser  señor  de  él :  lle- 
+varács  de  pecado  en  pecado,  de  vi- 
+
+( 1 }  AmbroB.  lib.  3  de  Vlrffinlbus. 
+
+
+DB  LA  MOBTIFICACIOlf. 
+
+
+13 
+
+
+CÍO  en  viciOy  y  no  parar&  hasta  des- 
+peñaros en  pecados  gravisimos ,  y 
+dar  con  yos  en  el  profundo  del  in- 
+fierno. Y  asi  dice  el  Eclesiástico, 
+c.  xvín,  V.  30 :  Post  concupiscentias 
+titas  non  bos,  et  á  volúntate  tua 
+avertere  :  Mira  no  te  dejes  llevar 
+de  tus  malas  inclinaciones  y  apeti- 
+tos; guárdate  de  tu  propia  voluntad; 
+porque :  Siprastes  ammm  twB.  con- 
+eupiscentías  ejus,  /acieú  te  in  g(m- 
+dium  inimicis  tuis  :  Si  te  dejas  lle- 
+var de  tus  malas  inclinaciones  y 
+apetitos,  harás  que  tus  enemigos 
+vean  mal  gozo  de  tí ,  y  serás  para 
+ellos  materia  de  risa  y  escarnio.  No 
+hay  mayor  fiesta  para  nuestros  ene- 
+migos los  demonios  que  vernos  en- 
+tregados á  nuestros  apetitos  y  anto- 
+jos ,  porque  ellos  nos  pararán  tales, 
+cuales  todo  el  infierno  junto  no  pu- 
+diera. Y  así  pide  el  Sabio ,  Eccli, 
+c.  XXIII,  t?.  4  et  6,  á  Dios  muy  en- 
+carecidamente ,  que  no  le  envié  tal 
+azote  y  castigo  :  Domine  Pater,  et 
+Deu8  xntm  mea,  aufer  á  me  ventris 
+concupiscentias,  et  concubitus  con- 
+cupiscentía  ne  appreAendant  me ,  et 
+anima  irreverenti,  et  infrulíitte  ne 
+iradas  me  :  \  Oh  Señor  Dios  de  mi 
+vida  y  de  mi  alma ,  no  me  entre- 
+guéis á  este  apetito  tan  desvergon- 
+zado y  tan  desenfrenado ,  ni  per- 
+mitáis que  me  llevé  tras  sí !  Con  ra- 
+zón dicen  los  Santos ,  que  no  hay 
+mayor  señal  de  la  ira  de  Dios  que 
+dejar  al  pecador  andar  á  su  placer 
+y  al  sabor  de  su  paladar,  siguiendo 
+sus  apetitos  y  deseos.  Cuando  el 
+médico  deja  al  enfermo  que  coma 
+7 beba  lo  que  quisiere,  señal  es  de 
+
+2- 
+
+
+muerte,  déjale  por  desahuciado. 
+Pues  eso  es  lo  que  hace  Dios  con  el 
+pecador,  cuando  está  muy  airado 
+con  él;  déjale  que  haga  lo  que  qui- 
+siere, i  Y  qué  es  lo  que  ha  de  querer 
+el  hombre  tan  enfermo  y  tan  mal  in- 
+clinado, sino  lo  que  le  hace  daño  y  le 
+causa  la  muerte  ?  Por  aquí  se  enten- 
+derá bien  el  infeliz  y  peligroso  esta- 
+do de  los  que  tienen  por  felicidad  y 
+grandeza  hacer  en  todo  su  voluntad. 
+
+CAPÍTULO  IV. 
+
+Del  odio  santo  de  si  misnw,  y  del  es- 
+píritu de  mortificación  y  peniten- 
+cia que  de  él  nacen. 
+
+Si  se  considera  bien  lo  que  se  ha 
+dicho,  bastará  para  engendrar  en 
+nosotros  aquel  odio  y  aborreci- 
+miento santo  de  nosotros  mismos, 
+que  Cristo  nuestro  Redentor  nos  en- 
+comienda tanto  en  el  sagrado  Evan- 
+gelio, Luc.  XIV,  V.  26,  que  sin  él, 
+dice,  no  podemos  ser  discípulos  su- 
+yos ;  porque,  ¿qué  mas  es  menester 
+para  estoque  saber  que  este  nuestro 
+cuerpo  es  el  mayor  contrario  y  ene- 
+migo que  tenemos?  Enemigo  mor- 
+tal, el  mayor  traidor  que  nunca  se 
+vio,  que  anda  buscando  la  muerte, 
+y  muerte  eterna ,  á  quien  le  da  de 
+comer ,  y  todo  lo  que  ha  menester : 
+que  por  haber  él  un  poco  de  placer, 
+no  tiene  en  nada  dar  enojos  á  Dios^ 
+y  echar  el  alma  en  el  infierno  para 
+siempre  jamás.  Si  dijesen  auno:  sa- 
+bed que  uno  de  vuestra  casa,  y  de 
+los  que  comen  y  beben  con  vos,  os 
+arma  ima  traiciou  para  matarosy 
+
+
+14 
+
+
+TRATADO  PBIMBBO,   CAP.   IV. 
+
+
+¿qué  temor  tendrían  T  si  le  dijesen : 
+pues  sabed  mas,  que  es  tanto  el  odio 
+y  enemistad  que  tiene  con  vos,  que 
+tiene  tragada  la  muerte  &  trueque 
+de  mataros ;  ya  sabe  que  luego  le 
+han  de  coger  y  matar  á  él ,  y  con 
+todo  eso  tiene  arriesgada  su  vida 
+por  salir  con  la  suya :  ¡  cómo  estan- 
+do comiendo,  pechándose  á  dor- 
+mir, y  &  todas  horas,  temería  y 
+estaría  con  sobresalto ,  si  había  de 
+venir  entonces  y  darle  una  puñala- 
+da que  le  acabase ;  y  si  pudiese  des- 
+cubrir quién  es,  qué  odio  le  cobra- 
+ría y  qué  venganza  tomaría  de  él ! 
+Pues  ese  es  nuestro  cuerpo,  que  co- 
+me y  duerme  con  nosotros,  y  sabe 
+muy  bien  que  haciendo  mal  á  nues- 
+tra ánima ,  le  hace  también  á  sí  mis- 
+mo ;  y  que  echando  el  ánima  en  el 
+infierno,  ha  de  ir  él  allá  tras  ella ;  y 
+con  todo  eso,  á  trueque  de  salir  con 
+su  gusto,  lo  atropella  todo,  y  no  re- 
+para en  nada.  Mirad  sí  tenemos  ra- 
+zón de  aborrecerle.  ^ Cuántas  veces 
+os  ha  puesto  en  el  inñemo  este  vues- 
+tro enemigo?  ¿Cuántas  veces  os  ha 
+hecho  ofender  á  aquella  infinita 
+Bondad?  ¿De  cuántos  bienes  espiri- 
+tuales os  ha  privado  ¥  ¿Cuántas  veces 
+pone  vuestra  salvación  en  peligro 
+cada  hora?  Pues  ¿  quién  no  se  indig- 
+nará y  tomará  un  coraje  santo  con 
+quien  tantos  males  le  ha  hecho,  y  de 
+tantos  bienes  le  ha  privado ,  y  en 
+tantos  peligros  le  pone  cada  momen- 
+to? Sí  aborrecemos  al  demonio,  y  le 
+tenemos  por  capital  enemigo ,  por 
+la  guerra  y  daño  que  nos  hace ;  ma- 
+yor enemigo  es  nuestra  carne ,  por- 
+que ella  nos  hace  mas  cruel  y  mas 
+
+
+continua  guerra ;  v  muy  poco  po- 
+drían los  demonios ,  si  no  tuviesen 
+de  su  parte  esta  carne  y  sensuali- 
+dad, para  hacernos  guerra  con  ella. 
+Bsto  les  hacia  á  los  Santos  tener 
+este  odio  y  aborrecimiento  contra 
+sí  mismos ;  y  de  ahí  nacía  en  ellos  un 
+espíritu  grande  de  mortificación  y 
+penitencia,  para  vengarse  de  este  su 
+enemigo,  y  tenerle  sujeto  y  rendi- 
+do ,  y  andar  siempre  con  temor  de 
+dar  algún  contento  y  regalo  á  su 
+cuerpo ,  parecíéndoles  que  eso  era 
+andar  y  dar  armas  á  su  enemigo,  y 
+que  cobrase  bríos  y  fuerzas  para  ha- 
+cerles mal.  Dice  san  Agustín  (l):Ne 
+prabeamus  Tires  illicitas  corpari 
+nostro,  necommittatbeUumadversus 
+spiHtum  nastrum :  IVo  ayudemos  ni 
+demos  fuerzas  á  nuestra  carne,  por- 
+que no  haga  guerra  al  espíritu,  sino 
+procuremos  castigarla  y  mortificar- 
+la, para  que  no  se  levante  á  mayores ; 
+porque  como  dice  el  Sabio :  Q,ui  deli- 
+cate  á  pueritia  nutrit  servum  sunm, 
+postea  sentiet  eum  cantumacem. 
+Prov.  XXIX,  f?.  21.  El  que  delicada- 
+mente cría  á  su  siervo  desde  su  pri- 
+mera edad,  después  le  hallará  rebel- 
+de y  contumaz.  Andaban  aquellos 
+santos  monjes  antiguos  con  tan 
+grande  cuidado  en  este  ejercicio, 
+procurando  de  mortificar  y  dismi- 
+nuir las  fuerzas  á  este  enemigo,  que 
+cuando  otros  medios  no  bastaban, 
+tomaban  trabajos  corporales  muy 
+excesivos  para  domar  y  quebran- 
+tar su  cuerpo ;  como  cuenta  Paladío 
+de  un  monje ,  que  era  muy  fatiga- 
+
+( 1 )   Augrtist.  Ub.  sea  exhortat.  de  salu- 
+tar.  xnonlt.  cap.  85. 
+
+
+DB   LA  MORTIFICACIÓN. 
+
+
+15 
+
+
+do  de  pensamientos  de  vanidad  y 
+soberbia,  y  no  pedia  eóharlos  de  si ; 
+acordó  de  tomar  una  espuerta ,  y 
+pasar  á  cuestas  un  gpran  montón  de 
+tierra  de  una  parte  &  otra.  Pregun- 
+tábanle, ¿qué  hacéis?  Respondía: 
+Vexo  eitm  fui  me  vMát :  Atormento 
+y  fatififo  á  quien  me  fatiga  y  ator- 
+menta :  vengóme  de  mi  enemigo. 
+Lo  mismo  se  dice  ( 1 )  de  san  Maca« 
+rio  en  su  vida ;  y  de  san  Doroteo  se 
+cuenta,  que  hacia  gran  penitencia, 
+y  afligía  mucho  su  cuerpo  :  y  una 
+vez  viéndole  otro  tan  trabajado, 
+dijole  :  ¿Por  qué  atormentas  tan- 
+to á  tu  cuerpo?  Respondió :  Porque 
+me  mata  él  á  mí.  San  Bernardo  en- 
+cendido en  un  odio  y  coraje  santo 
+contra  su  cuerpo  ,  como  contra 
+enemigo  suyo  capital,  decía :  JBúdut- 
+gatDeus,  cadat  armatus  iste,  cadat, 
+et  canter atUT  inimicus  himo,  can^ 
+Umptor  Dei,  amator  sui,  amicus 
+mundi,  servas  diaboli :  Levántese 
+Dios  en  nuestra  ayuda ,  y  sea  des- 
+truido este  enemigo  menosprecia- 
+dor  de  Dios,  amador  del  mundo  y  de 
+si  mismo,  siervo  y  esclavo  del  demo- 
+nio. Qt»i¿  tibi  videturí  Certe  si  reo- 
+te  sentis,  mecwn  dice»:  Xeus  est 
+martis ,  crucijlffatur,  cñrueifigatwr  : 
+Por  cierto,  si  tenéis  buen  sentir, 
+que  digáis  conmigo  :  Bien  merece 
+la  muerte,
