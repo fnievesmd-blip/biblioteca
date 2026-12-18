@@ -140,7 +140,27 @@ No hay cosa mas opuesta a la majestad y á la santidad divina, que la humillacio
 
 ### Punto segundo
 
-Considera que es cierto que el Hijo de Dios vino al mundo para salvar á los hombres. Esto es así:
+\[Las páginas 16 y 17 faltan en el escaneo de la edición de París, 1864; este pasaje, hasta «la víspera de la Circuncision», se tomó de la misma traducción en la edición de Madrid, Gaspar y Roig, 1852.\]
+
+Considera que es cierto que el Hijo de Dios vino al mundo para salvar á los hombres. Esto es así: ¿pero no es de temer, á vista de nuestras costumbres, que tambien haya venido para perder y para condenar á muchos? ¿No es cosa admirable que, costando tanto á Jesucristo el ser nuestro Salvador, queramos que nada nos cueste á nosotros el salvarnos? A él, solo el nombre de Salvador le cuesta efusion de sangre. ¿Y cuántas lágrimas nos ha costado á nosotros el nombre y la realidad de pecadores? La apariencia, la sombra sola del pecado bastó para que el Padre Eterno no perdonase al Santo de los santos. Y estando nosotros manchados con tantas culpas, ¿vivimos como si no tuviéramos que temer? Aunque Jesucristo fué invariablemente el objeto de las complacencias de su Padre, con todo eso, luego que consintió en parecer pecador, ¿con qué rigor le trató? ¿y á qué vida tan trabajosa no se condenó él mismo? ¡Cosa extraña! Nosotros somos verdaderamente pecadores, y en medio de eso queremos vivir entregados á la delicadeza y al regalo. ¿Cuándo ha de llegar el tiempo en que nuestra penitencia corresponda á nuestras culpas?
+
+No quiso salvarnos nuestro Salvador sino derramando sangre. Pues desengañémonos, que tampoco nos salvaremos jamás sino haciendo penitencia. Formémonos el sistema de conciencia que se nos antoje: nuestra religion nunca tendrá mas que una moral y una misma regla. Los santos no tuvieron otro evangelio que nosotros: ¿y seguimos nosotros las mismas máximas que siguieron ellos? Convienen todos en que la diferencia es enorme: ¿pues qué razon habrá para esperar la misma recompensa? ¿Por caminos tan opuestos se llegará jamás á un mismo término? ¡Error enorme! querer salvarse por medio de una vida que deshonra y persigue al Salvador.
+
+¡Ah, mi buen Jesus! Es mucho lo que yo os he costado para que me dejeis perder. Conozco, Señor, mis descaminos, y vos mismo veis con qué dolor los detesto. Vos me ofreceis en este dia las primicias de vuestra sangre, y yo no puedo ofreceros sino un corazon usado ya, y desgastado por el amor de las criaturas; pero vos podeis hacer de él un corazon nuevo con vuestra gracia, y un corazon abrasado con el fuego de vuestro amor. Hoy doy principio al año nuevo, y hoy tambien estoy resuelto á dar principio á una nueva vida. Pues vos sois Salvador mio, haced que desde este instante me dedique á trabajar eficazmente en el negocio de mi salvacion.
+
+Ego autem in Domino gaudebo, et exaltabo in Deo Jesu meo. Habac. 3.
+
+Yo me alegraré en el Señor, y saltaré de alegría en Jesus mi Salvador.
+
+Jesu, esto mi Jesu; salva me. Aug.
+
+Jesus, sed para mí Jesus, y salvadme.
+
+### Propósitos
+
+1\. Es muy puesto en razon emplear todo este primer dia del año en el servicio de Dios. Débensele sin duda las primicias del año nuevo. No dejes de confesarte y de comulgar con particular fervor en un dia tan solemne. Asiste á los divinos oficios; visita á Jesucristo en los hospitales, y no dejes de dar tus estrenas ó tu aguinaldo á los pobres. Escoge hoy un santo que sea tu especial protector por todo el año, determinando alguna oracion ó algun obsequio que le hagas cada dia; y pasa lo que restare del presente en ejercicios de piedad y en buenas obras.
+
+2\. Muchas almas devotas practican la utilísima devocion de consagrar á Dios la última y la primera hora de cada año, estando en oracion desde las once hasta la una de la noche en la víspera de la Circuncision.
 
 **\[Faltan en el escaneo las páginas 16 y 17 de la edición impresa.\]**
 
@@ -1014,7 +1034,27 @@ Haz reflexion á lo que pasó con los Magos. Buscan á Dios, y le buscan de buen
 
 ### Punto segundo
 
-Considera con qué bondad provee el Señor las netesidades de todos los que le sirven. ¡Qué maravillas no hizo en favor de su pueblo á la salida de Egiptc!
+\[Las páginas 124 y 125 faltan en el escaneo de la edición de París, 1864; este pasaje, hasta «¿será menester otro motivo?», se tomó de la misma traducción en la edición de Madrid, Gaspar y Roig, 1852.\]
+
+Considera con qué bondad provee el Señor las netesidades de todos los que le sirven. ¡Qué maravillas no hizo en favor de su pueblo á la salida de Egipto! Todas fueron figuras de lo que está haciendo cada dia con sus fieles siervos. Pocos hay que en el discurso de su vida no hayan experimentado cien pequeños milagros de la divina Providencia. Seamos nosotros pueblo suyo, y experimentaremos que él es nuestro Dios.
+
+¡Qué confusion, qué vergüenza la de los novios cuando se hallaron sin vino en la mesa! ¿Pero está en ella Jesucristo? ¿Asiste allí su santísima Madre? Pues no hay que temer. Aun cuando no piensan en la falta los interesados, piensa en ella la Señora. ¿Y qué hace? No mas que puramente representar á su Hijo la necesidad: No tienen vino. Lo mismo practicaron las hermanas de Lázaro: Señor, el que amas está enfermo. Dios bien ve lo que nos falta, sin que sea menester advertírselo; pero quiere que se lo pidamos con confianza. ¿Cuántas veces alabó él mismo la fe de los que pedian alguna gracia? No pocas veces tarda en socorrernos, hácese sordo, muéstrase duro á nuestras súplicas. No importa: tengamos confianza, empeñemos á su Madre, hagamos todo lo que él nos dice, y bien presto acudirá su providencia á todo lo que nos falta.
+
+Nuestros arbitrios humanos, nuestras medidas, nuestra aparente prudencia, muchísimas veces solo sirven para desconcertar la economía de la Providencia, y son obstáculos á los designios de Dios. Otros sirvientes menos dóciles quizá hubieran pensado que no era buen medio para tener vino llenar las vasijas de agua. Amemos á Dios; obedezcámosle; tengamos una tierna devocion con la santísima Vírgen, y siempre será eficaz nuestra confianza.
+
+¡Oh mi Dios, y qué lástima se debe tener de los que os sirven mal y os aman poco! El dolor que siento de haberos servido tan mal hasta aquí, sea, mi buen Jesus, sea fiador del deseo que tengo de amaros en adelante sin reserva. Vos, Señor, conoceis todas mis necesidades. Vírgen santa, dulcísima Madre mia, mejor que yo sabeis lo que mas he menester. Ya me parece que mi confianza me está asegurando el socorro.
+
+Dominus protector vitæ meæ, á quo trepidabo? Salm. 26.
+
+Si el Señor es mi protector, ¿de qué ni de quién temeré yo?
+
+Dominus regit me, et nihil mihi deerit. Salm. 22.
+
+El Señor me gobierna, y nada me faltará.
+
+### Propósitos
+
+1\. Infórmate si en tu parroquia hay alguna familia honrada que esté en necesidad, ó algun pobre enfermo, y no dejes de socorrer sus necesidades espirituales y temporales, visitándole, consolándole con tus palabras, y aliviándole con tus limosnas. Para alentarte á cumplir con tu obligacion en este punto, ten presente la caridad de Jesucristo al tiempo de ejercitar la tuya. Acuérdate que, cuando socorres al pobre, al mismo Cristo socorres. De verdad os digo, que siempre que hiciéreis todas estas cosas con estos pequeñuelos que veis aquí, conmigo mismo las haceis. ¿Qué cosa mas clara ni mas precisa? Es decir que, hablando en todo rigor, cuando socorres á esa familia honrada, cuando visitas á ese pobre enfermo, no es el enfermo ni la familia, sino el mismo Cristo, á quien das esa limosna, á quien haces ese servicio. ¡Y es posible que á vista de esto haya pobres entre los cristianos! ¡Es posible que haya personas abandonadas, olvidadas en sus necesidades, viviendo en medio de los fieles! Hé aquí una cosa que apenas es fácil comprenderla. Jesucristo te pide esa limosna, y te la pide para sí mismo; ¿será menester otro motivo?
 
 **\[Faltan en el escaneo las páginas 124 y 125 de la edición impresa.\]**
 
