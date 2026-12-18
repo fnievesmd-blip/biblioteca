@@ -31,7 +31,7 @@ TITULOS = yaml.safe_load((Path(__file__).parent / "ano-cristiano-titulos.yml").r
 COMECO = {(2, 28): "# SAN ROMANO", (4, 5): r"MANE NL VEN REVES.*DIA QUINTO", (7, 22): "# DIA VEINTE Y DOS"}
 # Páginas que faltam no escaneado: (mês, dia) -> (páginas impressas, página do PDF que vem depois da falha).
 # None = a falha vai até o fim do dia; 0 = falta o começo. Nov. e dez. já trazem o aviso no texto.
-FALTAS = {(2, 13): ("257 a 267", 269), (2, 26): ("516", 519),
+FALTAS = {(2, 26): ("516", 519),
           (3, 13): ("306", 309), (6, 9): ("160 a 173", None), (6, 18): ("378 a 392", None),
           (7, 12): ("268 a 271", 277), (8, 1): ("1 y 2", 0), (8, 5): ("116", 120), (8, 19): ("396 a 405", 404),
           (9, 1): ("1 y 2", 0), (9, 27): ("637 y 638", 649), (10, 2): ("38", 40), (10, 14): ("344 y 345", 345), (11, 2): ("23 a 26", 0)}
