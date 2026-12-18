@@ -11,6 +11,9 @@ O livro final (site, EPUB, PDF) é montado a partir das páginas por construir.p
 
 Uso:  python scripts/ocr.py                 # só livros novos
       python scripts/ocr.py --refazer SLUG  # refaz o OCR de um livro (apaga as correções!)
+      python scripts/ocr.py --colunas SLUG 16,45
+          # refaz só essas páginas, lendo cada coluna em separado (para quando o OCR mistura as duas;
+          # serve para páginas com um fio vertical entre as colunas; apaga as correções delas!)
 """
 import argparse
 import concurrent.futures as cf
@@ -24,7 +27,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import confianca  # noqa: E402
 from comum import livros  # noqa: E402
-from paginas import obter_pdf, renderizar, tem_paginas  # noqa: E402
+from paginas import intervalo, ler, obter_pdf, renderizar, tem_paginas  # noqa: E402
 
 
 def idioma_tesseract(meta):
@@ -112,10 +115,75 @@ def processar(pasta, meta, refazer=False):
     return True
 
 
+def separar_colunas(imagem, destino):
+    """Duas cópias da página, cada uma com uma só coluna (a outra em branco, para manter as posições).
+    O cabeçalho, acima do fio que divide as colunas, fica na primeira. None se não acha o fio."""
+    import numpy as np
+    from PIL import Image
+    a = np.array(Image.open(imagem).convert("L"))
+    alt, larg = a.shape
+    escuro = a < 128
+    ini, fim, faixa = int(larg * .38), int(larg * .62), 60
+    # fio: o lugar em que mais faixas horizontais têm um traço vertical contínuo (nenhuma letra
+    # é tão alta); a tolerância de 25 pixels aceita fio inclinado
+    tracos = [(y, ini + int(i)) for y in range(0, alt - faixa, faixa)
+              for i in np.flatnonzero(escuro[y:y + faixa, ini:fim].sum(0) >= faixa * .8)]
+    if not tracos:
+        return None
+    centro = max({x for _, x in tracos}, key=lambda c: len({y for y, x in tracos if abs(x - c) <= 25}))
+    do_fio = {y: x for y, x in tracos if abs(x - centro) <= 25}
+    if len(do_fio) * faixa < alt * .35:
+        return None
+    x = do_fio[min(do_fio)]
+    # o corpo começa no espaço em branco depois da primeira linha (o cabeçalho), ou onde o fio começa
+    linhas = np.delete(escuro, slice(centro - 25, centro + 26), 1).sum(1) > 8
+    y = int(linhas.argmax())
+    while y < alt and linhas[y:y + 6].any():
+        y += 1
+    topo = min(y, min(do_fio))
+    esq, dir_ = a.copy(), a.copy()
+    dir_[:topo] = 255
+    for y in range(0, alt, faixa):
+        x = do_fio.get(y, x)
+        de = max(y, topo)
+        esq[de:y + faixa, x - 6:] = 255
+        dir_[de:y + faixa, :x + 7] = 255
+    saida = []
+    for nome, m in (("e", esq), ("d", dir_)):
+        saida.append(Path(destino) / f"{Path(imagem).stem}-{nome}.png")
+        Image.fromarray(m).save(saida[-1])
+    return saida
+
+
+def refazer_colunas(pasta, meta, numeros):
+    textos, novos = dict(ler(pasta)), {}
+    with tempfile.TemporaryDirectory() as tmp:
+        imagens = renderizar(obter_pdf(pasta, meta, tmp), Path(tmp) / "img", meta, dpi=meta.get("dpi", 300))
+        lang = idioma_tesseract(meta)
+        for n in sorted(numeros):
+            partes = separar_colunas(imagens[n - 1], tmp)
+            if not partes:
+                print(f"  página {n}: não achei o fio entre as colunas, pulando")
+                continue
+            lidas = [ocr_pagina((p, lang)) for p in partes]
+            palavras = [w for _, _, ws in lidas for w in ws]
+            novos[n] = (sum(w[1] for w in palavras) / max(1, len(palavras)), palavras)
+            textos[n] = "\n\n".join(t.strip() for t, _, _ in lidas) + "\n"
+            (pasta / "paginas" / f"{n:04d}.txt").write_text(textos[n], encoding="utf-8")
+            print(f"  página {n}: refeita, confiança {novos[n][0]:.1f}%")
+    confianca.atualizar(pasta, novos, textos)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--refazer", help="slug do livro cujo OCR deve ser refeito")
+    ap.add_argument("--colunas", nargs=2, metavar=("SLUG", "PÁGINAS"), help="refaz páginas lendo coluna por coluna")
     a = ap.parse_args()
+    if a.colunas:
+        for p, m in livros():
+            if p.name == a.colunas[0]:
+                refazer_colunas(p, m, intervalo(a.colunas[1]))
+        return
     feitos = sum(processar(p, m, refazer=(a.refazer == p.name)) for p, m in livros())
     print(f"{feitos} livro(s) processado(s).")
 

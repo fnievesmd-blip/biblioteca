@@ -71,7 +71,17 @@ def motivo(palavra, conf, freq):
 def gravar(pasta, resultados, textos, corrigidas=()):
     """resultados = {n: (confiança média, [(palavra, conf, x, y, l, a)])}; textos = {n: texto atual}."""
     freq = Counter(miolo(w[0]).lower() for _, ws in resultados.values() for w in ws)
-    linhas = []
+    salvar(pasta, calcular(resultados, textos, freq, corrigidas))
+
+
+def atualizar(pasta, resultados, textos):
+    """Troca só as páginas de resultados; textos = {n: texto} do livro inteiro, já com as páginas novas."""
+    freq = Counter(miolo(p).lower() for t in textos.values() for p in t.split())
+    salvar(pasta, {**carregar(pasta), **calcular(resultados, textos, freq)})
+
+
+def calcular(resultados, textos, freq, corrigidas=()):
+    paginas = {}
     for n, (media, ws) in sorted(resultados.items()):
         d = []
         for i, (p, conf, *caixa) in enumerate(ws):
@@ -79,8 +89,12 @@ def gravar(pasta, resultados, textos, corrigidas=()):
             if m:
                 d.append([p, ws[i - 1][0] if i else "", ws[i + 1][0] if i + 1 < len(ws) else "", m, *caixa])
         h = "" if n in corrigidas else hash_texto(textos.get(n, ""))
-        linhas.append(f'"{n}": ' + json.dumps({"h": h, "c": round(media), "d": d},
-                                              ensure_ascii=False, separators=(",", ":")))
+        paginas[n] = {"h": h, "c": round(media), "d": d}
+    return paginas
+
+
+def salvar(pasta, paginas):
+    linhas = [f'"{n}": ' + json.dumps(p, ensure_ascii=False, separators=(",", ":")) for n, p in sorted(paginas.items())]
     (Path(pasta) / ARQUIVO).write_text("{\n" + ",\n".join(linhas) + "\n}\n", encoding="utf-8")
 
 
