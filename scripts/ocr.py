@@ -137,7 +137,7 @@ def separar_colunas(imagem, destino):
     x = do_fio[min(do_fio)]
     # o corpo começa no espaço em branco depois da primeira linha (o cabeçalho), ou onde o fio começa
     linhas = np.delete(escuro, slice(centro - 25, centro + 26), 1).sum(1) > 8
-    y = int(linhas.argmax())
+    y = next((i for i in range(alt) if linhas[i:i + 12].all()), 0)   # 12 linhas seguidas: não é um cisco
     while y < alt and linhas[y:y + 6].any():
         y += 1
     topo = min(y, min(do_fio))
