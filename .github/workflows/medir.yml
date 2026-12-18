@@ -1,0 +1,59 @@
+name: Medir certeza do OCR (Año Cristiano)
+# Uso único: relê os PDFs só para anotar a nota e a posição de cada palavra. Roda apenas neste ramo.
+on:
+  push:
+    branches: [medicao-ano-cristiano]
+    paths: [".github/workflows/medir.yml"]
+permissions:
+  contents: write
+jobs:
+  medir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix:
+        mes: [01-enero, 02-febrero, 03-marzo, 04-abril, 05-mayo, 06-junio, 07-julio, 08-agosto, 09-septiembre, 10-octubre]
+    steps:
+      - name: Instalar
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr poppler-utils
+          mkdir -p /tmp/tess /tmp/pg
+          cp -r /usr/share/tesseract-ocr/*/tessdata/configs /tmp/tess/
+          curl -sSfL -o /tmp/tess/spa.traineddata https://github.com/tesseract-ocr/tessdata_best/raw/main/spa.traineddata
+          curl -sSfL -o /tmp/v.pdf https://raw.githubusercontent.com/sursum-catolico/ano-cristiano/main/pdfs/${{ matrix.mes }}.pdf
+      - name: Medir
+        run: |
+          pdftoppm -r 300 -gray /tmp/v.pdf /tmp/pg/p
+          ls /tmp/pg/*.pgm | OMP_THREAD_LIMIT=1 xargs -P "$(nproc)" -I{} sh -c 'tesseract "{}" "{}" -l spa --tessdata-dir /tmp/tess --psm 3 tsv quiet'
+          cat > /tmp/j.py <<'P'
+          import glob, gzip, json, re
+          out = {}
+          for f in sorted(glob.glob('/tmp/pg/*.tsv')):
+              n = int(re.search(r'p-0*(\d+)\.pgm', f)[1]); ws = []; W = H = 1
+              for l in open(f, encoding='utf-8').read().split('\n')[1:]:
+                  c = l.split('\t')
+                  if c[0] == '1': W, H = int(c[8]) or 1, int(c[9]) or 1
+                  if c[0] == '5' and len(c) > 11 and c[11].strip():
+                      x, y, w, h = map(int, c[6:10])
+                      ws.append([c[11], round(float(c[10])), round(1000*x/W), round(1000*y/H), round(1000*w/W), round(1000*h/H), f'{c[2]}.{c[3]}.{c[4]}'])
+              out[n] = ws
+          json.dump(out, gzip.open('/tmp/palavras.json.gz', 'wt', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+          print(len(out), 'páginas', sum(map(len, out.values())), 'palavras')
+          P
+          python3 /tmp/j.py
+          mkdir /tmp/s && cp /tmp/palavras.json.gz /tmp/s/${{ matrix.mes }}.json.gz
+      - uses: actions/upload-artifact@v4
+        with: {name: "m-${{ matrix.mes }}", path: /tmp/s}
+  salvar:
+    needs: medir
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: medidas, pattern: "m-*", merge-multiple: true}
+      - run: |
+          git config user.name "biblioteca-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add medidas && git commit -qm "Medidas do OCR" && git push
