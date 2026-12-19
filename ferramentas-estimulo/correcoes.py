@@ -105,3 +105,9 @@ LINHAS = {
 }
 for _l, _t in (("73", range(10, 30)), ("74", range(0, 32))):
     LINHAS.setdefault(int(_l), {}).update({i: (V,) for i in _t})
+LINHAS[352].update({21: (A,), 22: (A,), 23: (I,)})
+LINHAS[356].update({14: (A,), 15: (A,), 16: (I,)})
+LINHAS[384].update({14: (I,)})
+# página 30: pedaços da nota de margem colados no começo das linhas
+LINHAS[30] = {6: (C, "no-sentes=>sentes"), 7: (C,), 8: (C,), 9: (C, "mati-veyo=>veyo"), 11: (C, "ju-tentar=>tentar"), 12: (C, "te-tando=>tando"),
+              14: (C, "fre-Mas=>Mas"), 15: (C, "pro-tar=>tar"), 17: (C, "quodamo-conhecer=>conhecer")}
