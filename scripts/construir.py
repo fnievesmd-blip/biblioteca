@@ -306,6 +306,8 @@ def main():
     DIST.mkdir()
     shutil.copy(MODELOS / "estilo.css", DIST / "estilo.css")
     shutil.copy(MODELOS / "compartilhar.png", DIST / "compartilhar.png")
+    for arq in MODELOS.glob("google*.html"):      # verificação do Google Search Console (não apagar)
+        shutil.copy(arq, DIST / arq.name)
     itens = []
     for pasta, meta in livros():
         if not (pasta / "texto.md").exists() and not tem_paginas(pasta):
