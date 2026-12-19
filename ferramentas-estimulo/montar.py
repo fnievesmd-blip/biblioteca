@@ -19,6 +19,16 @@ def separar_colada(ws, fim):
             out.append(w)
     return out
 
+def separar_inicio(ws, ini):
+    """Página par: nota cortada por hífen e colada à primeira palavra do corpo («He-quer») -> duas palavras."""
+    out = []
+    for w in ws:
+        m = re.match(r"^(\S*?[A-Za-zÀ-ÿœæιςν]-)([A-Za-zÀ-ÿ]+.*)$", w[0]) if w[2] < ini - 25 and w[2] + w[4] > ini + 12 else None
+        if m:
+            out += [[m[1], w[1], w[2], w[3], int(ini - 15 - w[2]), w[5]], [m[2], w[1], int(ini), w[3], int(w[2] + w[4] - ini), w[5]]]
+        else: out.append(w)
+    return out
+
 def base(l):
     n = [float(v) for v in l["b"].replace(",", " ").split()]
     return sum(n[1::2]) / len(n[1::2]) if n else l["y"] + l["a"] * .7
@@ -44,7 +54,11 @@ def pagina(n):
     corpo, notas = [], []
     for l in ls:
         dentro, fora = [], []
-        for w in separar_colada(l["ws"], fim if impar else None):
+        ws = separar_colada(l["ws"], fim if impar else None)
+        if not impar: ws = separar_inicio(ws, ini)
+        if len(ws) > 3 and not impar and re.fullmatch(r"[eao]|se", ws[0][0]) and 0 <= ini - ws[0][2] - ws[0][4] < 21 and ws[1][2] + ws[1][4] / 2 > ini - 12:
+            ws[0] = [*ws[0][:2], int(ini), *ws[0][3:]]          # «e», «a», «o» do corpo, um pouco para fora da coluna
+        for w in ws:
             cx = w[2] + w[4] / 2
             (fora if (cx > fim + 12 if impar else cx < ini - 12) else dentro).append(w)
         for parte, dest in ((dentro, corpo), (fora, notas)):

@@ -148,7 +148,7 @@ def processa():
             if n=='trás' and saida and saida[-1]['w'].lower() in('a','de'): n={'a':'atrás','de':'detrás'}[saida[-1]['w'].lower()]; saida[-1]['w']=''
             out=caixa(w,n)
             if n!=n.lower(): out=n if not(w.isupper() and len(w)>1) else n.upper()
-            if w.lower() in('duvida','renuncia') and lado[i-1][2].lower() in('quem',) : out=w
+            if w.lower() in('duvida','duvîda','renuncia') and lado[i-1][2].lower() in('quem','naõ') : out=w
             if w=='continua' and lado[i+1][2]=='o' or w=='continua' and lado[i-2][2].lower()=='arrepende': out=w
             if w=='Renuncia': out=w
             if w.lower() in('aliás','alias'): out='aliás'

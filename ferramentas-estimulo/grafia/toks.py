@@ -59,7 +59,7 @@ def ler():
     R=[];k=0
     while k<len(T):
         a=T[k]
-        while a['fim'] and re.search(r'[A-Za-zÀ-ÿ][-¬]$',a['t']) and k+1<len(T) and (T[k+1]['ini']) and re.match(r'[a-zà-ÿA-Z]',T[k+1]['t']):
+        while a['fim'] and re.search(r'[A-Za-zÀ-ÿœæ][-¬]$',a['t']) and k+1<len(T) and (T[k+1]['ini']) and re.match(r'[a-zà-ÿA-Zœæ]',T[k+1]['t']):
             b=T[k+1]
             # mantém hífen de pronome (fiou-/se)
             a=dict(a,t=a['t'][:-1]+'\u00ad'+b['t'],c=min(a['c'],b['c']),fim=b['fim'],n2=b['n']); k+=1

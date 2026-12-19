@@ -1,7 +1,9 @@
 """Texto corrido: aplica correcoes.py e devolve, por página, linhas com tipo e palavras."""
 import montar
-from correcoes import LINHAS
+from correcoes import FALTA, LINHAS
 import re
+
+USADAS = set()
 
 def linhas(n):
     corpo, notas, lim = montar.blocos(n)
@@ -30,6 +32,12 @@ def linhas(n):
                     novo = e[1].split(); d = (cx[2] - cx[0]) / len(novo)
                     ws = [[t, 1.0, int(cx[0] + j * d), cx[1], int(d), cx[3] - cx[1]] for j, t in enumerate(novo)]
         elif tipo == "verso" and not (l["rec"] > 125 and l["falta"] > 100): tipo = "cont"
+        for fim, mais in FALTA.get(n, []):
+            if " ".join(w[0] for w in ws).endswith(fim):
+                u = ws[-1]
+                if mais.startswith(u[0][:2]) and len(u[0]) > 1: ws = ws[:-1]      # palavra lida pela metade
+                ws = ws + [[mais, 1.0, u[2] + (0 if ws[-1] is not u else u[4]), u[3], 40, u[5]]]
+                USADAS.add((n, fim))
         out.append({"tipo": tipo, "ws": ws, "y": l["y"], "i": i})
     return out, notas
 

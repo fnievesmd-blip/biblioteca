@@ -114,6 +114,45 @@ com que persuade aos Fiéis as doutrinas mais importantes. Com a brevidade
 D[10]=("""possível se irão imprimindo os que faltam, para satisfazer aos curiosos, e principalmente aos que aspiram
 ao aproveitamento das suas almas, por meio da lição espiritual.
 """,[],1389,2094)
+# página 358: o OCR cortou o fim das linhas; transcrita à mão da imagem
+_w,_h=D[358][2:]
+D[358]=("""a multiplicação, que a estes números resulta
+do curso dos séculos, especialmente sendo as vidas tão
+curtas. Segunda, que a sentença mais fundada nas Escrituras,
+e seguida dos Santos Padres, tem que ainda
+dos Fiéis adultos, a menor (e muito menor) parte se
+salva. Terceira, que a Europa comparada com a mais
+redondeza da terra, habitada quase toda de infiéis, é
+um pequeno canto; e só a China, (como diz o mesmo
+Botero, e concordam os Escritores das cousas daquele
+Império) encerra mais milhões de almas, do
+que somam todas as sobreditas adições juntas; e só
+em Roma antigamente pelo cômputo, que se fez em
+tempo, e por mandado do Imperador Cláudio,^[Baron. Anno Christi 50 n. ultimo ex Tacito.] antecessor
+de Nero, foram contados Cidadãos Romanos
+seis milhões e novecentos quarenta e quatro mil.
+
+Do que tudo junto se mostra, que os réprobos
+são em número maior do que comumente se imagina;
+e é tal o excesso, que fazem aos dos escolhidos,
+que um Anjo falando com Esdras, o comparou ao
+excesso, que na quantidade faz o barro ao ouro:^[4. Esdr. 8. à vers. 1.] Hoc
+sæculum (disse o Anjo) fecit Altissimus propter multos,
+futurum autem propter paucos. Dicam autem
+coram te similitudinem, Esdra. Quomodo autem interrogabis
+terram, & dicet tibi, quoniam dabit terram
+multam magis, unde fiat fictile; parvum autem
+pulverem unde aurum fit: sic & actus præsentis
+sæculi: multi quidem creati sunt; pauci autem
+salvabuntur. E nas revelações de Santa Brígida se diz,^[Lib. 2. Revel. cap. 6. & cap. 20. & lib. 4. cap. 103.]
+que são mais, que as areias do mar, e seixinhos das
+praias, e ribeiras; e que estão caindo no Inferno como
+os copos de neve sobre os campos.
+
+Também faz ao mesmo intento, o que Bolando
+refere na Vida de Santa Martinha Virgem, e Mártir.
+Fora esta gloriosíssima Santa à presença do ídolo de
+""",[],_w,_h)
 for n in range(1,501):
     if n not in D:
         d=json.loads((B/f'ferramentas-estimulo/linhas/{n:04d}.json').read_text())
