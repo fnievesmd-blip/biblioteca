@@ -284,6 +284,20 @@ def construir_catalogo(itens, cfg, repo):
     (DIST / "catalogo.json").write_text(json.dumps(itens, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+def construir_sitemap(itens, cfg, repo):
+    """sitemap.xml: lista de páginas para os buscadores, com as versões em cada idioma."""
+    base, e = site_url(repo), html.escape
+    linhas = []
+    for pagina in ("", "colaborar.html"):
+        alt = "".join(f'<xhtml:link rel="alternate" hreflang="{j}" href="{e(base + prefixo(cfg, j) + pagina)}"/>'
+                      for j in idiomas(cfg))
+        linhas += [f"<url><loc>{e(base + prefixo(cfg, i) + pagina)}</loc>{alt}</url>" for i in idiomas(cfg)]
+    linhas += [f'<url><loc>{e(base + x["slug"])}/</loc></url>' for x in itens]
+    (DIST / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(linhas) + "\n</urlset>\n", encoding="utf-8")
+
+
 def main():
     cfg = config()
     repo = os.environ.get("GITHUB_REPOSITORY") or cfg.get("repositorio", "")
@@ -300,6 +314,7 @@ def main():
         print(f"- {pasta.name}")
         itens.append(construir_livro(pasta, meta, cfg, repo))
     construir_catalogo(itens, cfg, repo)
+    construir_sitemap(itens, cfg, repo)
     (DIST / ".nojekyll").touch()
     print(f"Site gerado em dist/ com {len(itens)} livro(s).")
 
