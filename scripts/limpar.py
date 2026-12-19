@@ -183,6 +183,31 @@ def corrigir(p):
     return p.strip()
 
 
+def montar_prontas(pags, novos):
+    """Livro cujas páginas já vêm limpas (meta: paginas_prontas): só junta as linhas e as páginas.
+    Versos: linhas que começam com "| ". Notas: ^[...]. A página continua o parágrafo da anterior,
+    a não ser que esteja em paginas_novo_paragrafo ou comece com título."""
+    md = []
+    for n, t in pags:
+        t = re.sub(r"^(#{1,3} .*)$", r"\n\1\n", t, flags=re.M)
+        for i, b in enumerate(b for b in re.split(r"\n\s*\n", t) if b.strip()):
+            linhas = [l.strip() for l in b.strip().split("\n")]
+            if all(l.startswith("| ") for l in linhas):
+                p = "\n".join("| " + corrigir(l[2:]) for l in linhas)
+                if i == 0 and md and md[-1].startswith("| ") and n not in novos:
+                    p = md.pop() + "\n" + p
+            else:
+                p = corrigir(juntar_linhas(b))
+                if not p.startswith(("#", "*")):
+                    # "II. Disse…" é número de parágrafo do autor, não item de lista do Markdown
+                    p = re.sub(r"^([IVXLC]+|[A-Z])\.(?=\s)", r"\1\\.", escapar(p))
+                if i == 0 and md and n not in novos and not eh_manual(p) and not eh_manual(md[-1]) \
+                        and not md[-1].startswith("| "):
+                    p = juntar_linhas(md.pop() + "\n" + p)
+            md.append(p)
+    return "\n\n".join(md) + "\n"
+
+
 def limpar(pags, meta=None):
     """pags: [(número, texto)] -> Markdown do livro."""
     meta = meta or {}
@@ -190,6 +215,8 @@ def limpar(pags, meta=None):
     from paginas import intervalo
     ignorar = intervalo(meta.get("paginas_ignorar"))
     pags = [(n, t) for n, t in pags if n not in ignorar]
+    if meta.get("paginas_prontas"):
+        return montar_prontas(pags, intervalo(meta.get("paginas_novo_paragrafo")))
     minimo = meta.get("cabecalho_minimo", 3 if len(pags) >= 20 else 2)
     blocos_pag = remover_cabecalhos(pags, minimo=minimo)
 

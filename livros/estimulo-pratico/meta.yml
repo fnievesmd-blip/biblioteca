@@ -1,0 +1,14 @@
+titulo: Estímulo prático para seguir o bem e fugir o mal
+autor: Pe. Manuel Bernardes
+autor_falecimento: 1710
+ano: 1730
+edicao_origem: Lisboa, Régia Oficina Silviana e da Academia Real, 1762 — exemplar da Universidade de Toronto digitalizado pelo Internet Archive (estimulopraticop00bernuoft). Ortografia modernizada
+idioma: por+lat
+status: automatico    # automatico | corrigido | revisado
+descricao: Trinta e dois exemplos de virtudes e vícios, tirados das vidas dos santos e das crônicas antigas, cada um seguido de notas ou reflexões morais do Pe. Manuel Bernardes, da Congregação do Oratório. Grafia atualizada; palavras e frases do autor conservadas.
+paginas_ignorar: 1-8, 11-14, 460-500   # rosto, licenças, índice de assuntos e folhas em branco
+# As páginas foram montadas à parte (OCR Kraken; ver o ramo estimulo-pratico): sem cabeçalhos, com as notas
+# de margem em ^[...] e os versos em linhas que começam com "| ". A página continua o parágrafo da anterior,
+# a não ser que esteja nesta lista.
+paginas_prontas: true
+paginas_novo_paragrafo: 9, 20, 24, 43, 50, 60, 74, 89, 146, 167, 179, 201, 217, 237, 256, 275, 297, 300, 305, 319, 337, 344, 369, 381, 388, 392, 411, 457
